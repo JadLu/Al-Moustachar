@@ -1,0 +1,1397 @@
+[
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن ليا نطلب لاكارط ناسيونال لأول مرة وأنا عندي قل من 18 عام؟",
+        "reponse": "نعم، الحصول على البطاقة الوطنية إجباري ابتداءً من 16 سنة، وممكن للقاصرين يطلبوها بطلب من ولي الأمر.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "شحال هي مدة صلاحية البطاقة الوطنية للجيل الجديد؟",
+        "reponse": "مدة الصلاحية هي 10 سنوات للأشخاص اللي عمرهم كتر من 12 عام، و7 سنوات للأشخاص اللي قل من 12 عام.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نقدر نعرف واش لاكارط ديالي واجدة؟",
+        "reponse": "تقدر تتبع الطلب ديالك عبر البوابة الإلكترونية www.cnie.ma بإدخال رقم الطلب وتاريخ الازدياد.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Est-il possible de demander une copie intégrale d'acte de naissance pour un tiers ?",
+        "reponse": "Seuls l'intéressé, ses ascendants, ses descendants, son conjoint ou son tuteur légal peuvent en faire la demande.",
+        "categorie": "État Civil"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "شنو ندير يلا ضاعت ليا لاكارط ناسيونال؟",
+        "reponse": "أول حاجة خاصك دير تصريح بالضياع عند الأمن الوطني ولا الدرك الملكي، ومن بعد تدفع طلب جديد بنفس الوثائق.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش شهادة السكنى ضرورية لتجديد البطاقة الوطنية؟",
+        "reponse": "نعم، شهادة السكنى مسلمة من طرف الأمن الوطني أو الدرك الملكي ضرورية لإثبات العنوان الحالي.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment payer les frais de timbre pour une commande Watiqa ?",
+        "reponse": "Le paiement se fait exclusivement en ligne par carte bancaire sur la plateforme sécurisée de paiement CMI.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش الصور الفوتوغرافية ضروري نجيبهم معايا؟",
+        "reponse": "لا، فالبطاقة الوطنية الجديدة، التصوير كيكون مباشر فمركز تسجيل المعطيات التعريفية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هو ثمن التمبر ديال لاكارط ناسيونال؟",
+        "reponse": "واجبات التمبر هي 75 درهم للأشخاص البالغين، و50 درهم للقاصرين اللي قل من 12 عام.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je commander mon acte de naissance si je suis né à l'étranger ?",
+        "reponse": "Non, le portail Watiqa concerne uniquement les citoyens nés dans les communes du Maroc déjà raccordées au système.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن نبدل العنوان ف لاكارط بلا ما نبدلها كاملة؟",
+        "reponse": "لا، أي تغيير فالمعطيات بحال العنوان ولا الاسم كيتطلب إصدار بطاقة جديدة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لتغيير المهنة فالبطاقة الوطنية؟",
+        "reponse": "شهادة العمل بالنسبة للموظفين أو الأجراء، أو شهادة مهنية، أو تصريح بالشرف مصادق عليه.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quel est le délai de validité d'un extrait d'acte de naissance ?",
+        "reponse": "Il est généralement de 3 mois à compter de sa date de délivrance.",
+        "categorie": "État Civil"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش البصمات ضروريين فكل مرة كنجدد فيها لاكارط؟",
+        "reponse": "نعم، البصمات كيتخادو فكل طلب جديد لضمان الحماية والأمن البيومتري.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش نقدر ناخد لاكارط ديالي من مدينة أخرى غير اللي دفعت فيها؟",
+        "reponse": "لا، خاصك تستلم البطاقة من نفس المركز اللي وضعتي فيه الطلب حيت كدوز بصمة التحقق.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Que faire si ma commande Watiqa affiche 'Rejetée' ?",
+        "reponse": "Vous devez contacter la commune concernée ou vérifier si les informations saisies correspondent exactement à votre livret de famille.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش كاين موعد مسبق باش ندفع ل لاكارط؟",
+        "reponse": "نعم، من الضروري أخذ موعد عبر الموقع www.cnie.ma قبل التوجه لمركز تسجيل المعطيات.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هو 'القن السري' PIN ديال البطاقة الوطنية الجديدة؟",
+        "reponse": "هو كود كيتعطى ليك مع البطاقة كيتستعمل باش تدخل للخدمات الرقمية وتثبت الهوية ديالك أونلاين.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Est-ce que le livret de famille remplace la carte d'identité ?",
+        "reponse": "Non, le livret de famille est un document d'état civil collectif, alors que la CNIE est un document d'identité individuel obligatoire.",
+        "categorie": "État Civil"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن للأجانب المقيمين فالمغرب يحصلو على CNIE؟",
+        "reponse": "لا، الأجانب كيحصلو على بطاقة الإقامة (Carte de Séjour)، البطاقة الوطنية خاصة بالمواطنين المغاربة فقط.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نسجل الزواج ديالي فالحالة المدنية؟",
+        "reponse": "خاصك تمشي لمكتب الحالة المدنية فين تزاديتي وتديهم نسخة من عقد الزواج باش يسجلو 'بيان هامشي'.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je utiliser ma CNIE pour voyager à l'étranger ?",
+        "reponse": "Non, la CNIE est un document d'identité national. Pour voyager à l'étranger, le passeport est obligatoire.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش ممكن نجدد لاكارط واخا مازال ما سالاتش؟",
+        "reponse": "نعم، إذا كان هناك تغيير في العنوان، الحالة العائلية، أو إذا كانت البطاقة تالفة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق باش نخرج شهادة الحياة؟",
+        "reponse": "الحضور الشخصي ضروري مع البطاقة الوطنية، وفي بعض الحالات الدفتر العائلي.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Combien de temps faut-il pour recevoir un document via Watiqa ?",
+        "reponse": "Généralement entre 5 à 10 jours ouvrables, selon la réactivité de la commune et les délais postaux.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن للقاصر يحصل على بطاقة وطنية بلا موافقة الأب؟",
+        "reponse": "ضروري موافقة النائب الشرعي (الأب أو الأم في حالة حضانة) للحصول على البطاقة قبل 18 عام.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة العزوبة؟",
+        "reponse": "كتطلب من المقاطعة ديال السكنى، وكيخصك جوج شهود والبطاقة الوطنية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quelles sont les informations contenues dans la puce de la CNIE ?",
+        "reponse": "Elle contient les données d'état civil, la photo de l'intéressé et ses empreintes digitales sous forme cryptée.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط القديمة (الورقية) مازالت صالحة؟",
+        "reponse": "لا، تم إلغاء العمل بالبطاقات الورقية القديمة ويجب تعويضها بالبطاقة الإلكترونية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لتسجيل مولود جديد؟",
+        "reponse": "شهادة الولادة من المستشفى، الدفتر العائلي، وعقود ازدياد الأبوين (إذا لم يتوفر الدفتر).",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on commander un certificat de décès sur Watiqa ?",
+        "reponse": "Oui, si l'acte de décès est numérisé dans la base de données de la commune concernée.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن لي نخلي نظارات طبية فالتصويرة ديال لاكارط؟",
+        "reponse": "لا، يفضل نزع النظارات لضمان مطابقة الوجه مع المعطيات البيومترية بدقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نخرج السجل العدلي (Casier Judiciaire)؟",
+        "reponse": "يمكن طلبه من المحكمة الابتدائية التابع لها محل الولادة، أو عبر الإنترنت عبر موقع وزارة العدل.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment faire si mon nom est mal orthographié sur ma CNIE ?",
+        "reponse": "Il faut demander une rectification en apportant une copie intégrale d'acte de naissance correcte.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط الجديدة كتعفي من عقد الازدياد فبعض الإدارات؟",
+        "reponse": "نعم، البطاقة الوطنية للجيل الجديد تعوض شهادة السكنى، عقد الازدياد وشهادة الحياة في العديد من المساطر.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي مدة صلاحية شهادة السكنى؟",
+        "reponse": "مدة صلاحيتها غالباً هي 3 أشهر للاستعمالات الإدارية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on renouveler sa CNIE à l'étranger ?",
+        "reponse": "Oui, auprès des consulats du Royaume du Maroc dans votre pays de résidence.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش التصريح بالضياع كيكلف فلوس؟",
+        "reponse": "التصريح بالضياع لدى مصالح الأمن مجاني، ولكن طلب بطاقة جديدة كيحتاج تمبر جديد.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب الدفتر العائلي لأول مرة؟",
+        "reponse": "كيطلبو الزوج من مكتب الحالة المدنية التابع لمحل سكنه بعد إبرام عقد الزواج.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quels sont les avantages de la nouvelle identité numérique ?",
+        "reponse": "Elle permet de s'authentifier de manière sécurisée sur les portails administratifs sans se déplacer.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش البطاقة الوطنية ضرورية باش نصاوب الباسبور؟",
+        "reponse": "نعم، هي الوثيقة الأساسية والضرورية لطلب جواز السفر البيومتري.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا لقيت غلط فالدفتير العائلي؟",
+        "reponse": "خاصك ترجع لمكتب الحالة المدنية اللي خرج ليك الدفتر باش يصححوه بناءً على السجلات الأصلية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Le certificat de résidence est-il le même que l'attestation de domicile ?",
+        "reponse": "Oui, ces termes sont souvent utilisés pour désigner le document prouvant votre lieu d'habitation.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "شحال من يوم كتاخد لاكارط باش توجد؟",
+        "reponse": "المدة المتوسطة هي ما بين 10 أيام و 15 يوم عمل.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش يمكن للأم تخرج عقد ازدياد لولادها؟",
+        "reponse": "نعم، الأم لها الحق الكامل في سحب وثائق الحالة المدنية لأبنائها.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "L'inscription au RNP est-elle liée à la CNIE ?",
+        "reponse": "Oui, le Registre National de la Population utilise souvent les données de la CNIE pour l'identification.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش الصور الرقمية ف لاكارط كتكون بالألوان؟",
+        "reponse": "الصورة المطبوعة على البطاقة كتكون بالأبيض والأسود لأسباب أمنية، ولكن الصورة الرقمية فالشريحة بالألوان.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نصحح تاريخ الازدياد فالحالة المدنية؟",
+        "reponse": "كيخص ضروري حكم قضائي تصحيحي من المحكمة الابتدائية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment récupérer mon code PIN si je l'ai oublié ?",
+        "reponse": "Vous devez vous présenter personnellement au centre de capture des données identitaires le plus proche.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش القاصرين كياخدو نفس نوع البطاقة بحال الكبار؟",
+        "reponse": "نعم، نفس الشكل والتقنية، ولكن مدة الصلاحية والمعلومات ك تختلف شوية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة الخطوبة؟",
+        "reponse": "نسخة من عقد الازدياد، شهادة السكنى، والبطاقة الوطنية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je commander plusieurs copies du même acte sur Watiqa ?",
+        "reponse": "Oui, vous pouvez choisir le nombre d'exemplaires lors de la saisie de votre commande.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن تسليم البطاقة الوطنية لشخص آخر بالوكالة؟",
+        "reponse": "لا، التسليم شخصي حيت كيخص الموظف يتأكد من البصمة ديال صاحب البطاقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش عقد الازدياد كيتخرج بالفرنسية؟",
+        "reponse": "نعم، مكاتب الحالة المدنية كتخرج نسخ باللغتين العربية والفرنسية حسب الطلب.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Que signifie une CNIE périmée pour les démarches bancaires ?",
+        "reponse": "Les banques refusent généralement toute opération si la carte d'identité n'est pas en cours de validité.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها فصيلة الدم؟",
+        "reponse": "لا، فصيلة الدم معلومة طبية وما كايناش فالمعطيات الظاهرة أو المخزنة فالبطاقة الوطنية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة عدم الشغل؟",
+        "reponse": "تصريح بالشرف، شهادة السكنى، وحضور شاهدين في بعض الأحيان.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on modifier son adresse sur Watiqa ?",
+        "reponse": "Non, Watiqa utilise l'adresse de livraison saisie pour l'envoi, mais ne modifie pas vos données d'état civil.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش ممكن ندلي بـ 'وصل إيداع' الطلب عوض لاكارط؟",
+        "reponse": "الوصل كيثبت أنك دفعت للبطاقة، ولكن ما كيعوضش البطاقة فكاع المساطر القانونية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نسجل الوفاة فالحالة المدنية؟",
+        "reponse": "خاص التبليغ فظرف 30 يوم من الوفاة مع الإدلاء بشهادة طبية أو معاينة السلطة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Le portail Watiqa est-il disponible 24h/24 ?",
+        "reponse": "Oui, le service de commande en ligne est accessible en permanence.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش كاين فرق بين لاكارط ديال الداخل وديال المغاربة الخارج؟",
+        "reponse": "لا، هي نفس البطاقة، غير العنوان اللي كيكون فيها كيكون ديال بلد الإقامة بالخارج.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي 'النسخة الكاملة' وكيفاش كتختلف على 'عقد الازدياد'؟",
+        "reponse": "النسخة الكاملة فيها كاع الهوامش (زواج، طلاق، وفاة)، وعقد الازدياد فيه غير المعلومات الأساسية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quels sont les documents pour un certificat de célibat ?",
+        "reponse": "Une copie de la CNIE, un extrait d'acte de naissance et la présence de deux témoins.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط الجديدة كتقرأ بالتليفون (NFC)؟",
+        "reponse": "نعم، البطاقة كتدعم تقنية NFC باش يسهل التعرف على الهوية عبر تطبيقات الهاتف المعتمدة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب نسخة من عقد الزواج؟",
+        "reponse": "كيطلب من مصلحة التوثيق بالمحكمة فين تبرم العقد، ماشي من المقاطعة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on annuler une demande de CNIE après avoir payé le timbre ?",
+        "reponse": "Non, une fois la procédure lancée au centre de capture, elle ne peut être annulée.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن لي نختار الاسم العائلي ديالي؟",
+        "reponse": "الاسم العائلي كيكون موروث، وتغييره كيحتاج مسطرة قضائية طويلة وإذن من الوزارة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش شهادة السكنى كتعطى للكاري بلا كونطرا؟",
+        "reponse": "خاص ضروري إثبات السكن (وصل كراء، فاتورة ماء ولا ضوء، ولا تصريح من صاحب الملك).",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Combien de temps l'acte de naissance reste-t-il à la poste ?",
+        "reponse": "Le pli recommandé est conservé 15 jours à l'agence postale avant d'être retourné à la commune.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ناسيونال كافية باش نحل كونط فالبنكة؟",
+        "reponse": "نعم، هي الوثيقة الرسمية الوحيدة المطلوبة لتحديد الهوية وفتح حساب بنكي.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة الكفالة؟",
+        "reponse": "البطاقة الوطنية، إثبات المداخيل، وشهادة السكنى، وموافقة القاضي في بعض الحالات.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La signature électronique est-elle présente sur la CNIE ?",
+        "reponse": "La puce permet de générer des signatures électroniques via l'application 'Identité Numérique'.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها تاريخ الازدياد بالهجري؟",
+        "reponse": "لا، المعلومات الظاهرة كتعتمد التاريخ الميلادي فقط.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نسجل ولدي يلا تزاد فدار (ماشي فسبيطار)؟",
+        "reponse": "خاص شهادة معاينة من السلطة المحلية وتبليغ فوري لمكتب الحالة المدنية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je suivre ma commande Watiqa sur mon mobile ?",
+        "reponse": "Oui, le portail est 'responsive' et permet le suivi depuis n'importe quel smartphone.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش ضروري نمشي للمقاطعة عاد نمشي للكوميسارية؟",
+        "reponse": "لا، الجيل الجديد من لاكارط كيحتاج تمبر أونلاين وموعد، وشهادة السكنى كتاخدها من البوليس/الدرك ديريكت.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لتصحيح خطأ مادي فالحالة المدنية؟",
+        "reponse": "طلب للمصلحة، نسخة من السجل الأصلي، والوثائق اللي كتثبت المعلومات الصحيحة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quels sont les frais d'envoi par Barid Al Maghrib pour Watiqa ?",
+        "reponse": "Les frais varient selon le poids et le type d'envoi (recommandé), généralement autour de 20-30 DH.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كتحميني من انتحال الشخصية؟",
+        "reponse": "نعم، بفضل الشريحة والبيومتري، صعيب بزاف شي حد يزورها ولا يستعملها فبلاصتك.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش يمكن للأب يسجل ولدو بلا ما يحضر؟",
+        "reponse": "الأب هو المكلف الأول بالتصريح، وإذا تعذر عليه، يمكن للأم أو الأقارب المقربين.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment savoir si ma commune est couverte par Watiqa ?",
+        "reponse": "La liste des communes raccordées est mise à jour régulièrement sur la page d'accueil du portail.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش التمبر ديال لاكارط كيسالي؟",
+        "reponse": "التمبر الإلكتروني عندو مدة صلاحية (غالبا سنة)، خاص تستعملو قبل ما تسالي.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نبدل الاسم الشخصي ديالي؟",
+        "reponse": "هذه مسطرة إدارية كدوز عبر لجنة عليا فوزارة الداخلية وكيخصها مبررات قوية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La CNIE est-elle obligatoire pour le vote ?",
+        "reponse": "Oui, elle est indispensable pour s'inscrire sur les listes électorales et pour voter le jour du scrutin.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها توقيع صاحبها؟",
+        "reponse": "نعم، التوقيع الشخصي كيكون مطبوع فوجه البطاقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لشهادة الإقامة للأجانب؟",
+        "reponse": "جواز السفر، عقد الكراء، فواتير، وصور فوتوغرافية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je utiliser un extrait d'acte de naissance numérisé ?",
+        "reponse": "Certaines administrations acceptent les copies numériques, mais l'original papier reste souvent exigé.",
+        "categorie": "État Civil"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كتحتوي على معطيات قضائية؟",
+        "reponse": "لا، البطاقة هي وثيقة تعريفية فقط وما فيهاش السوابق العدلية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب نسخة من عقد الطلاق؟",
+        "reponse": "كيطلب من المحكمة اللي حكمت بالطلاق، وكيتسجل بيان هامشي فالحالة المدنية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La CNIE contient-elle l'adresse en arabe et en français ?",
+        "reponse": "Oui, l'adresse est inscrite dans les deux langues sur le verso de la carte.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش الصور ديال لاكارط كيكون فيها الحجاب؟",
+        "reponse": "نعم، الحجاب مسموح به بشرط يبان الوجه كامل من الجبهة حتى للدقن.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة القرابة؟",
+        "reponse": "البطاقة الوطنية، الدفتر العائلي اللي كيجمع الأشخاص المعنيين.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je payer Watiqa avec la carte bancaire d'un ami ?",
+        "reponse": "Oui, le portail accepte tout paiement valide, peu importe le titulaire de la carte.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها العنوان ديال الخدمة؟",
+        "reponse": "لا، البطاقة الوطنية فيها غير عنوان السكن الشخصي الفعلي.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على 'شهادة عدم إعادة الزواج'؟",
+        "reponse": "بالنسبة للأرامل أو المطلقات، كتحتاج جوج شهود وتصريح فالمقاطعة.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Est-ce que Watiqa livre à l'international ?",
+        "reponse": "Non, actuellement le service Watiqa livre uniquement sur le territoire national.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كتعوض 'حسن السيرة'؟",
+        "reponse": "لا، حسن السيرة (Fiche Anthropométrique) وثيقة بوحدها كتخرج من الكوميسارية.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا ضاع ليا الدفتر العائلي؟",
+        "reponse": "خاص تصريح بالضياع عند البوليس، ومن بعد طلب نظير (Duplicata) فالمكتب فين تصاوب أول مرة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quel est l'âge minimum pour avoir une identité numérique ?",
+        "reponse": "L'identité numérique est liée à la détention d'une CNIE, donc accessible dès 16 ans (ou moins pour les besoins spécifiques).",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كافية باش ندوز بها لبيرمي؟",
+        "reponse": "نعم، هي الوثيقة اللي كتحقق من الهوية والسن القانوني فامتحان السياقة.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على نسخة من رسم الولادة بالفرنسية؟",
+        "reponse": "كتطلبها من مكتب الحالة المدنية وكتحدد ليهم الغرض (مثلا السفر أو الدراسة بالخارج).",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Que faire si je ne reçois pas ma commande Watiqa après 15 jours ?",
+        "reponse": "Vérifiez le numéro de suivi sur le site d'Amana ou contactez le support Watiqa.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن لي نجدد لاكارط ديالي وأنا فالحبس؟",
+        "reponse": "نعم، كاين إجراءات خاصة كتقوم بها إدارة السجون بتنسيق مع الأمن الوطني.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش شهادة السكنى ضرورية للتسجيل فالمدارس؟",
+        "reponse": "غالبا نعم، باش المدرسة تعرف التلميذ واش تابع للقطاع الجغرافي ديالها.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on imprimer l'extrait d'acte de naissance soi-même ?",
+        "reponse": "Non, les extraits doivent porter le sceau humide et la signature de l'officier de l'état civil pour être officiels.",
+        "categorie": "État Civil"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش المعلومات ف لاكارط مكتوبة باللغة الأمازيغية؟",
+        "reponse": "نعم، الجيل الجديد من البطاقة الوطنية كيتضمن المعلومات الأساسية باللغة الأمازيغية إلى جانب العربية والفرنسية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب 'شهادة التكفل' (Prise en charge)؟",
+        "reponse": "كتطلب من المقاطعة ولا المحكمة، وكيخص إثبات الدخل والقرابة.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La CNIE est-elle gratuite pour les personnes démunies ?",
+        "reponse": "Des exonérations de frais de timbre existent pour les personnes justifiant d'un certificat d'indigence.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها العنوان القديم والجديد؟",
+        "reponse": "لا، كيكون فيها غير العنوان الحالي اللي صرحتي بيه فآخر طلب.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش يمكن نسجل مولود جديد بسمية أجنبية؟",
+        "reponse": "الأسماء خاصها تكون مغربية أو مقبولة حسب اللائحة المعتمدة من وزارة الداخلية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment renouveler son mot de passe sur le portail Watiqa ?",
+        "reponse": "Utilisez la fonction 'Mot de passe oublié' sur la page de connexion du portail.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية باش نشري شريحة هاتف (SIM)؟",
+        "reponse": "نعم، القانون كفرض تحديد هوية المشترك عبر البطاقة الوطنية قبل تفعيل الخط.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة الاحتياج (Certificat d'indigence)؟",
+        "reponse": "بحث من عون السلطة، البطاقة الوطنية، وإثبات عدم وجود دخل.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quelles sont les dimensions de la photo pour le passeport ?",
+        "reponse": "La photo doit être de format 35x45 mm, fond bleu clair ou gris clair, sans ombres.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش كاين فرق فالثمن بين التجديد وأول مرة؟",
+        "reponse": "لا، نفس واجبات التمبر كطبق فالحالتين.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نسجل الزواج اللي وقع خارج المغرب؟",
+        "reponse": "خاص تدي العقد للقنصلية المغربية ولا دير مسطرة 'التذييل بالصيغة التنفيذية' فالمغرب.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Est-ce que Watiqa informe par SMS de l'envoi du pli ?",
+        "reponse": "Oui, un SMS de confirmation est généralement envoyé une fois la commande expédiée.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن نطلب لاكارط نهار السبت؟",
+        "reponse": "عادة مراكز الأمن كتعمل من الاثنين للجمعة، ولكن بعض المداومات كتقدر تكون فمناسبات خاصة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا لقيت سميتي غالطة فالباسبور؟",
+        "reponse": "خاصك ترجع للعمالة اللي خرج ليك الباسبور وتصلح الخطأ بناءً على لاكارط ولا عقد الازدياد.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je commander un certificat de vie collective via Watiqa ?",
+        "reponse": "Non, ce document nécessite souvent la présence des enfants ou le livret de famille original.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية للتسجيل فالتغطية الصحية (AMO)؟",
+        "reponse": "نعم، رقم البطاقة الوطنية هو المفتاح الأساسي للتسجيل فالصندوق الوطني للضمان الاجتماعي.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش يمكن نخرج نسخة من عقد الازدياد لزوجتي؟",
+        "reponse": "نعم، الزوج له الحق فاستخراج وثائق الحالة المدنية ديال زوجتو.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quel est le rôle de la DGST dans la délivrance de la CNIE ?",
+        "reponse": "La DGST n'intervient pas directement, c'est la DGSN qui gère la base de données et l'émission des cartes.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها مكان الازدياد؟",
+        "reponse": "نعم، مكان الازدياد مكتوب فوجه البطاقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لتجديد جواز السفر؟",
+        "reponse": "البطاقة الوطنية، تمبر 500 درهم، صور، والجواز القديم.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on scanner sa CNIE pour créer son compte Watiqa ?",
+        "reponse": "Le système demande généralement la saisie manuelle des données, mais l'appli MonE-ID simplifie cela.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها المهنة مكتوبة؟",
+        "reponse": "فالجيل الجديد المهنة ما بقاتش مكتوبة فوجه البطاقة، ولكن مخزنة فالشريحة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على نسخة كاملة لواحد مات؟",
+        "reponse": "الورثة الشرعيين هما اللي يقدروا يطلبوها بتقديم إثبات الإراثة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quels sont les horaires des bureaux d'état civil au Maroc ?",
+        "reponse": "Généralement de 08h30 à 16h30 du lundi au vendredi.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها الجنس (ذكر/أنثى)؟",
+        "reponse": "نعم، كاين حرف M للذكور و F للإناث.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا تبحر لي الباسبور؟",
+        "reponse": "خاص دير تصريح بالضياع عند البوليس فورا باش ما يستعملوش شي حد آخر.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on demander un acte de naissance pour un enfant adopté ?",
+        "reponse": "Oui, par les parents adoptifs justifiant de l'acte légal de 'Kafala' ou d'adoption.",
+        "categorie": "État Civil"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كتحتاج بصمة العين؟",
+        "reponse": "لا، حاليا كيعتمدوا غير على بصمات الأصابع وصورة الوجه.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نسجل طفل مجهول الأب؟",
+        "reponse": "كاين مساطر قانونية خاصة كتقوم بها النيابة العامة باش تمنح ليه اسم واختيار اسم عائلي.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment vérifier l'authenticité d'un acte Watiqa ?",
+        "reponse": "Chaque acte possède un numéro de série et peut être vérifié auprès de la commune émettrice.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها باركود (Barcode)؟",
+        "reponse": "نعم، فيها باركود فخلف البطاقة كيسهل القراءة السريعة للمعلومات.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "واش يمكن نطلب شهادة السكنى بالدار ديال الوالدين؟",
+        "reponse": "نعم، كدير شهادة السكنى عند الوالدين وكيخص حضور الوالد ولا الأم باش يشهدوا.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Est-ce que Watiqa remplace le déplacement physique à 100% ?",
+        "reponse": "Pour la commande d'actes d'état civil numérisés, oui. Pour d'autres documents, le déplacement reste nécessaire.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية للسياح المغاربة فالأوطيلات؟",
+        "reponse": "نعم، الفنادق ك تطلب البطاقة الوطنية لتسجيل الزوار المغاربة حسب القانون.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة المطابقة (Certificat de conformité)؟",
+        "reponse": "نسخة من الوثيقتين المراد مطابقتهما والبطاقة الوطنية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on utiliser la CNIE comme carte de santé ?",
+        "reponse": "Elle sert d'identifiant pour accéder aux droits de santé, mais n'est pas une carte de soins en soi.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط الجديدة فيها ريحة (Parfum)؟",
+        "reponse": "لا، هادي غير إشاعة، البطاقة مصنوعة من مادة البوليكاربونات وما فيها حتى ريحة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نصاوب شهادة الملكية؟",
+        "reponse": "كتطلب من المحافظة العقارية ماشي من المقاطعة.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment savoir si un timbre électronique est déjà utilisé ?",
+        "reponse": "Le système de la DGSN vérifie instantanément la validité et l'unicité du code de timbre lors de la saisie.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش يمكن لي نرفض نعطي البصمات ديالي؟",
+        "reponse": "لا، البصمات شرط قانوني للحصول على البطاقة الوطنية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لشهادة الإعالة؟",
+        "reponse": "إثبات الدخل، شهادة السكنى، والبطاقة الوطنية للمعيل والمُعال.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Watiqa est-il sécurisé contre le vol de données ?",
+        "reponse": "Le portail utilise des protocoles de sécurité avancés et les données sont hébergées par l'État.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها الحالة العائلية (مزوج/عازب)؟",
+        "reponse": "ما مكتوباش فوجه البطاقة، ولكن كاين رمز كيشير ليها فالمعطيات الرقمية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نخرج شهادة الوفاة لواحد مات برا المغرب؟",
+        "reponse": "خاص تدي شهادة الوفاة الأجنبية للقنصلية المغربية باش تسجلها فالحالة المدنية المغربية.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quelle est la différence entre domicile et résidence ?",
+        "reponse": "Le domicile est le lieu principal d'habitation, la résidence peut être temporaire.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية باش ندوز الباك؟",
+        "reponse": "نعم، هي الوثيقة الوحيدة المقبولة لإثبات الهوية فامتحانات البكالوريا.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة الجنسية؟",
+        "reponse": "عقد الازدياد، نسخة من لاكارط، وفي بعض الحالات عقد ازدياد الأب أو الجد.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on commander un acte de mariage sur Watiqa ?",
+        "reponse": "Actuellement, Watiqa se concentre sur les extraits et copies intégrales d'actes de naissance.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كتحتاج ترجمة يلا بغيت نمشي للخارج؟",
+        "reponse": "نعم، فغالب الأحيان ك يطلبوا ترجمة رسمية حيت المعلومات فيها بالعربية والأمازيغية والفرنسية.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على 'شهادة عدم الملكية'؟",
+        "reponse": "كتطلب من مديرية الضرائب أو المحافظة العقارية لإثبات عدم وجود أملاك باسمك.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La photo de la CNIE peut-elle être retouchée ?",
+        "reponse": "Non, aucune retouche n'est autorisée sur les photos officielles pour garantir la réalité des traits.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها معلومات الوالدين؟",
+        "reponse": "نعم، اسم الأب والأم مكتوبين فوجه البطاقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لتغيير العنوان فالحالة المدنية؟",
+        "reponse": "الحالة المدنية ما فيهاش عنوان، السجل كيبقى ثابت فمكان الازدياد.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment contacter le service client Watiqa ?",
+        "reponse": "Par email ou via le formulaire de contact disponible sur le site officiel.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية للتعاقد مع شركات الماء والضو؟",
+        "reponse": "نعم، ضرورية باش تفتح عقد جديد باسمك.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة الاحتياج للمنحة الجامعية؟",
+        "reponse": "كتطلب من المقاطعة ولا القيادة وكيخص إثبات أن دخل الوالدين ضعيف.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on utiliser sa CNIE pour signer un contrat de bail ?",
+        "reponse": "Oui, c'est la pièce d'identité de référence pour tout contrat civil.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها توقيع الموظف؟",
+        "reponse": "لا، كيكون فيها توقيع المدير العام للأمن الوطني (مطبوع الكترونيا).",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا ضاعت ليا الشهادة الإدارية اللي خديت؟",
+        "reponse": "خاصك ترجع للمصلحة اللي عطاتها ليك وتطلب نسخة أخرى (نظير).",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La CNIE permet-elle d'accéder aux bibliothèques publiques ?",
+        "reponse": "Oui, elle est souvent utilisée pour l'inscription et la création de cartes de lecteur.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كتحتاج شهادة طبية؟",
+        "reponse": "غير بالنسبة للأشخاص اللي عندهم عجز وما قدروش يعطيو البصمات بشكل عادي.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على 'شهادة العوز'؟",
+        "reponse": "بناءً على بحث اجتماعي كيديرو المقدم ولا القائد باش يثبت حالة الضعف المادي.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Est-ce que le portail Watiqa est payant ?",
+        "reponse": "L'accès est gratuit, mais l'obtention des documents implique des frais de timbre et d'envoi.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها رقم الهاتف؟",
+        "reponse": "لا، رقم الهاتف ما كيتكتبش فالبطاقة وما كيتخزنش فالشريحة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لشهادة الإقامة لغرض الزواج؟",
+        "reponse": "نفس وثائق شهادة السكنى العادية (فاتورة، عقد كراء...).",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment mettre à jour son adresse sur le RNP ?",
+        "reponse": "Il faut se déplacer au centre de service aux citoyens de votre nouveau lieu de résidence.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها صورة مائية؟",
+        "reponse": "نعم، فيها عدة علامات أمان مائية كتشاف غير بالضوء فوق البنفسجي.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة الحياة الجماعية؟",
+        "reponse": "خاص يحضروا كاع الدراري الصغار مع الأب ولا الأم والدفتر العائلي.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Watiqa accepte-t-il les cartes prépayées ?",
+        "reponse": "Oui, toute carte bancaire marocaine active pour le paiement internet fonctionne.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية باش نصاوب 'السجل التجاري'؟",
+        "reponse": "نعم، هي الوثيقة الأساسية لتحديد هوية التاجر أو المسير.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا رفضوا يعطيوني شهادة السكنى؟",
+        "reponse": "خاصك تعرف السبب (غالبا نقص فالوثائق)، وتقدر تقدم تظلم للقائد أو العامل.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je commander l'acte de naissance de mon grand-père ?",
+        "reponse": "Oui, en tant que descendant, vous avez le droit de demander ses actes d'état civil.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها العنوان باللغة العربية فقط؟",
+        "reponse": "لا، العنوان مكتوب بالعربية والفرنسية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على نسخة من 'رسم الوفاة'؟",
+        "reponse": "من مكتب الحالة المدنية فين تسجلات الوفاة، بتقديم هوية طالب الوثيقة.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La puce de la CNIE peut-elle être désactivée ?",
+        "reponse": "Non, elle est soudée dans la carte et indissociable de celle-ci.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية باش نستلم الحوالات المالية؟",
+        "reponse": "نعم، وكالات تحويل الأموال ك تفرض البطاقة الوطنية كشرط أساسي للاستلام.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة متابعة الدراسة؟",
+        "reponse": "كتعطى من المدرسة أو الجامعة اللي كيقرا فيها الطالب، ماشي من المقاطعة.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment imprimer le reçu de commande Watiqa ?",
+        "reponse": "À la fin de la transaction, un bouton 'Imprimer le reçu' apparaît, et un mail est également envoyé.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها رقم مسار (Massar)؟",
+        "reponse": "لا، رقم مسار خاص بوزارة التعليم وما عندو علاقة بالبطاقة الوطنية.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة الضياع لمفاتيح السيارة؟",
+        "reponse": "كدير تصريح بالضياع عند البوليس بالبطاقة الوطنية ومعلومات السيارة.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je utiliser Watiqa si je ne connais pas mon numéro d'acte ?",
+        "reponse": "Il est préférable de l'avoir (disponible sur le livret de famille), sinon la recherche peut être infructueuse.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها فصيلة الدم مخبأة فالشريحة؟",
+        "reponse": "لا، فصيلة الدم معلومة غير موجودة تماما فالبطاقة الوطنية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا لقيت سمية الوالد غالطة فالحالة المدنية؟",
+        "reponse": "خاص مسطرة تصحيح إداري إذا كان الخطأ مادي، أو قضائي إذا كان جوهري.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment résilier son identité numérique ?",
+        "reponse": "Vous ne pouvez pas la résilier, mais vous pouvez réinitialiser vos accès en cas de besoin.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية للتسجيل فالنقل الحضري (الطوبيس)؟",
+        "reponse": "نعم، بالنسبة للاشتراكات الشهرية الخاصة بالطلبة أو الموظفين.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على شهادة العزوبة للخارج؟",
+        "reponse": "نفس المسطرة العادية، ولكن كيخص ترجمتها والمصادقة عليها من وزارة الخارجية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je commander l'acte de naissance de mon conjoint ?",
+        "reponse": "Oui, le conjoint fait partie des personnes habilitées à demander les actes de son partenaire.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها شعار المملكة؟",
+        "reponse": "نعم، شعار المملكة مطبوع فوسط البطاقة بتقنية ليزرية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لشهادة التخلي (Désistement)؟",
+        "reponse": "طلب مصادق عليه من الشخص اللي ك يتخلى، والبطاقة الوطنية للطرفين.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment changer son mot de passe MonE-ID ?",
+        "reponse": "Directement via l'application 'MonE-ID' installée sur votre smartphone.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كافية باش ندخل للملاعب الرياضية؟",
+        "reponse": "نعم، ك تستعمل للتحقق من هوية صاحب التذكرة فالمباريات الكبرى.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة 'عدم الملكية' للسيارة؟",
+        "reponse": "كتطلب من مصلحة تسجيل السيارات (نارسا) لإثبات أنك ما عندك حتى وسيلة نقل.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "La CNIE est-elle biométrique ?",
+        "reponse": "Oui, elle intègre des données biométriques (photo et empreintes) sécurisées.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها سنة انتهاء الصلاحية واضحة؟",
+        "reponse": "نعم، تاريخ الانتهاء مكتوب تحت تاريخ الإصدار فوجه البطاقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا تبحر ليا الوصل ديال لاكارط؟",
+        "reponse": "خاص تمشي لمركز الأمن فين دفعتي وتديهم البطاقة القديمة ولا إثبات هوية باش يعطيوك البطاقة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Puis-je utiliser Watiqa pour ma demande de passeport ?",
+        "reponse": "Watiqa fournit l'acte de naissance qui est une pièce nécessaire pour le passeport.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها العنوان باللغة الأمازيغية؟",
+        "reponse": "لا، المعلومات باللغة الأمازيغية ك تقتصر على 'المملكة المغربية'، 'البطاقة الوطنية للتعريف' والاسم والنسب.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نحصل على نسخة من 'عقد الكراء' مصادق عليها؟",
+        "reponse": "كتصادق عليها فالمقاطعة بحضور الطرفين (الكاري والمكري) والبطائق الوطنية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment savoir si ma commande Watiqa est en cours de traitement ?",
+        "reponse": "Consultez la rubrique 'Suivi de commande' sur le portail avec votre code de référence.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط ضرورية باش نشري تذكرة التران (ONCF) أونلاين؟",
+        "reponse": "لا، الاسم والإيميل كافيين، ولكن البطاقة ضرورية فالمراقبة داخل التران.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق المطلوبة لشهادة السكنى للقاصر؟",
+        "reponse": "شهادة السكنى ديال الأب ولا الأم، والدفتر العائلي وعقد الازدياد.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Quelle est l'utilité du code MRZ au dos de la CNIE ?",
+        "reponse": "Le MRZ (Machine Readable Zone) permet aux lecteurs optiques de lire rapidement vos données.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها معلومات عن الإعاقة؟",
+        "reponse": "لا، المعلومات الطبية ما كايناش فالبطاقة الوطنية.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة الاحتياج للمحكمة؟",
+        "reponse": "كدير طلب للقائد اللي كيدير بحث وكيعطيك شهادة إدارية تثبت الحالة المادية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on commander un acte de naissance pour une personne décédée ?",
+        "reponse": "Oui, par ses ayants droit pour les besoins de succession ou administratifs.",
+        "categorie": "Watiqa"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها رقم الـ CIN القديم فاش كنجدد؟",
+        "reponse": "نعم، رقم البطاقة الوطنية كيبقى ثابت طول الحياة وما كيتغيرش بالتجديد.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو ندير يلا مالقيتش راسي مسجل فالحالة المدنية؟",
+        "reponse": "خاصك دير مسطرة 'التسجيل المتأخر' فالمحكمة الابتدائية (حكم تصريحي).",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment valider son identité numérique à la banque ?",
+        "reponse": "En présentant sa CNIE et en utilisant le code PIN ou la biométrie via l'application partenaire.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط كافية للتسجيل فـ 'أمانة' لإرسال الطرود؟",
+        "reponse": "نعم، هي الوثيقة المطلوبة لتحديد هوية المرسل والمرسل إليه.",
+        "categorie": "Administratif"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "كيفاش نطلب شهادة 'عدم الزواج' للأجانب؟",
+        "reponse": "كيطلبوها من القنصلية ديالهم، والمغاربة اللي تزوجوا برا كايطلبوها من القنصلية المغربية.",
+        "categorie": "شواهد إدارية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Peut-on avoir deux CNIE valides en même temps ?",
+        "reponse": "Non, dès qu'une nouvelle carte est émise, l'ancienne est automatiquement désactivée dans le système.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "CNIE_Service",
+        "question": "واش لاكارط فيها أي معلومة على الدين؟",
+        "reponse": "لا، البطاقة الوطنية المغربية ما فيها حتى إشارة للديانة.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "source": "Mokataa_Digital",
+        "question": "شنو هي الوثائق لشهادة 'الوفاة الجماعية' (فحادث مثلا)؟",
+        "reponse": "خاص محضر من السلطات المختصة وشهادات الوفاة لكل شخص.",
+        "categorie": "الحالة المدنية"
+    },
+    {
+        "source": "watiqa_faq_v2",
+        "question": "Comment mettre à jour son nom de famille après un mariage ?",
+        "reponse": "Les femmes peuvent demander l'ajout du nom du mari (facultatif) lors du renouvellement de la CNIE.",
+        "categorie": "البطاقة الوطنية"
+    },
+    {
+        "question": "Quelle est la loi qui encadre la nouvelle génération de la CNIE (2.0) ?",
+        "reponse": "La CNIE est régie par la loi n° 04.20, promulguée par le Dahir n° 1.20.80 du 8 août 2020.",
+        "categorie": "Cadre Juridique"
+    },
+    {
+        "question": "À partir de quel âge la détention de la CNIE devient-elle obligatoire au Maroc ?",
+        "reponse": "L'obligation légale de détenir une CNIE s'applique désormais à tout citoyen marocain dès l'âge de 16 ans (au lieu de 18 ans auparavant).",
+        "categorie": "Conditions et Validité"
+    },
+    {
+        "question": "Est-il possible d'obtenir une CNIE pour un enfant mineur ou un nouveau-né ?",
+        "reponse": "Oui, l'obtention de la carte est facultative à tout âge, y compris pour les nouveau-nés et les jeunes enfants.",
+        "categorie": "Conditions et Validité"
+    },
+    {
+        "question": "Quelle est la durée de validité de la CNIE selon l'âge du titulaire ?",
+        "reponse": "La validité est de 10 ans pour les citoyens âgés de 12 ans ou plus, et de 7 ans maximum pour les enfants de moins de 12 ans.",
+        "categorie": "Conditions et Validité"
+    },
+    {
+        "question": "Une mère peut-elle établir la CNIE de son enfant mineur sans l'autorisation du père ?",
+        "reponse": "Oui, la jurisprudence et les directives ont évolué pour permettre aux mères d'accomplir ces formalités sans l'autorisation exclusive et préalable du père.",
+        "categorie": "Cadre Juridique"
+    },
+    {
+        "question": "Quels documents administratifs la CNIE remplace-t-elle selon l'article 11 de la loi 04.20 ?",
+        "reponse": "La présentation de la CNIE dispense théoriquement de fournir l'acte de naissance, le certificat de résidence, le certificat de vie et le certificat de nationalité.",
+        "categorie": "Simplification Administrative"
+    },
+    {
+        "question": "Quel matériau est utilisé pour fabriquer la nouvelle CNIE et pourquoi ?",
+        "reponse": "La carte est fabriquée en polycarbonate, un matériau monolithique qui se détruit en cas de tentative de délamination, rendant la falsification physique quasi impossible.",
+        "categorie": "Technologie et Sécurité"
+    },
+    {
+        "question": "Quelles sont les technologies de sécurité logiques intégrées à la carte ?",
+        "reponse": "Elle intègre une zone de lecture optique (MRZ) et une puce cryptographique sans contact (NFC) contenant les données biométriques et des certificats numériques.",
+        "categorie": "Technologie et Sécurité"
+    },
+    {
+        "question": "Comment activer son identité numérique sur smartphone ?",
+        "reponse": "Il faut utiliser l'application officielle 'Mon Identité Numérique' (ou 'Mon e-ID') et approcher la carte physique du smartphone équipé de la technologie NFC.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "question": "Le système de reconnaissance faciale envoie-t-il des données aux serveurs de l'État ?",
+        "reponse": "Non, le traitement biométrique s'effectue localement sur le téléphone du citoyen (Privacy by Design). Aucune vidéo ni gabarit facial n'est stocké centralement.",
+        "categorie": "Identité Numérique"
+    },
+    {
+        "question": "Quelle est la première étape obligatoire pour demander ou renouveler sa CNIE ?",
+        "reponse": "La prise de rendez-vous en ligne préalable via le portail officiel 'cnie.ma' est strictement obligatoire.",
+        "categorie": "Procédure d'Obtention"
+    },
+    {
+        "question": "Quelles sont les pièces de base à fournir pour une première demande ?",
+        "reponse": "Une copie du livret de famille (ou acte de naissance), 4 photographies d'identité aux normes OACI et le paiement des droits de timbre.",
+        "categorie": "Pièces à Fournir"
+    },
+    {
+        "question": "Quel est le tarif du droit de timbre pour la CNIE et comment se paye-t-il ?",
+        "reponse": "Le tarif standard est de 75 dirhams (DH). Le paiement tend à se généraliser sous forme d'e-timbre (code de 16 chiffres) acheté en ligne ou en agence.",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Que signifient les lettres au début du numéro de la CNIE (ex: A, B, E) ?",
+        "reponse": "Elles correspondent à un code géographique de rattachement initial : A (Rabat), B (Casablanca), D (Meknès), E (Marrakech), F (Oujda), G (Kénitra), etc.",
+        "categorie": "Technologie et Sécurité"
+    },
+    {
+        "question": "Que doit faire un citoyen à mobilité réduite pour obtenir sa carte ?",
+        "reponse": "Il peut demander un rendez-vous à domicile. Un agent de la DGSN se déplace avec une station d'enrôlement mobile sur présentation d'un justificatif médical.",
+        "categorie": "Procédure d'Obtention"
+    }
+]

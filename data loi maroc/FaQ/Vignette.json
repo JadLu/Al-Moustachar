@@ -1,0 +1,1382 @@
+[
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Qu'est-ce que la vignette automobile ?",
+        "reponse": "La vignette, officiellement appelée Taxe Spéciale Annuelle sur les Véhicules (TSAV), est un impôt annuel obligatoire pour tout véhicule à moteur circulant au Maroc.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que signifie l'abréviation TSAV ?",
+        "reponse": "TSAV signifie Taxe Spéciale Annuelle sur les Véhicules automobiles.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Qui est concerné par le paiement de la vignette ?",
+        "reponse": "Tout propriétaire (personne physique ou morale) d'un véhicule immatriculé au Maroc et circulant sur la voie publique.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La vignette est-elle un impôt local ou national ?",
+        "reponse": "C'est un impôt national perçu au profit du budget de l'État par la Direction Générale des Impôts (DGI).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que l'argent de la vignette va directement aux assurances ?",
+        "reponse": "Non, la TSAV est un impôt géré par la DGI. Elle n'a aucun lien avec votre prime d'assurance automobile.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La vignette est-elle obligatoire pour une voiture qui ne roule jamais et reste au garage ?",
+        "reponse": "Techniquement, tout véhicule immatriculé est soumis à la taxe, sauf s'il est formellement retiré de la circulation et radié du système d'immatriculation.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quelle administration est responsable de la collecte de la vignette ?",
+        "reponse": "C'est la Direction Générale des Impôts (DGI), relevant du Ministère de l'Économie et des Finances.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Dois-je payer la vignette si je n'utilise ma voiture que pendant l'été ?",
+        "reponse": "Oui, la taxe est annuelle et forfaitaire. Elle est due pour toute l'année, quelle que soit la durée d'utilisation du véhicule.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La vignette dépend-elle de la région où j'habite ?",
+        "reponse": "Non, les tarifs de la vignette sont nationaux et identiques partout au Maroc.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je diviser le paiement de la vignette en plusieurs mois ?",
+        "reponse": "Non, la vignette doit être payée en une seule fois pour l'année entière.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'une voiture avec plaque d'immatriculation étrangère doit payer la vignette marocaine ?",
+        "reponse": "Les véhicules de tourisme étrangers en admission temporaire n'ont pas à payer la TSAV marocaine. Ils sont régis par les douanes.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quelle est la base de calcul pour la vignette d'une voiture de tourisme ?",
+        "reponse": "Le calcul se base sur la puissance fiscale (exprimée en CV) et le type de carburant (Essence ou Gasoil).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où puis-je trouver la puissance fiscale de ma voiture ?",
+        "reponse": "Elle est inscrite sur votre Carte Grise (Certificat d'immatriculation) dans la case 'Puissance Fiscale' (CV).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que la marque de la voiture affecte le prix de la vignette ?",
+        "reponse": "Non, seule la puissance fiscale, le poids (pour les utilitaires) et le type de carburant comptent, pas la marque.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La valeur de la voiture neuve influence-t-elle la vignette ?",
+        "reponse": "Non, la valeur marchande du véhicule n'a aucun impact sur le montant de la TSAV.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Qu'est-ce qu'un véhicule de tourisme ?",
+        "reponse": "C'est un véhicule conçu principalement pour le transport de personnes, généralement de 5 à 9 places (voitures personnelles classiques).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les motos doivent-elles payer la vignette ?",
+        "reponse": "Les motos de petite cylindrée sont généralement exonérées, mais les grosses cylindrées sont soumises à une taxe spécifique.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Existe-t-il une vignette demi-tarif pour les étudiants ?",
+        "reponse": "Non, il n'existe aucune réduction tarifaire liée au statut socioprofessionnel du propriétaire (sauf certaines exonérations légales).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La vignette est-elle remboursable si la voiture est volée en février ?",
+        "reponse": "Non, la taxe payée reste acquise au Trésor Public, même si le véhicule est volé ou détruit au cours de l'année.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le coût de la vignette a-t-il augmenté en 2024 ?",
+        "reponse": "Les tarifs de base de la vignette n'ont pas subi d'augmentation majeure récente, ils restent stables selon les barèmes de la loi de finances.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un véhicule essence de moins de 8 CV ?",
+        "reponse": "Le tarif de la vignette pour un véhicule essence de moins de 8 CV est de 350 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un véhicule essence de 8 à 10 CV ?",
+        "reponse": "Pour un véhicule essence dont la puissance est comprise entre 8 et 10 CV, le tarif est de 650 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Combien coûte la vignette pour un véhicule essence de 11 à 14 CV ?",
+        "reponse": "Le montant de la vignette pour un véhicule essence de 11 à 14 CV s'élève à 3 000 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un véhicule essence de 15 CV et plus ?",
+        "reponse": "Pour les véhicules essence de 15 CV et plus, la vignette coûte 8 000 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Pourquoi la vignette des voitures essence est-elle moins chère que celle des diesels ?",
+        "reponse": "C'est une politique fiscale historique pour équilibrer le fait que le carburant essence est généralement plus taxé à la pompe que le gasoil.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Ma voiture essence fait 7 CV, je paie combien ?",
+        "reponse": "Puisqu'elle fait moins de 8 CV, vous devez payer 350 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Ma voiture essence fait exactement 8 CV, je paie le tarif de -8 ou de 8-10 ?",
+        "reponse": "Vous entrez dans la tranche 'De 8 à 10 CV', vous devez donc payer 650 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Pour une voiture de sport essence de 20 CV, quel est le montant ?",
+        "reponse": "Pour tout véhicule essence de 15 CV et plus, le tarif est plafonné à 8 000 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les tarifs essence s'appliquent-ils aux motos ?",
+        "reponse": "Non, les motocycles ont un barème spécifique différent de celui des voitures de tourisme.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Y a-t-il une surtaxe pour les très grosses cylindrées essence (ex: 30 CV) ?",
+        "reponse": "Non, au-delà de 15 CV, le tarif reste bloqué au plafond de 8 000 DH pour l'essence.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'une citadine essence 5 CV paie la même chose qu'une 7 CV ?",
+        "reponse": "Oui, toutes les voitures essence de moins de 8 CV paient le même forfait de 350 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le tarif essence de 3000 DH s'applique à partir de combien de CV ?",
+        "reponse": "Il s'applique à partir de 11 CV jusqu'à 14 CV inclus.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que se passe-t-il si la carte grise indique un mauvais carburant (ex: Essence au lieu de Diesel) ?",
+        "reponse": "Le système de la DGI calculera la taxe selon ce qui est inscrit sur la carte grise. Il faut corriger la carte grise au service des Mines.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les véhicules fonctionnant au GPL ont-ils le même tarif que l'essence ?",
+        "reponse": "Généralement, ils sont assimilés aux véhicules essence, sauf s'ils bénéficient de dispositions écologiques spécifiques (à vérifier).",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une berline essence de 10 CV paie 650 DH ou 3000 DH ?",
+        "reponse": "Elle fait partie de la tranche 'De 8 à 10 CV', elle paie donc 650 DH.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Y a-t-il une différence entre l'essence sans plomb et le super pour la vignette ?",
+        "reponse": "Non, la loi fiscale ne fait aucune distinction entre les différents types d'essence.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'une voiture de collection à essence paie ce tarif ?",
+        "reponse": "Si la voiture a plus de 25 ans et que c'est acté, elle peut être totalement exonérée de la vignette.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'installe un moteur essence plus puissant, la vignette augmente-t-elle ?",
+        "reponse": "Si vous modifiez le moteur, vous devez repasser aux Mines. Si la puissance fiscale (CV) augmente sur la carte grise, la vignette augmentera.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où payer la vignette de 350 DH pour ma voiture essence ?",
+        "reponse": "Vous pouvez la payer en ligne, via votre application bancaire, dans un GAB, ou dans les agences de transfert d'argent.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Pourquoi le saut tarifaire entre 10 CV et 11 CV essence est-il si grand ?",
+        "reponse": "La tranche de 11 CV et plus est considérée comme celle des véhicules de luxe ou de grande puissance, d'où la surtaxe fiscale.",
+        "categorie": "Tarifs - Essence"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un véhicule Diesel de moins de 8 CV ?",
+        "reponse": "Le tarif de la vignette pour un véhicule gasoil (diesel) de moins de 8 CV est de 700 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un véhicule Diesel de 8 à 10 CV ?",
+        "reponse": "Pour un véhicule diesel dont la puissance est comprise entre 8 et 10 CV, le tarif est de 1 500 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Combien coûte la vignette pour un véhicule Diesel de 11 à 14 CV ?",
+        "reponse": "Le montant de la vignette pour un véhicule diesel de 11 à 14 CV s'élève à 6 000 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un véhicule Diesel de 15 CV et plus ?",
+        "reponse": "Pour les véhicules diesel de 15 CV et plus, la vignette coûte 20 000 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Pourquoi la vignette Diesel coûte-t-elle si cher (20 000 DH) pour les grosses cylindrées ?",
+        "reponse": "C'est une mesure fiscale visant à taxer lourdement les véhicules de grand luxe très polluants (comme les gros SUV Diesel de plus de 15 CV).",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Ma voiture Diesel fait 7 CV, combien dois-je payer ?",
+        "reponse": "Puisqu'elle a moins de 8 CV, le montant de votre vignette est de 700 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon SUV Diesel fait 8 CV, je paie 700 DH ou 1500 DH ?",
+        "reponse": "Il fait partie de la tranche 'De 8 à 10 CV', vous devez donc payer 1 500 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une camionnette pick-up Diesel (ex: Toyota Hilux) paie-t-elle selon ce barème ?",
+        "reponse": "Non, les pick-ups sont généralement considérés comme des véhicules utilitaires, et leur vignette est calculée selon le poids (PTAC), pas les CV.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment savoir si mon 4x4 Diesel est taxé sur les CV ou le Poids ?",
+        "reponse": "Regardez la carte grise : si le type est 'Tourisme', vous payez selon les CV (donc très cher). Si c'est 'Utilitaire', vous payez selon le PTAC.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une Dacia Logan Diesel (6 CV) paie combien ?",
+        "reponse": "C'est un véhicule de moins de 8 CV, elle paie donc 700 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une voiture hybride-diesel paie-t-elle la vignette ?",
+        "reponse": "Les véhicules électriques ou hybrides (essence-électrique ou diesel-électrique) sont exonérés de la vignette automobile.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le tarif de 6000 DH (11-14 CV) s'applique-t-il à un Range Rover Diesel de 12 CV ?",
+        "reponse": "Oui, un véhicule de tourisme diesel de 12 CV paie 6 000 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'achète un véhicule diesel de 16 CV d'occasion, devrais-je payer 20 000 DH chaque année ?",
+        "reponse": "Oui, le tarif est de 20 000 DH par an pour tout véhicule de tourisme diesel de 15 CV et plus, quel que soit son âge (sauf si > 25 ans).",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les taxis (grands ou petits) paient-ils la vignette au tarif Diesel normal ?",
+        "reponse": "Non, les véhicules utilisés comme taxis sont exonérés de la TSAV.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un fourgon de transport de personnel (ex: Minibus 9 places) paie combien ?",
+        "reponse": "Si la carte grise mentionne 'Tourisme', il est soumis au barème Diesel classique en CV.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le barème Diesel a-t-il changé depuis l'année dernière ?",
+        "reponse": "Non, les tarifs (700, 1500, 6000, 20000 DH) sont en vigueur et inchangés depuis plusieurs années.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si ma voiture diesel a 14 CV, je paie 6000 DH ou 20000 DH ?",
+        "reponse": "Vous êtes dans la tranche 11 à 14 CV inclus, vous payez donc 6 000 DH.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les voitures de location (plaques VV) Diesel paient-elles le même tarif ?",
+        "reponse": "Oui, les véhicules de location courte durée paient la vignette selon le barème classique.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Qu'est-ce qui justifie qu'un Diesel de 8 CV paie plus du double qu'un Diesel de 7 CV ?",
+        "reponse": "Le législateur a créé des tranches fixes. Le passage de la tranche inférieure (700 DH) à la tranche moyenne (1500 DH) se fait dès le 8ème CV.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que je peux transformer ma voiture Tourisme 15 CV en Utilitaire pour payer moins cher ?",
+        "reponse": "Oui, c'reception est possible via une procédure de réception à titre isolé (modification des sièges) et passage aux Mines, mais la carte grise doit être changée.",
+        "categorie": "Tarifs - Diesel"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment est calculée la vignette pour les véhicules utilitaires et poids lourds ?",
+        "reponse": "Elle est calculée en fonction du Poids Total Autorisé en Charge (PTAC), indiqué sur la carte grise, et non en fonction des chevaux fiscaux (CV).",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un utilitaire dont le PTAC est inférieur à 3 tonnes ?",
+        "reponse": "Un utilitaire avec un PTAC de moins de 3 000 kg (3 tonnes) paie une vignette de 800 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le tarif pour un utilitaire avec un PTAC entre 3 et 5 tonnes ?",
+        "reponse": "Pour un PTAC allant de 3 000 kg à 5 000 kg inclus, le tarif est de 1 200 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Combien coûte la vignette pour un camion entre 5 et 9 tonnes ?",
+        "reponse": "Pour un PTAC allant de 5 000 kg (exclus) à 9 000 kg inclus, la TSAV est de 2 400 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Et pour les gros camions de plus de 9 tonnes de PTAC ?",
+        "reponse": "Tout véhicule utilitaire avec un PTAC supérieur à 9 000 kg (9 tonnes) doit payer 4 800 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment savoir si mon Pick-up est un véhicule utilitaire ?",
+        "reponse": "Vérifiez votre carte grise : la rubrique 'Type' ou 'Catégorie' doit mentionner 'Camionnette' ou 'Utilitaire' ou 'Tracteur'.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les tracteurs agricoles paient-ils la vignette ?",
+        "reponse": "Non, le matériel agricole (y compris les tracteurs) est exonéré de la TSAV.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon camion fait 10 000 kg, combien je paie ?",
+        "reponse": "Il dépasse 9 tonnes, vous paierez donc 4 800 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les autocars et bus de transport public paient-ils la vignette ?",
+        "reponse": "Les véhicules affectés au transport public en commun de voyageurs sont généralement exonérés.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'un fourgon (genre Fiat Ducato) paie selon les CV ou le PTAC ?",
+        "reponse": "S'il est immatriculé en tant qu'utilitaire/fourgonnette, il paiera selon son PTAC (généralement 800 DH ou 1200 DH selon la taille).",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Qu'est-ce que le PTAC exactement ?",
+        "reponse": "Le Poids Total Autorisé en Charge (PTAC) est le poids maximum que le véhicule peut atteindre, incluant le véhicule à vide, les passagers et la marchandise.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où trouver le PTAC sur ma carte grise ?",
+        "reponse": "Le PTAC est généralement indiqué au dos de la carte grise, souvent exprimé en kilogrammes (ex: 2950 kg).",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si mon PTAC est de 2990 kg, je paie 800 ou 1200 DH ?",
+        "reponse": "Puisqu'il est strictement inférieur à 3000 kg, vous payez 800 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les remorques doivent-elles payer une vignette ?",
+        "reponse": "Les remorques ayant une immatriculation propre (généralement PTAC > 750 kg) ne paient pas de vignette séparée si elles sont attelées à un tracteur qui la paie.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un tracteur routier (semi-remorque) paie combien ?",
+        "reponse": "Il paie selon le PTRA (Poids Total Roulant Autorisé), souvent classé dans la catégorie > 9 tonnes, soit 4 800 DH.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les véhicules de chantier (pelleteuses) paient-ils la vignette ?",
+        "reponse": "Les engins de travaux publics qui ne circulent pas normalement sur la voie publique ou qui ont un statut spécial peuvent en être dispensés.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une ambulance privée paie-t-elle la vignette ?",
+        "reponse": "Non, les ambulances sont généralement exonérées de la TSAV.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un corbillard paie-t-il la vignette ?",
+        "reponse": "Non, les véhicules aménagés pour le transport des morts sont exonérés.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'ai un véhicule de 4x4 (Tourisme) lourd, est-ce le poids ou les CV qui comptent ?",
+        "reponse": "C'est la désignation 'Tourisme' qui prime, le tarif se calculera donc sur la puissance fiscale (CV), ce qui est beaucoup plus cher.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le carburant (Diesel/Essence) change-t-il le prix pour les véhicules utilitaires ?",
+        "reponse": "Non, pour les véhicules utilitaires (taxés au poids), la DGI ne fait pas la distinction entre essence et gasoil.",
+        "categorie": "Tarifs - Poids Lourds et Utilitaires"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les véhicules électriques paient-ils la vignette ?",
+        "reponse": "Non, les véhicules fonctionnant exclusivement à l'énergie électrique sont exonérés de la vignette.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les véhicules hybrides sont-ils exonérés ?",
+        "reponse": "Oui, les véhicules à moteur hybride (électrique-thermique) bénéficient également de l'exonération de la TSAV.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Dois-je faire une démarche pour bénéficier de l'exonération (Hybride/Électrique) ?",
+        "reponse": "L'exonération est généralement automatique dans le système DGI basé sur les données de la carte grise, mais il est recommandé d'avoir l'attestation d'exonération.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où obtenir une attestation d'exonération de la vignette ?",
+        "reponse": "Elle peut être éditée et téléchargée gratuitement sur le site www.vignette.ma.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les voitures anciennes ou de collection paient-elles la vignette ?",
+        "reponse": "Les véhicules dont l'âge dépasse 25 ans sont totalement exonérés de la vignette.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment prouver que mon véhicule a plus de 25 ans ?",
+        "reponse": "L'âge est calculé automatiquement à partir de la date de première mise en circulation indiquée sur la carte grise.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les personnes en situation de handicap sont-elles exonérées ?",
+        "reponse": "Oui, mais sous des conditions très strictes (véhicules spécialement aménagés ou acquis avec une exonération douanière spécifique).",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les taxis doivent-ils payer la vignette ?",
+        "reponse": "Non, les petits taxis et les grands taxis en service régulier sont exonérés.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les voitures de l'État et des ministères paient-elles la vignette (Plaque Rouge) ?",
+        "reponse": "Non, les véhicules appartenant à l'État, aux collectivités locales et aux établissements publics sont exonérés.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les véhicules diplomatiques (Plaque CD) sont-ils exonérés ?",
+        "reponse": "Oui, les véhicules du corps diplomatique et consulaire bénéficient d'une exonération.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les camions de pompiers paient-ils la vignette ?",
+        "reponse": "Non, les véhicules d'intervention de la protection civile sont exemptés.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les ambulances et véhicules de la Croix-Rouge / Croissant-Rouge sont-ils exonérés ?",
+        "reponse": "Oui, ils sont exemptés par la loi.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'une auto-école bénéficie d'une exonération ?",
+        "reponse": "Non, les véhicules destinés à l'apprentissage de la conduite paient normalement leur vignette.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai une moto 125cc, dois-je payer la vignette ?",
+        "reponse": "Généralement, seuls les gros cylindres (souvent > 125cc ou selon un barème spécifique) sont soumis à une taxe.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une voiture saisie par la justice doit-elle payer la vignette ?",
+        "reponse": "Tant qu'elle n'est pas radiée, la taxe continue à courir, bien que des arrangements existent si la saisie est prolongée.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon véhicule est en panne depuis 2 ans, puis-je être exonéré ?",
+        "reponse": "Non, l'immobilité du véhicule ne donne pas droit à l'exonération. Il faut le radier officiellement des registres.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les véhicules de location (Tourisme) sont-ils exonérés ?",
+        "reponse": "Non, ils sont soumis à la vignette.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une association à but non lucratif doit-elle payer la vignette pour son fourgon ?",
+        "reponse": "Sauf si l'association est spécifiquement listée dans les exceptions (comme le Croissant-Rouge), elle paie la vignette.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je rouler sans quittance si mon véhicule est exonéré ?",
+        "reponse": "Vous n'avez pas de reçu de paiement, mais vous pouvez imprimer une 'Attestation d'Exonération' sur vignette.ma à présenter lors d'un contrôle.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'achète un véhicule exonéré (ex: hybride), dois-je payer des frais d'enregistrement de vignette ?",
+        "reponse": "Non, la TSAV est gratuite pour les hybrides.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quelle est la période légale pour payer la vignette ?",
+        "reponse": "La vignette doit être payée chaque année entre le 1er et le 31 janvier.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que se passe-t-il si le 31 janvier tombe un jour férié ou un week-end ?",
+        "reponse": "Le délai de paiement est systématiquement prolongé jusqu'au premier jour ouvrable suivant.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je payer ma vignette en décembre pour l'année suivante ?",
+        "reponse": "En général, le système s'ouvre pour la nouvelle année vers fin décembre ou le 1er janvier.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le délai de paiement si j'achète une voiture neuve en mars ?",
+        "reponse": "Vous avez un délai de 30 jours à compter de la date du récépissé de dépôt du dossier de la carte grise (carte provisoire) pour payer la vignette.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'achète une voiture d'occasion en février, dois-je payer la vignette ?",
+        "reponse": "La vignette de l'année en cours aurait dû être payée par l'ancien propriétaire en janvier. S'il ne l'a pas fait, la dette reste attachée au véhicule et c'est à vous de régler (avec les pénalités).",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si la voiture est mise en circulation le 15 décembre, dois-je payer la vignette pour l'année entière ?",
+        "reponse": "Non, pour les véhicules neufs, la taxe est calculée au prorata des mois restants. En décembre, vous paierez une fraction minime (1/12) pour l'année en cours.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Dois-je payer la vignette d'une voiture neuve avant de recevoir les plaques définitives ?",
+        "reponse": "Oui, avec l'immatriculation provisoire (WW) et le récépissé, vous devez payer la vignette dans les 30 jours.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le délai du 31 janvier s'applique-t-il aussi aux poids lourds ?",
+        "reponse": "Il existe parfois des dispositions de paiement fractionné (semestriel) pour les camions et autocars, mais la première échéance reste fin janvier.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Peut-on payer la vignette le 1er février sans pénalité si le 31 janvier est un jeudi ?",
+        "reponse": "Non. Si le 31 janvier est un jour ouvrable régulier, tout paiement effectué à partir du 1er février subira des pénalités de retard.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les banques ferment à 15h, comment payer le soir du 31 janvier ?",
+        "reponse": "Vous pouvez payer jusqu'à 23h59 via votre application bancaire (Mobile Banking), les Guichets Automatiques (GAB) ou le site internet de la DGI.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'on m'envoie un rappel à la maison pour payer la vignette ?",
+        "reponse": "Non, le paiement de la vignette est une démarche déclarative et spontanée. C'est à vous de vous en rappeler en janvier.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je suis à l'étranger tout le mois de janvier, comment faire ?",
+        "reponse": "Vous pouvez payer en ligne depuis l'étranger via votre e-banking ou demander à un proche au Maroc de payer pour vous avec le numéro de la carte grise.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai importé une voiture, quel est le délai pour payer la TSAV ?",
+        "reponse": "Le délai est de 30 jours à compter de la date de dédouanement (mise en libre pratique).",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'achète une voiture neuve le 20 janvier, je paie toute l'année ?",
+        "reponse": "Oui, vous paierez l'intégralité de l'année puisque la mise en circulation a lieu dès le mois de janvier.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je vérifier en ligne si je suis dans les délais ?",
+        "reponse": "Oui, en saisissant votre immatriculation sur l'application de votre banque, le montant exact (avec ou sans pénalités) s'affichera.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La police peut-elle me verbaliser le 15 janvier pour la vignette de la même année ?",
+        "reponse": "Non, durant tout le mois de janvier, vous avez un délai légal. Les contrôles pour l'année en cours commencent généralement le 1er février.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je conteste une erreur de la DGI, le délai est-il suspendu ?",
+        "reponse": "Non, il vaut mieux payer pour éviter les majorations automatiques, puis déposer une réclamation pour remboursement si vous êtes dans votre droit.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Combien de temps a le nouveau propriétaire pour régulariser les impayés de l'ancien ?",
+        "reponse": "Le système de transfert de propriété est souvent bloqué s'il y a des impayés. Il faut donc payer immédiatement pour pouvoir refaire la carte grise.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le reçu délivré par l'agence Cash Plus est-il valable immédiatement ?",
+        "reponse": "Oui, dès le paiement, la mise à jour est instantanée dans les serveurs de la DGI.",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je payer la vignette par anticipation en novembre pour l'année suivante ?",
+        "reponse": "Non, la base de données de la DGI pour l'année N+1 n'est généralement ouverte qu'en toute fin d'année (fin décembre).",
+        "categorie": "Délais de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où puis-je payer ma vignette automobile ?",
+        "reponse": "Via les Guichets Automatiques Bancaires (GAB), le e-banking, le mobile banking, les agences de paiement de proximité (Cash Plus, Wafacash, Barid Cash), ou en ligne sur le portail de la DGI.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je payer la vignette directement au bureau des Impôts (Perception) ?",
+        "reponse": "Non. Depuis 2016, les paiements physiques de la vignette ne se font plus dans les perceptions de la DGI, mais via les banques et les points de paiement partenaires.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quelles informations dois-je fournir pour payer ?",
+        "reponse": "Il vous suffit de fournir le numéro d'immatriculation du véhicule, sa puissance fiscale, et le type de carburant.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Y a-t-il des frais supplémentaires quand je paie dans une agence ou sur internet ?",
+        "reponse": "Oui, les canaux de paiement partenaires appliquent des frais de service (généralement 5,50 DH TTC) qui s'ajoutent au montant de la vignette.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que je peux payer par carte bancaire internationale ?",
+        "reponse": "Certaines plateformes en ligne acceptent les cartes étrangères, mais il est plus sûr d'utiliser une carte marocaine ou de payer en espèces dans une agence.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Peut-on payer par chèque dans une agence Cash Plus ?",
+        "reponse": "Non, les paiements dans les agences de proximité se font exclusivement en espèces.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le paiement via application bancaire (CIH, Attijari, BP...) engendre-t-il des frais ?",
+        "reponse": "Oui, même via votre application bancaire, les frais d'intermédiation de 5,50 DH sont généralement appliqués.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je payer pour quelqu'un d'autre ?",
+        "reponse": "Absolument. Il n'y a pas besoin d'être le propriétaire, vous avez juste besoin des informations de la carte grise pour payer.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment payer la vignette pour une voiture de l'étranger avec des plaques d'immatriculation provisoires (WW) ?",
+        "reponse": "Lors du paiement, il y a une option spéciale 'Véhicule en WW' où vous entrez le numéro WW délivré par le concessionnaire.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que faire si l'application de ma banque m'affiche 'Véhicule introuvable' ?",
+        "reponse": "Vérifiez que vous avez saisi l'immatriculation correctement (les lettres en arabe doivent correspondre). Si le problème persiste, adressez-vous à l'administration fiscale.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je payer ma vignette de 20 000 DH en espèces ?",
+        "reponse": "Pour des montants aussi élevés, les agences acceptent les espèces, mais il peut y avoir des règles de lutte contre le blanchiment ; le virement ou le paiement bancaire est recommandé.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que Barid Al-Maghrib (La Poste) accepte le paiement des vignettes ?",
+        "reponse": "Oui, les agences de La Poste et Barid Cash font partie du réseau partenaire.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment faire si j'ai un Macaron diplomatique ?",
+        "reponse": "Les véhicules diplomatiques étant exonérés, aucune démarche de paiement n'est requise via ces canaux.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je paie via un GAB, la machine va-t-elle imprimer un ticket qui sert de reçu ?",
+        "reponse": "Oui, le ticket du GAB sert de preuve de paiement provisoire, mais vous pourrez ensuite télécharger votre quittance officielle sur internet.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le paiement est-il sécurisé sur internet ?",
+        "reponse": "Oui, les paiements via le portail de la DGI (mavignette.ma ou le CMI) utilisent le protocole sécurisé 3D Secure.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que je peux demander un paiement différé ?",
+        "reponse": "Non, aucun crédit ou facilité de paiement n'est accordé pour le règlement de la vignette.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que veut dire 'Erreur système de la DGI' lors du paiement ?",
+        "reponse": "C'est souvent une surcharge des serveurs (surtout fin janvier). Il faut réessayer quelques heures plus tard.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Je veux payer deux voitures en même temps, est-ce possible ?",
+        "reponse": "Vous devez effectuer deux transactions séparées (une par immatriculation), et les frais de 5,50 DH s'appliqueront deux fois.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un MRE (Marocain Résidant à l'Étranger) peut-il payer sa vignette depuis la France ?",
+        "reponse": "Oui, via l'application de sa banque marocaine ou sur le portail en ligne de la DGI avec une carte marocaine.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "L'agence de paiement peut-elle corriger la puissance fiscale si elle est erronée ?",
+        "reponse": "Non, l'agence n'a aucun pouvoir de modification. Elle ne fait que lire la base de données de la DGI. Il faut s'adresser au centre d'immatriculation.",
+        "categorie": "Modes de Paiement"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'on donne encore le macaron autocollant pour le pare-brise ?",
+        "reponse": "Non, le macaron autocollant (le fameux 'papier coloré') a été définitivement supprimé en 2016 au Maroc.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment prouver à la police que j'ai payé la vignette ?",
+        "reponse": "Le paiement est numérisé. En cas de contrôle, la police peut vérifier via son système informatique. Toutefois, il faut présenter le reçu de paiement ou l'attestation imprimée.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où puis-je obtenir l'attestation officielle de paiement ?",
+        "reponse": "Vous pouvez la télécharger et l'imprimer gratuitement sur le site web officiel : www.vignette.ma.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-il obligatoire d'imprimer l'attestation de paiement depuis vignette.ma ?",
+        "reponse": "Bien que le système soit informatisé, le code de la route exige de présenter un document justificatif. Il est donc fortement recommandé de l'imprimer et de le garder avec la carte grise.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai payé par application, une capture d'écran suffit-elle ?",
+        "reponse": "Une capture d'écran peut dépanner, mais pour éviter tout problème lors d'un contrôle, imprimez l'attestation avec code QR depuis vignette.ma.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que faire si j'ai perdu mon reçu de paiement Cash Plus ?",
+        "reponse": "Aucun problème, vous pouvez générer une nouvelle attestation officielle à tout moment sur vignette.ma en rentrant vos informations.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le ticket du guichet bancaire (GAB) s'efface vite, que faire ?",
+        "reponse": "C'est normal avec l'encre thermique. Ne le gardez pas, allez plutôt télécharger et imprimer la quittance au format A4 sur internet.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "L'attestation sur vignette.ma n'apparaît pas alors que j'ai payé, pourquoi ?",
+        "reponse": "Il faut parfois un délai de 24 à 48 heures pour que la transaction remonte de la banque vers le serveur de la DGI.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "À quoi sert le Code QR sur l'attestation imprimée ?",
+        "reponse": "Il permet aux agents de contrôle (police, gendarmerie) de scanner le document pour vérifier son authenticité instantanément.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si ma voiture est exonérée, ai-je un document à présenter ?",
+        "reponse": "Oui, vous devez télécharger et imprimer une 'Attestation d'Exonération' sur le même site (vignette.ma).",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Faut-il payer pour télécharger la quittance sur le site ?",
+        "reponse": "Non, l'édition et le téléchargement de la quittance sur le site officiel de la DGI sont totalement gratuits.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Doit-on coller l'attestation imprimée sur le pare-brise ?",
+        "reponse": "Non, l'attestation doit simplement être pliée et rangée dans la boîte à gants, parmi les autres papiers du véhicule (assurance, carte grise).",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La police me réclame l'ancienne vignette de l'année dernière. Est-ce normal ?",
+        "reponse": "Vous êtes tenu de justifier le paiement de l'année en cours. Mais lors de transactions (vente), les reçus des années précédentes peuvent être exigés par l'acheteur.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je montrer le PDF sur mon smartphone au policier ?",
+        "reponse": "En théorie oui, mais il est toujours préférable d'avoir une copie papier pour accélérer le contrôle et éviter les soucis de batterie/écran.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le site vignette.ma me demande un Numéro de Reçu, c'est quoi ?",
+        "reponse": "Ce n'est pas obligatoire, vous pouvez faire la recherche uniquement avec le numéro d'immatriculation, la puissance et le type de carburant.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai un véhicule immatriculé W18, puis-je trouver le reçu en ligne ?",
+        "reponse": "Oui, l'option de plaque provisoire (WW ou W18) est disponible dans le menu déroulant du site vignette.ma.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon reçu d'agence a une erreur sur la marque de la voiture, est-ce grave ?",
+        "reponse": "Si l'immatriculation et les CV sont corrects, la marque importe peu pour la TSAV. Mais une erreur de plaque est grave.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'une autre personne peut télécharger mon attestation si elle a ma plaque ?",
+        "reponse": "Oui, l'accès à l'attestation sur vignette.ma est public si on connait l'immatriculation et la motorisation.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je change de plaque, dois-je réimprimer une quittance ?",
+        "reponse": "La TSAV est liée à l'immatriculation au moment du paiement. Si vous faites une nouvelle immatriculation, l'administration fiscale fera le lien.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le papier du contrôle technique prouve-t-il que j'ai payé la vignette ?",
+        "reponse": "Non, le centre de visite technique vérifie l'état de la voiture, il ne s'occupe pas des impôts de la DGI.",
+        "categorie": "Preuve et Quittance"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quelle est la pénalité pour un paiement de vignette après le 31 janvier ?",
+        "reponse": "Un retard de paiement entraîne une majoration de 15% pour le premier mois de retard.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que se passe-t-il si j'ai plusieurs mois de retard (ex: paiement en juin) ?",
+        "reponse": "Vous paierez la majoration de 15% pour le premier mois, plus 0,5% supplémentaire pour chaque mois ou fraction de mois de retard additionnel.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Quel est le montant minimum de la pénalité de retard ?",
+        "reponse": "La pénalité de retard ne peut en aucun cas être inférieure à 100 DH.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si ma vignette coûte 350 DH (Essence 7 CV), quelle sera la pénalité en février ?",
+        "reponse": "15% de 350 DH = 52,5 DH. Or, le minimum légal est de 100 DH. Donc vous paierez 350 + 100 = 450 DH.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Et pour une vignette de 6000 DH (Diesel 12 CV) payée en février ?",
+        "reponse": "15% de 6000 DH = 900 DH. Vous paierez un total de 6900 DH.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Que se passe-t-il si la police m'arrête en février et que je n'ai pas payé ?",
+        "reponse": "En plus de devoir payer la vignette et ses majorations fiscales (15%), la police vous dressera une contravention et saisira souvent la carte grise.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Ma voiture peut-elle être mise à la fourrière pour défaut de vignette ?",
+        "reponse": "Oui, la circulation sans paiement de la TSAV donne le droit aux autorités de mettre le véhicule en fourrière jusqu'au paiement.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Combien d'années de retard la DGI peut-elle réclamer ?",
+        "reponse": "Le droit de prescription pour les impôts au Maroc est généralement de 4 ans. La DGI peut exiger les 4 dernières années impayées.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-il possible de demander une annulation des pénalités ?",
+        "reponse": "Les majorations de retard sont automatiques. Il est très difficile d'obtenir une remise gracieuse sauf en cas d'erreur de l'administration elle-même.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai oublié de payer depuis 2 ans, puis-je payer juste l'année en cours ?",
+        "reponse": "Non, le système informatique de paiement vous obligera à solder d'abord les années antérieures (avec majorations) avant d'accepter le paiement de l'année en cours.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La pénalité s'applique-t-elle si la voiture était au garage pendant des mois ?",
+        "reponse": "Oui, tant que la voiture est immatriculée, les retards courent, même si la voiture était accidentée ou immobilisée.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un véhicule de location avec retard paie-t-il des pénalités ? Qui paie ?",
+        "reponse": "C'est l'entreprise de location (propriétaire sur la carte grise) qui est responsable fiscalement des pénalités, pas le client locataire temporaire.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'ai contesté un PV injuste, la majoration de la vignette est-elle bloquée ?",
+        "reponse": "Non, un PV routier n'a rien à voir avec la DGI. Les majorations fiscales courront toujours.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je suis arrêté, puis-je payer la vignette directement au policier ?",
+        "reponse": "Non, vous devez payer la contravention policière (l'amende routière), puis aller payer la vignette (et ses 15% de pénalité) à la banque ou en agence.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment le système bancaire calcule la pénalité ?",
+        "reponse": "Tout est automatisé. Si vous vous connectez à votre application le 1er février, le montant affiché inclura déjà les +15%.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La DGI envoie-t-elle des huissiers pour la vignette impayée ?",
+        "reponse": "Pour les grandes flottes de véhicules d'entreprises, la DGI peut engager des procédures de recouvrement forcé (Saisie Avis à Tiers Détenteur).",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce que je peux vendre ma voiture si je n'ai pas payé la vignette ?",
+        "reponse": "L'acheteur ne pourra pas transférer la carte grise à son nom (mutation) tant que la situation fiscale du véhicule n'est pas régularisée.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une fausse quittance téléchargée ou photoshopée, quel est le risque ?",
+        "reponse": "C'est un délit pénal grave (faux et usage de faux dans un document officiel) passible d'emprisonnement, et les policiers peuvent vérifier le Code QR.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un défaut de vignette entraîne-t-il un retrait de points sur le permis ?",
+        "reponse": "Non, c'est une infraction fiscale et financière, elle n'entraîne pas de perte de points sur le permis de conduire.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je prouve que j'étais à l'hôpital en janvier, puis-je éviter les 15% ?",
+        "reponse": "Le système fiscal est rigide. Il n'y a pas d'exceptions automatiques. Vous pouvez formuler une requête au directeur régional des impôts, sans garantie de succès.",
+        "categorie": "Pénalités de Retard"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'achète une voiture en cours d'année, dois-je payer la vignette de l'année ?",
+        "reponse": "L'ancien propriétaire aurait dû la payer en janvier. Demandez-lui toujours la quittance. Si elle n'est pas payée, vous ne pourrez pas faire la mutation sans la payer vous-même.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je faire le transfert de carte grise sans prouver que la vignette est payée ?",
+        "reponse": "Non, les services des Mines (Centre d'immatriculation) vérifient informatiquement que la vignette est à jour avant d'accepter le transfert.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai acheté un véhicule neuf (WW) en décembre. Dois-je payer la vignette ?",
+        "reponse": "Oui, mais vous ne paierez qu'une fraction pour le mois de décembre, appelée douzième (1/12). Puis, en janvier, vous paierez pour l'année nouvelle.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Lors d'une vente, l'ancien propriétaire peut-il récupérer l'argent de la vignette pour les mois restants ?",
+        "reponse": "Non, la TSAV est due pour l'année entière et reste attachée au véhicule. Aucun remboursement au prorata n'est possible.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Je change la plaque de la ville A vers la ville B, dois-je repayer ?",
+        "reponse": "Non, la vignette est acquise pour l'année. Une fois la mutation faite, l'historique suit le véhicule dans le système.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le vendeur refuse de me donner la quittance, comment savoir s'il a payé ?",
+        "reponse": "Vous pouvez vérifier vous-même en allant sur vignette.ma, ou en essayant de faire une simulation de paiement sur votre application bancaire.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une voiture importée (Dédouanée en mai) paie-t-elle l'année entière ?",
+        "reponse": "Non, elle paie au prorata des mois restants de l'année (de mai à décembre).",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Qui doit payer la vignette lors d'un achat en crédit-bail (Leasing) ?",
+        "reponse": "C'est le locataire (utilisateur) qui s'occupe de payer la vignette, bien que la carte grise soit au nom de la société de financement.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon dossier de carte grise est en cours de traitement, comment payer la vignette ?",
+        "reponse": "Vous pouvez payer avec le numéro provisoire WW ou l'ancienne immatriculation (si achat d'occasion), car la dette suit le numéro de châssis.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si j'achète un véhicule aux enchères de l'État (Domaines), les vignettes impayées sont-elles annulées ?",
+        "reponse": "Généralement, l'acquisition d'un véhicule des domaines purge les dettes fiscales antérieures, mais il faut bien vérifier les clauses de vente.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si je lègue ma voiture à mon fils, doit-il repayer la vignette de l'année ?",
+        "reponse": "Non, le paiement est attaché au véhicule, pas à la personne. Le véhicule est en règle pour l'année.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment payer la vignette d'une moto neuve sans plaque ?",
+        "reponse": "Vous attendez d'obtenir le titre de propriété ou l'immatriculation provisoire pour pouvoir l'insérer dans le système bancaire.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le garage où j'ai acheté ma voiture d'occasion doit-il me donner la vignette de l'année ?",
+        "reponse": "La vente d'un véhicule d'occasion implique que ses documents (assurance en cours, vignette) soient en règle, sinon cela doit être négocié dans le prix.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'achète un vieux camion, puis-je me contenter de payer juste cette année pour circuler ?",
+        "reponse": "Non, lors de la demande de mutation (changement de propriétaire), l'ordinateur bloquera si des années précédentes sont impayées.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "En cas de vol de mon véhicule, dois-je continuer à payer la vignette ?",
+        "reponse": "Vous devez déposer une déclaration de vol à la police et demander une mise en opposition à l'administration pour geler les futures taxes.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon véhicule a été déclaré épave (VGE) suite à un accident. La vignette continue ?",
+        "reponse": "Il faut radier le véhicule (remettre la carte grise aux Mines et obtenir un certificat de destruction) pour stopper l'impôt.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Peut-on payer la vignette en ligne pour un véhicule en cours de dédouanement ?",
+        "reponse": "Le véhicule doit d'abord être inscrit dans le système avec sa plaque WW ou sa plaque marocaine définitive.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La DGI a-t-elle accès aux données de vente de véhicules ?",
+        "reponse": "Oui, il y a une interconnexion entre le Ministère de l'Équipement (Centre d'immatriculation) et la Direction Générale des Impôts.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment faire si l'immatriculation comporte des chiffres arabes non pris en compte par le clavier du GAB ?",
+        "reponse": "Les claviers des GAB ont des correspondances numériques ou des menus spéciaux pour sélectionner la lettre arabe (Alif, Ba, etc.).",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Je veux acheter une voiture de sport d'occasion de 16 CV (Diesel). Qu'est-ce qui m'attend ?",
+        "reponse": "Vérifiez que la vignette de 20 000 DH de l'année a été payée. Sinon, c'est vous qui devrez régler ce montant astronomique avant toute mutation.",
+        "categorie": "Achat et Vente (Mutation)"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment corriger une erreur de CV sur la quittance ?",
+        "reponse": "L'erreur vient de la carte grise. Allez au centre de visite technique ou au centre d'immatriculation pour corriger la carte, puis adressez-vous à la DGI.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "J'ai payé la vignette deux fois par erreur (ex: bug internet), comment être remboursé ?",
+        "reponse": "Vous devez formuler une demande de restitution (remboursement) avec les deux reçus au bureau régional des impôts.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Combien de temps prend un remboursement pour double paiement ?",
+        "reponse": "La procédure administrative de restitution peut être longue (souvent plusieurs mois).",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "La banque a prélevé l'argent mais m'a affiché 'Échec'. Que faire ?",
+        "reponse": "Vérifiez sur vignette.ma si le paiement a été enregistré. Si non, faites une réclamation auprès de votre banque pour annuler le débit.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je changer la date d'immatriculation sur le système pour échapper aux pénalités ?",
+        "reponse": "Impossible, c'est informatisé au niveau du Ministère de l'Équipement.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où déposer une réclamation pour un montant de vignette abusif ?",
+        "reponse": "Les réclamations se font au niveau des bureaux d'accueil de la Direction Générale des Impôts (DGI) de votre ville.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'une voiture avec un moteur changé est repérée par le système ?",
+        "reponse": "Si le moteur est modifié mais non déclaré aux Mines, la carte grise affiche l'ancienne puissance. En cas de contrôle technique ou policier, c'est un délit (non-conformité).",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Comment faire valoir mon droit d'exonération si on me réclame l'impôt ?",
+        "reponse": "Présentez l'attestation d'exonération. Si le système bancaire vous réclame un paiement, il faut aller à la DGI pour mettre à jour la base de données.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Le site vignette.ma est planté, comment faire ?",
+        "reponse": "Cela arrive fin janvier. Privilégiez les agences Cash Plus/Wafacash qui ont souvent des accès directs (terminaux TPE) moins saturés.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "L'application me dit 'Veuillez vous rapprocher de la DGI'. Pourquoi ?",
+        "reponse": "Généralement, c'est un blocage lié à une anomalie sur l'immatriculation, des années très anciennes non payées, ou un changement de statut du véhicule.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon reçu mentionne le mauvais propriétaire mais la bonne plaque.",
+        "reponse": "Cela arrive lors de ventes récentes. C'est l'immatriculation qui compte. Le paiement reste valide pour la voiture.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Un véhicule du corps diplomatique vendu à un particulier doit-il payer la vignette ?",
+        "reponse": "Dès qu'il perd son statut CD et obtient une plaque civile (dédouanement), il devient soumis à la TSAV (au prorata des mois restants).",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Une voiture de collection (< 25 ans mais modèle rare) est-elle exonérée ?",
+        "reponse": "Non, l'unique critère légal d'exonération pour la collection est l'âge du véhicule (plus de 25 ans calendaires).",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Les voitures de rallye paient-elles la TSAV ?",
+        "reponse": "Si elles circulent sur la voie publique et ont une plaque standard, oui. Si elles sont limitées à des circuits fermés (non immatriculées), non.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Puis-je déduire le montant de la vignette de mes impôts d'entreprise ?",
+        "reponse": "Oui, pour les entreprises, la TSAV est une charge déductible du résultat fiscal si le véhicule est affecté à l'activité professionnelle.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Est-ce qu'on peut payer avec Apple Pay ou Google Pay ?",
+        "reponse": "Certaines applications bancaires marocaines (CMI, M-Wallet) permettent des paiements digitaux avancés incluant le paiement par carte sans contact.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Ma carte grise est illisible, je ne connais pas le CV de la voiture, comment payer ?",
+        "reponse": "Allez en agence avec votre numéro d'immatriculation. Leur système (connecté à la DGI) sortira automatiquement le montant basé sur les CV enregistrés.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Mon avocat peut-il régler un litige de TSAV en mon nom ?",
+        "reponse": "Oui, avec une procuration, un tiers (avocat, fiduciaire) peut faire des démarches auprès de la DGI pour vous.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Si on me vole mon téléphone avec la quittance PDF, suis-je pénalisé ?",
+        "reponse": "Non, connectez-vous sur n'importe quel ordinateur, allez sur vignette.ma et réimprimez-la, autant de fois que vous le souhaitez.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "source": "VIGNETTE_FAQ",
+        "question": "Où trouver les textes de loi officiels concernant la TSAV ?",
+        "reponse": "Dans le Code Général des Impôts (CGI) marocain, mis à jour chaque année lors de la Loi de Finances. Vous pouvez le télécharger sur le site de la DGI.",
+        "categorie": "Cas Particuliers et Réclamations"
+    },
+    {
+        "question": "Qu'est-ce que la Taxe Spéciale Annuelle sur les Véhicules (TSAV) ?",
+        "reponse": "La TSAV, communément appelée 'vignette', est un impôt annuel sur les véhicules au Maroc régi par le Code Général des Impôts (articles 259 à 262). Elle sert à réguler le parc automobile et à financer les infrastructures routières via le Fonds Spécial Routier.",
+        "categorie": "Généralités"
+    },
+    {
+        "question": "Quel est le tarif de la vignette 2026 pour un véhicule diesel de moins de 8 CV ?",
+        "reponse": "Le tarif est de 700 DH pour un véhicule à moteur diesel de puissance fiscale inférieure à 8 CV.",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Quel est le montant de la vignette pour un véhicule essence ou hybride de 8 à 10 CV inclus ?",
+        "reponse": "Le montant est de 650 DH. À noter que les véhicules hybrides et électriques bénéficient théoriquement d'une exonération totale.",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Quels sont les tarifs pour les véhicules de luxe (15 CV et plus) ?",
+        "reponse": "Pour les véhicules d'une puissance égale ou supérieure à 15 CV, le tarif est de 8 000 DH pour l'essence et de 20 000 DH pour le diesel.",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Sur quelle base est calculée la taxe pour les poids lourds ?",
+        "reponse": "Pour les véhicules de transport de marchandises, le tarif est corrélé au Poids Total en Charge (PTC) ou au Poids Total Maximum en Charge Tracté (PTMC), et non à la puissance fiscale.",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Où et comment peut-on payer sa vignette ?",
+        "reponse": "Le paiement est dématérialisé et peut s'effectuer via les Guichets Automatiques Bancaires (GAB), par Internet et applications mobiles bancaires, sur le site officiel www.vignette.ma, ou dans les agences bancaires et points de paiement de proximité (Wafacash, Cash Plus).",
+        "categorie": "Paiement"
+    },
+    {
+        "question": "Quel est le délai de paiement pour un nouveau véhicule en 2026 ?",
+        "reponse": "Conformément à la Loi de Finances 2025, le délai de paiement pour les nouveaux véhicules est de 60 jours à compter de la date de délivrance du récépissé de dépôt de dossier de carte grise.",
+        "categorie": "Paiement"
+    },
+    {
+        "question": "Quels véhicules sont totalement exonérés de la TSAV ?",
+        "reponse": "Sont exonérés : les véhicules électriques et hybrides, les véhicules pour personnes en situation de handicap, les ambulances, les véhicules de pompiers, les taxis autorisés, les tracteurs agricoles et les véhicules de collection.",
+        "categorie": "Exonérations"
+    },
+    {
+        "question": "Quelles sont les pénalités en cas de retard de paiement après le 31 janvier ?",
+        "reponse": "Le retard entraîne une majoration de 15% pour le premier mois, puis 0,5% par mois supplémentaire (minimum 100 DH). Si l'infraction est constatée lors d'un contrôle routier, une amende de 100% du montant de la taxe peut être appliquée.",
+        "categorie": "Sanctions"
+    },
+    {
+        "question": "Peut-on vendre un véhicule si la vignette n'est pas payée ?",
+        "reponse": "Non, il est impossible de vendre un véhicule ou de muter sa carte grise si la situation fiscale (TSAV) n'est pas régularisée pour l'année en cours et les années précédentes.",
+        "categorie": "Gestion Administrative"
+    },
+    {
+        "question": "Que faire si mon véhicule est immobilisé pour panne prolongée ?",
+        "reponse": "Le propriétaire doit effectuer une déclaration de mise en arrêt auprès des services de la DGI pour obtenir un certificat d'exonération temporaire, à condition que la vignette de l'année précédente ait été payée.",
+        "categorie": "Gestion Administrative"
+    },
+    {
+        "question": "Quels sont les 5 documents obligatoires à bord du véhicule lors d'un contrôle ?",
+        "reponse": "Les originaux requis sont : le permis de conduire, la carte grise, l'attestation d'assurance, la vignette de contrôle technique (si applicable) et l'attestation de paiement de la TSAV imprimée.",
+        "categorie": "Contrôle Routier"
+    }
+]

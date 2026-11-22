@@ -1,0 +1,1272 @@
+[
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qu'est-ce que le passeport biométrique marocain ?",
+        "reponse": "Le passeport biométrique est un document de voyage officiel délivré par l'État marocain à ses citoyens, intégrant une puce électronique contenant des données biométriques (photo, empreintes).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelle est la durée de validité du passeport marocain pour un adulte ?",
+        "reponse": "Le passeport biométrique marocain a une durée de validité de 5 ans pour les adultes.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un enfant mineur a-t-il la même durée de validité pour son passeport ?",
+        "reponse": "Oui, le passeport pour les mineurs (même les bébés) a également une durée de validité de 5 ans.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je inscrire mon enfant sur mon passeport ?",
+        "reponse": "Non, depuis l'introduction du passeport biométrique, chaque personne (y compris les nouveau-nés) doit avoir son propre passeport individuel.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qui a le droit de demander un passeport marocain ?",
+        "reponse": "Tout citoyen de nationalité marocaine, sans condition d'âge, a le droit d'obtenir un passeport marocain.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Est-ce que le passeport est une pièce d'identité obligatoire au Maroc ?",
+        "reponse": "Non, la Carte Nationale d'Identité (CNIE) est la pièce d'identité obligatoire au Maroc. Le passeport n'est exigé que pour les voyages internationaux.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport marocain contient combien de pages ?",
+        "reponse": "Le passeport ordinaire marocain standard contient 32 pages.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Peut-on demander un passeport marocain avec plus de 32 pages (grand voyageur) ?",
+        "reponse": "Actuellement, le format standard délivré à tous les citoyens contient 32 pages. Il n'y a pas de format 'grand voyageur' avec plus de pages.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je avoir deux passeports marocains ordinaires en même temps ?",
+        "reponse": "Non, la loi marocaine interdit la détention simultanée de deux passeports ordinaires valides par la même personne.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport marocain est-il reconnu partout dans le monde ?",
+        "reponse": "Oui, c'est un document de voyage reconnu internationalement par l'OACI (Organisation de l'Aviation Civile Internationale).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "L'obtention de la CNIE est-elle obligatoire pour avoir un passeport ?",
+        "reponse": "Oui, pour les majeurs et les mineurs âgés de 12 ans et plus, la CNIE est obligatoire pour constituer le dossier du passeport.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un étranger naturalisé marocain peut-il obtenir le passeport ?",
+        "reponse": "Oui, dès l'obtention officielle de la nationalité marocaine et de sa CNIE, il a les mêmes droits au passeport qu'un citoyen né marocain.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelles sont les langues utilisées dans le passeport marocain ?",
+        "reponse": "Les informations sont rédigées en Arabe, Français et Anglais.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Où se trouve la puce biométrique dans le passeport ?",
+        "reponse": "La puce est intégrée de manière invisible dans la page de couverture ou la page de données du passeport.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je plier mon passeport ou le mettre dans ma poche arrière ?",
+        "reponse": "Il est fortement déconseillé de plier le passeport car cela peut casser la puce biométrique et le rendre invalide aux frontières.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le numéro de passeport change-t-il lors du renouvellement ?",
+        "reponse": "Oui, chaque nouveau passeport émis a un numéro unique et différent du précédent.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment est formaté le numéro du passeport marocain ?",
+        "reponse": "Il est généralement composé de deux lettres suivies de 7 chiffres (ex: AB1234567).",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport contient-il mon groupe sanguin ?",
+        "reponse": "Non, le passeport marocain ne mentionne pas le groupe sanguin, contrairement à certaines anciennes versions de la carte d'identité.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Ma signature figure-t-elle sur le passeport ?",
+        "reponse": "Oui, la signature numérisée lors du dépôt du dossier est imprimée sur la page des données personnelles.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Peut-on m'interdire d'avoir un passeport ?",
+        "reponse": "Oui, par une décision de justice (interdiction de quitter le territoire) ou si le demandeur fait l'objet d'un mandat d'arrêt.",
+        "categorie": "Généralités"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Où dois-je déposer ma demande de passeport au Maroc ?",
+        "reponse": "La demande doit être déposée à l'Annexe Administrative (Moqata'a) ou au Caïdat dont dépend le lieu de résidence indiqué sur votre CNIE.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je déposer ma demande dans une autre ville que celle de ma CIN ?",
+        "reponse": "Non, le dépôt doit obligatoirement se faire à l'annexe administrative correspondant à l'adresse figurant sur votre carte nationale.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment remplir le formulaire de demande de passeport ?",
+        "reponse": "Le formulaire doit être rempli en ligne sur le portail officiel www.passeport.ma, puis imprimé et signé.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je remplir le formulaire à la main avec un stylo ?",
+        "reponse": "Non, les formulaires manuscrits ne sont plus acceptés. Il faut utiliser le formulaire généré avec un code-barres par le site web.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelles sont les pièces requises pour un adulte ?",
+        "reponse": "Le formulaire signé, une copie de la CNIE recto-verso, 2 photos d'identité conformes, et le timbre électronique (300 DH).",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il légaliser (égaliser) la copie de la CNIE ?",
+        "reponse": "Non, la légalisation de la copie de la CNIE n'est plus exigée pour la demande de passeport.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il fournir un extrait d'acte de naissance ?",
+        "reponse": "Pour un adulte disposant d'une CNIE valide, l'extrait de naissance n'est pas nécessaire.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il un certificat de résidence ?",
+        "reponse": "Non, l'adresse prise en compte est celle qui figure sur la CNIE. Le certificat de résidence n'est plus demandé.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelles sont les normes pour les photos de passeport ?",
+        "reponse": "Il faut 2 photos récentes (moins de 6 mois), format 35x45 mm, fond bleu clair ou gris clair, visage dégagé, sans lunettes teintées.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le port du voile (Hijab) est-il accepté sur la photo du passeport ?",
+        "reponse": "Oui, à condition que le visage soit entièrement dégagé, du bas du menton jusqu'en haut du front, et que les bords du visage soient visibles.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je me présenter personnellement pour déposer le dossier ?",
+        "reponse": "Oui, la présence physique est obligatoire pour la prise des empreintes digitales lors du dépôt.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La prise d'empreintes est-elle refaite à chaque demande ?",
+        "reponse": "Oui, même lors d'un renouvellement, les empreintes digitales sont reprises à l'annexe administrative.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le récépissé de dépôt est-il donné immédiatement ?",
+        "reponse": "Oui, après vérification de votre dossier et la prise d'empreintes, un récépissé de demande de passeport vous est remis sur place.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il prendre rendez-vous avant d'aller à l'annexe administrative ?",
+        "reponse": "Généralement non pour les annexes au Maroc, le dépôt se fait sans rendez-vous. Cependant, certains consulats à l'étranger exigent un rendez-vous.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "J'ai un récépissé de demande de CNIE (en cours de création), puis-je demander le passeport ?",
+        "reponse": "Non, vous devez attendre d'avoir la carte physique CNIE pour pouvoir faire une demande de passeport biométrique.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si je suis malade et alité, puis-je envoyer quelqu'un déposer pour moi ?",
+        "reponse": "Non, pour la première demande, la présence est obligatoire. En cas de force majeure médicale grave, il faut contacter les autorités pour une procédure exceptionnelle.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je récupérer le formulaire PDF sur mon téléphone et le montrer ?",
+        "reponse": "Non, il doit obligatoirement être imprimé sur papier blanc format A4 pour être signé et scanné par l'agent.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le dossier nécessite-t-il une enveloppe timbrée ?",
+        "reponse": "Non, contrairement aux anciennes procédures, aucune enveloppe ni timbre postal n'est demandé.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Que se passe-t-il si j'ai un tatouage sur le visage ?",
+        "reponse": "S'il s'agit d'un tatouage permanent, la photo doit le refléter tel qu'il est, puisqu'il fait partie de vos caractéristiques physiques.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La signature sur le formulaire doit-elle correspondre à celle de la CIN ?",
+        "reponse": "Il est préférable qu'elle soit identique, car elle sera numérisée et insérée dans votre nouveau passeport.",
+        "categorie": "Procédure"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quel est le prix du timbre pour le passeport ?",
+        "reponse": "Le droit de timbre pour un passeport biométrique ordinaire est de 300 Dirhams.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "S'agit-il d'un timbre physique (en papier) ou électronique ?",
+        "reponse": "Depuis 2019, le Maroc est passé exclusivement au timbre électronique (Timbres dématérialisés) pour les passeports.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Où peut-on acheter le timbre électronique de 300 DH ?",
+        "reponse": "Sur le portail web de la DGI (timbres.tax.gov.ma), via les applications bancaires, les GAB, ou les agences de proximité (Cash Plus, Wafacash, Tashilat).",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment prouver que j'ai acheté le timbre électronique ?",
+        "reponse": "Lors de l'achat, vous recevez un code à 16 chiffres. Ce code doit être saisi lors du remplissage du formulaire sur passeport.ma.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelle est la durée de validité du timbre électronique acheté ?",
+        "reponse": "Le timbre électronique est valable pendant un an à compter de sa date d'achat.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si ma demande de passeport est refusée, le timbre est-il remboursé ?",
+        "reponse": "En principe, le timbre n'est pas remboursé si le dossier est rejeté à cause d'une erreur du demandeur, mais il peut être réutilisé si l'erreur est corrigée avant son expiration.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "J'ai acheté le timbre par erreur, comment me faire rembourser ?",
+        "reponse": "Le remboursement d'un timbre électronique non utilisé nécessite une procédure de réclamation auprès de la Direction Générale des Impôts (DGI), ce qui peut être long.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Peut-on utiliser deux timbres physiques de 150 DH ?",
+        "reponse": "Non, les timbres physiques ne sont plus acceptés pour le passeport depuis l'introduction de la procédure dématérialisée.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Y a-t-il des frais supplémentaires au-delà des 300 DH ?",
+        "reponse": "Le timbre est à 300 DH. Si vous l'achetez via une agence de proximité, des frais de service minimes (ex: 5 à 10 DH) peuvent s'appliquer.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les étudiants ou chômeurs ont-ils droit à une réduction sur le timbre ?",
+        "reponse": "Non, il n'y a aucune réduction de frais liée au statut social. Le prix est unique : 300 DH pour tous.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le timbre pour un enfant ou un bébé coûte-t-il moins cher ?",
+        "reponse": "Non, le tarif de 300 DH est applicable à tous, adultes comme mineurs.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si je perds le code de mon timbre électronique de 300 DH, que faire ?",
+        "reponse": "Vous pouvez récupérer le code sur le site de la DGI ou de l'opérateur où vous l'avez acheté, à condition d'avoir gardé le numéro de transaction ou de téléphone lié.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je payer le timbre de 300 DH en espèces au bureau du Caïd ?",
+        "reponse": "Non, l'annexe administrative ne vend pas et n'encaisse pas d'argent pour les timbres. L'achat doit se faire en externe avant de venir.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Est-ce qu'on doit acheter le timbre avant ou après avoir rempli le formulaire ?",
+        "reponse": "Vous devez l'acheter avant ou pendant, car le système passeport.ma vous demandera de saisir le code à 16 chiffres du timbre pour finaliser et imprimer le formulaire.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le reçu papier de l'agence (Cash Plus) doit-il être joint au dossier ?",
+        "reponse": "Le reçu papier n'est pas strictement obligatoire si le code a été bien saisi en ligne, mais il est recommandé de l'agrafer avec les pièces pour prouver l'achat.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Une erreur dans le numéro de timbre sur le formulaire bloque-t-elle le dossier ?",
+        "reponse": "Oui, le système informatique valide le code en temps réel. Si le code est faux ou déjà utilisé, vous ne pourrez pas imprimer le formulaire.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je utiliser un timbre électronique acheté il y a 2 ans ?",
+        "reponse": "Non, sa validité n'est que de 1 an. Passé ce délai, il expire et le montant est perdu.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quel est le coût du timbre pour un passeport provisoire ?",
+        "reponse": "Le passeport provisoire, s'il est accordé pour un cas d'urgence spécifique, est également soumis à des frais de timbre de 300 DH.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je payer une amende pour le timbre si mon passeport a été volé ?",
+        "reponse": "Vous repaieriez le timbre standard de 300 DH pour le nouveau passeport, mais des timbres d'amende supplémentaires s'appliquent pour la déclaration de perte/vol (souvent 300 DH en plus pour le duplicata).",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si j'annule mon voyage, puis-je me faire rembourser le timbre de mon passeport déjà délivré ?",
+        "reponse": "Absolument pas. Dès que le code est consommé par le système et le passeport fabriqué, le service est rendu.",
+        "categorie": "Timbres et Frais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qui a le droit de demander un passeport pour un mineur ?",
+        "reponse": "La demande doit être obligatoirement introduite par le représentant légal du mineur (le père, la mère, ou le tuteur légal).",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La mère a-t-elle besoin de l'autorisation du père pour faire le passeport de l'enfant ?",
+        "reponse": "Depuis les dernières réformes, si les parents sont mariés, la mère peut établir le passeport sans autorisation écrite du père. Chacun a la qualité de représentant légal.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le mineur doit-il être présent lors du dépôt du dossier ?",
+        "reponse": "Oui, la présence de l'enfant (même bébé) est obligatoire pour la vérification de l'identité et, s'il a plus de 12 ans, pour la prise des empreintes.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelles sont les pièces spécifiques pour un enfant de moins de 12 ans ?",
+        "reponse": "Extrait d'acte de naissance, justificatif d'identité du représentant légal, justificatif du lien de parenté (livret de famille), 2 photos et le formulaire avec timbre.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un enfant de 13 ans a-t-il besoin de la CNIE pour son passeport ?",
+        "reponse": "Oui, à partir de 12 ans révolus, le mineur doit d'abord obtenir sa Carte Nationale d'Identité (CNIE) avant de pouvoir demander son passeport.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "En cas de divorce, qui demande le passeport ?",
+        "reponse": "C'est le parent ayant la garde légale (souvent la mère) qui demande le passeport, en présentant le jugement de divorce et de garde.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La mère divorcée ayant la garde peut-elle voyager avec l'enfant ?",
+        "reponse": "Avoir le passeport est une chose, mais quitter le territoire nécessite souvent une autorisation de sortie de territoire signée par le père, ou une autorisation d'un juge.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment faire pour un enfant sous Kafala (adoption légale) ?",
+        "reponse": "Le Kafil (tuteur légal) présente le jugement de Kafala et l'autorisation du juge des tutelles pour faire établir le passeport.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon bébé a les yeux fermés sur la photo, est-ce accepté ?",
+        "reponse": "Non, les normes ICAO exigent que les yeux soient ouverts. Il faut essayer de prendre la photo quand le bébé est éveillé.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La signature du mineur est-elle requise ?",
+        "reponse": "Pour les enfants de moins de 12 ans, le représentant légal signe le formulaire. À partir de 12 ans, le mineur signe ou appose son empreinte.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Où est le lieu de dépôt pour un mineur ?",
+        "reponse": "À l'annexe administrative dont dépend le domicile du représentant légal (adresse sur la CIN du parent).",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il refaire le passeport de mon enfant qui a grandi et ne ressemble plus à la photo de bébé ?",
+        "reponse": "Tant que le passeport n'est pas expiré (5 ans), il reste valide. Mais pour éviter des blocages aux frontières, un renouvellement anticipé est parfois conseillé.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un grand-père peut-il faire le passeport pour son petit-fils ?",
+        "reponse": "Non, sauf s'il est désigné légalement comme tuteur (sur décision d'un juge).",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "L'enfant mineur émancipé par mariage peut-il faire son passeport seul ?",
+        "reponse": "Oui, au Maroc, un mineur marié devient émancipé et peut faire ses démarches administratives de manière autonome.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Peut-on mettre l'empreinte du pied du bébé sur le passeport ?",
+        "reponse": "Non, l'enregistrement biométrique ne se fait pas pour les bébés. Seule la photo est scannée.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je ramener le livret de famille original ?",
+        "reponse": "Oui, vous devez présenter l'original du livret de famille (ou extrait d'acte de naissance) et en fournir une copie.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les deux parents doivent-ils être présents ?",
+        "reponse": "Un seul représentant légal suffit pour le dépôt et la récupération du document.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si le parent tuteur vit à l'étranger et l'enfant au Maroc, comment faire ?",
+        "reponse": "Le parent à l'étranger doit envoyer une procuration spéciale légalisée au consulat autorisant une personne au Maroc à faire la démarche.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport pour mineur coûte-t-il 150 DH ?",
+        "reponse": "Non, comme mentionné précédemment, le timbre coûte 300 DH pour tout le monde.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "L'enfant de 17 ans peut-il aller chercher son passeport tout seul ?",
+        "reponse": "Non, le retrait du passeport d'un mineur doit être effectué par son représentant légal.",
+        "categorie": "Mineurs et Tutelle"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quand dois-je renouveler mon passeport ?",
+        "reponse": "Il est conseillé de le renouveler 6 mois avant sa date d'expiration, car de nombreux pays refusent l'entrée si le passeport expire dans moins de 6 mois.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je renouveler mon passeport s'il lui reste encore 2 ans de validité ?",
+        "reponse": "Oui, vous pouvez demander le renouvellement par anticipation, par exemple s'il n'y a plus de pages vierges ou si le passeport est très abîmé.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La procédure de renouvellement est-elle différente de la première demande ?",
+        "reponse": "Non, la procédure est identique : même formulaire sur passeport.ma, timbre de 300 DH, photos et copie de la CIN. La seule différence est l'ajout de l'ancien passeport au dossier.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je rendre mon ancien passeport ?",
+        "reponse": "Lors du dépôt, vous présentez l'ancien passeport. Au moment du retrait du nouveau, l'ancien est 'annulé' (souvent perforé) et vous est rendu.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Que se passe-t-il si j'ai des visas valides sur mon ancien passeport ?",
+        "reponse": "L'ancien passeport annulé vous est rendu. Vous voyagerez avec les deux passeports (le nouveau pour l'identité, l'ancien pour présenter le visa valide).",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon adresse a changé, puis-je la modifier lors du renouvellement ?",
+        "reponse": "L'adresse sur le passeport se base sur l'adresse de votre CNIE. Si vous avez changé d'adresse, il faut d'abord refaire la CNIE avec la nouvelle adresse.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport expiré reste-t-il une pièce d'identité valable au Maroc ?",
+        "reponse": "Non, un passeport expiré n'a aucune valeur juridique pour prouver votre identité au niveau administratif ou bancaire.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je refaire les photos pour le renouvellement ?",
+        "reponse": "Oui, il est obligatoire de fournir 2 nouvelles photos récentes (de moins de 6 mois).",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon passeport est presque plein, mais encore valide 4 ans. Que faire ?",
+        "reponse": "Vous devez demander un renouvellement anticipé pour motif 'pages épuisées'. Il faudra repayer le timbre de 300 DH.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Combien de pages vierges faut-il pour qu'un passeport soit considéré valide pour voyager ?",
+        "reponse": "La plupart des pays exigent au moins 2 pages consécutives vierges pour apposer un visa et les tampons de douane.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si je change de nom (ex: après un jugement), le passeport est-il gratuit ?",
+        "reponse": "Non, tout renouvellement pour modification de données personnelles (nom, prénom) nécessite une nouvelle demande complète, avec le timbre de 300 DH.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Peut-on garder son ancien passeport s'il n'y a pas de visas dessus ?",
+        "reponse": "Oui, les autorités vous le rendent de toute façon après l'avoir annulé.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je faire le renouvellement sans ma carte d'identité (perdue) ?",
+        "reponse": "Non, la copie de la CNIE valide (ou le récépissé d'une nouvelle demande) est indispensable pour le renouvellement du passeport.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Combien de temps avant la fin de validité le site passeport.ma autorise-t-il le renouvellement ?",
+        "reponse": "Il n'y a pas de blocage informatique absolu, mais généralement vous pouvez le faire sans justificatif particulier à partir de 6 à 8 mois avant expiration.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le timbre de 300 DH est-il requis pour un renouvellement ?",
+        "reponse": "Oui, tout renouvellement nécessite l'achat d'un nouveau timbre électronique de 300 DH.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Je suis à l'étranger avec un passeport expiré, comment rentrer au Maroc ?",
+        "reponse": "Vous devez vous rendre au Consulat du Maroc. Si vous ne pouvez pas attendre un renouvellement (urgence), le Consulat vous délivrera un 'Laissez-passer' valable pour un seul voyage vers le Maroc.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les empreintes de l'ancien passeport sont-elles réutilisées ?",
+        "reponse": "Non, de nouvelles empreintes biométriques seront capturées lors du dépôt de votre demande de renouvellement.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le délai de renouvellement est-il plus court que la première demande ?",
+        "reponse": "En général, les délais sont les mêmes (environ une semaine à 10 jours), car la puce et le livret doivent être fabriqués à Dar As-Sikkah (Banque Al-Maghrib).",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "J'ai trouvé mon vieux passeport d'il y a 15 ans. Que dois-je faire avec ?",
+        "reponse": "Il est totalement obsolète (non biométrique). Gardez-le en souvenir ou détruisez-le, il ne vous sera pas demandé.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je voyager le jour de l'expiration de mon passeport ?",
+        "reponse": "Non, la grande majorité des compagnies aériennes et des pays exigent une validité de 3 à 6 mois après la date prévue de retour.",
+        "categorie": "Renouvellement"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "J'ai perdu mon passeport, que dois-je faire en premier ?",
+        "reponse": "Vous devez immédiatement déclarer la perte au commissariat de police ou à la Gendarmerie Royale la plus proche pour éviter toute utilisation frauduleuse de votre identité.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Que faire si mon passeport a été volé à l'étranger ?",
+        "reponse": "Déclarez le vol à la police locale, demandez un rapport officiel de police, puis rendez-vous au Consulat marocain le plus proche avec ce rapport.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La déclaration de perte est-elle gratuite ?",
+        "reponse": "Non, pour obtenir l'attestation de perte (pour refaire les documents), un timbre fiscal vous sera généralement demandé par la police.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il payer une amende pour remplacer un passeport perdu ?",
+        "reponse": "Pour refaire un passeport suite à une perte ou un vol, vous payez le timbre habituel de 300 DH, et vous devez fournir l'attestation de déclaration de perte.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon passeport est passé à la machine à laver, est-il toujours valable ?",
+        "reponse": "Non. Si les pages sont détériorées, l'encre effacée ou la puce endommagée, le passeport est invalide. Il faut demander un renouvellement pour détérioration.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Pour une détérioration, dois-je faire une déclaration à la police ?",
+        "reponse": "Non, vous rendez simplement le passeport abîmé à l'annexe administrative lors de votre demande de renouvellement et vous expliquez la situation.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon chien a mordu mon passeport, la puce marche encore. Je le garde ?",
+        "reponse": "Il est fortement conseillé de le changer. Un document de voyage dégradé ou déchiré vous vaudra presque certainement un refus d'embarquement aux frontières.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si je retrouve mon passeport déclaré perdu après avoir déposé une nouvelle demande ?",
+        "reponse": "L'ancien passeport a été signalé aux bases de données internationales (Interpol). Il est définitivement invalide et ne doit surtout plus être utilisé.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Peut-on utiliser les visas qui étaient sur un passeport volé ?",
+        "reponse": "Non, le document est perdu. Vous devrez contacter les ambassades concernées avec la déclaration de vol pour essayer de faire transférer ou réémettre les visas.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le nouveau passeport suite à une perte a-t-il la même durée de validité ?",
+        "reponse": "Oui, le nouveau passeport délivré sera valable pour une nouvelle période complète de 5 ans.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quel est le délai pour refaire un passeport perdu ?",
+        "reponse": "Le délai est le même qu'un passeport normal (environ une semaine à 10 jours au Maroc), à condition que l'enquête de police liée à la perte soit finalisée.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un tiers peut-il déclarer la perte de mon passeport à ma place ?",
+        "reponse": "Non, la déclaration de perte est une procédure personnelle qui nécessite votre présence avec une preuve de votre identité (CNIE).",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "J'ai oublié mon passeport dans un avion, que faire ?",
+        "reponse": "Contactez la compagnie aérienne ou les objets trouvés de l'aéroport. Si non retrouvé dans les 24h, faites une déclaration de perte à la police des frontières.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le vol de mon passeport est-il un motif pour avoir un passeport urgent en 24h ?",
+        "reponse": "Sauf cas de force majeure avérée (voyage médical vital, mission d'État), la perte ou le vol n'accélère pas automatiquement la production d'un nouveau passeport.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment l'administration s'assure qu'il n'y a pas d'usurpation d'identité après une perte ?",
+        "reponse": "Grâce aux empreintes digitales stockées dans le système de la DGSN. Vos empreintes lors de la nouvelle demande confirmeront votre identité.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "La couverture de mon passeport s'est détachée, que faire ?",
+        "reponse": "C'est une détérioration majeure. Ne tentez pas de la recoller vous-même. Procédez à un renouvellement pour détérioration.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je voyager si seulement une page de visa est déchirée ?",
+        "reponse": "Toute page manquante, déchirée ou altérée invalide l'ensemble du passeport.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Je me suis fait voler ma CNIE et mon passeport en même temps. Que faire ?",
+        "reponse": "Vous devez d'abord déclarer le vol, puis refaire votre CNIE. Ce n'est qu'avec le récépissé de la CNIE (ou la carte) que vous pourrez relancer la demande de passeport.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le Consulat peut-il remplacer mon passeport volé en 2 jours ?",
+        "reponse": "Non, la fabrication est centralisée au Maroc. Le délai sera de quelques semaines. Si vous devez rentrer au Maroc, on vous donnera un laissez-passer.",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Existe-t-il une assurance pour couvrir les frais de vol du passeport ?",
+        "reponse": "Certaines assurances voyage privées remboursent les frais annexes engagés à l'étranger suite au vol de papiers d'identité (taxis, timbres, photos).",
+        "categorie": "Perte, Vol et Détérioration"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quel est le délai normal pour obtenir un passeport au Maroc ?",
+        "reponse": "En général, le passeport est prêt dans un délai variant de 5 à 15 jours après le dépôt du dossier complet à l'annexe administrative.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment savoir que mon passeport est prêt ?",
+        "reponse": "Vous pouvez suivre l'état d'avancement sur le site passeport.ma. De plus, un SMS vous est généralement envoyé au numéro fourni lors de la demande.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Où dois-je récupérer mon nouveau passeport ?",
+        "reponse": "Le passeport doit être retiré au même endroit où vous avez déposé votre dossier (Annexe Administrative, Caïdat ou Consulat).",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Que dois-je présenter pour retirer mon passeport ?",
+        "reponse": "Vous devez présenter le récépissé de dépôt qui vous a été remis, ainsi que votre CNIE pour vérification.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je envoyer quelqu'un récupérer mon passeport à ma place ?",
+        "reponse": "Non, le retrait du passeport biométrique est strictement personnel pour les majeurs. Vous devez signer un registre lors de la remise.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Pour un mineur, qui doit retirer le passeport ?",
+        "reponse": "C'est le représentant légal (le parent ou tuteur qui a déposé la demande) qui doit venir retirer le passeport.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Combien de temps le passeport est-il gardé si je ne viens pas le chercher ?",
+        "reponse": "La loi prévoit que tout passeport non retiré dans un délai de 2 mois après son établissement est annulé et détruit.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si mon passeport est détruit car je ne l'ai pas retiré, suis-je remboursé ?",
+        "reponse": "Non, vous perdez les frais de timbre et vous devrez refaire une nouvelle demande complète (nouveau timbre, nouvelles photos, etc.).",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je accélérer le traitement en payant un supplément ?",
+        "reponse": "Non, la procédure standard ne prévoit pas de voie 'express' payante pour les particuliers.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Pourquoi le délai peut-il être plus long parfois (ex: l'été) ?",
+        "reponse": "En période estivale ou avant les vacances scolaires/hajj, il y a un pic de demandes qui allonge les délais de traitement à l'imprimerie nationale (Dar As-Sikkah).",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le statut en ligne indique 'en cours de personnalisation', ça veut dire quoi ?",
+        "reponse": "Cela signifie que votre passeport a été validé par le Ministère de l'Intérieur et est actuellement en train d'être imprimé et gravé à Dar As-Sikkah.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le statut indique 'expédié', puis-je aller à l'annexe ?",
+        "reponse": "Attendez de voir le statut 'Prêt à être retiré' ou d'avoir reçu le SMS. L'expédition de Rabat vers votre ville peut prendre 24 à 48 heures.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je demander à ce que le passeport me soit livré par la poste ?",
+        "reponse": "Non, l'envoi postal des passeports n'est pas autorisé au Maroc pour des raisons de sécurité. La remise se fait en main propre contre signature.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon récépissé a été perdu, comment retirer mon passeport ?",
+        "reponse": "Présentez-vous avec votre CNIE et expliquez la perte du récépissé. L'agent pourra vous retrouver dans le système après vérification d'identité.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Est-ce que je peux récupérer mon passeport le samedi ?",
+        "reponse": "Les annexes administratives (Moqata'a) sont généralement fermées le samedi et le dimanche. Le retrait se fait durant les horaires de travail administratifs.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je demander à annuler la procédure une fois le dossier déposé ?",
+        "reponse": "Une fois validé dans le système, le processus ne s'arrête pas. Le passeport sera imprimé. Vous n'êtes simplement pas obligé de venir le chercher (il sera détruit après 2 mois).",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si j'ai fait une demande de CNIE en même temps, le passeport l'attend-il ?",
+        "reponse": "La demande de passeport requiert la possession d'une CNIE valide. Vous ne pouvez pas faire les deux dépôts simultanément.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon passeport est prêt depuis un mois, y a-t-il une pénalité si je tarde à y aller ?",
+        "reponse": "Il n'y a pas de pénalité financière, mais vous devez y aller avant le délai fatidique de 2 mois pour éviter sa destruction.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le consulat met-il plus de temps qu'une annexe au Maroc pour délivrer le passeport ?",
+        "reponse": "Oui, les passeports MRE sont fabriqués au Maroc et expédiés par valise diplomatique, ce qui rajoute 1 à 3 semaines de délai logistique.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment savoir le nom de mon annexe administrative si j'ai déménagé ?",
+        "reponse": "C'est l'adresse écrite sur votre CNIE qui fait foi. Si vous voulez déposer ailleurs, vous devez d'abord changer l'adresse de votre CNIE.",
+        "categorie": "Retrait et Délais"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Je suis un MRE (Marocain Résidant à l'Étranger), où demander mon passeport ?",
+        "reponse": "Vous devez déposer votre demande auprès du Consulat Général ou de l'Ambassade du Maroc couvrant votre lieu de résidence à l'étranger.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il être immatriculé au Consulat pour demander le passeport ?",
+        "reponse": "Oui, l'immatriculation consulaire (obtention de la carte consulaire) est généralement obligatoire pour bénéficier des services administratifs, dont le passeport.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les MRE doivent-ils aussi utiliser le site passeport.ma ?",
+        "reponse": "Oui, le formulaire doit être rempli et imprimé depuis le portail passeport.ma, même si le dépôt se fait à l'étranger.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Comment les MRE paient-ils le timbre de 300 DH ?",
+        "reponse": "À l'étranger, les frais de passeport sont payés directement au consulat en monnaie locale (ex: environ 30 euros ou l'équivalent), sous forme de droits de chancellerie.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un MRE en vacances au Maroc peut-il y renouveler son passeport ?",
+        "reponse": "Oui, il peut le faire, mais il devra justifier de sa résidence avec sa carte de séjour, et le passeport devra être récupéré au Maroc avant son départ.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un double national (ex: Franco-Marocain) doit-il avoir un passeport marocain ?",
+        "reponse": "Il est recommandé d'en avoir un, mais la CNIE suffit pour entrer au Maroc si la personne présente son passeport étranger. Toutefois, le passeport marocain facilite grandement les formalités.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "L'enfant né à l'étranger doit-il être transcrit avant d'avoir le passeport ?",
+        "reponse": "Oui, sa naissance doit d'abord être transcrite sur les registres de l'état civil marocain au Consulat avant de pouvoir lui établir un passeport marocain.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les délais sont-ils plus longs pour les MRE ?",
+        "reponse": "Oui, car les données sont envoyées électroniquement au Maroc, le passeport y est fabriqué, puis réexpédié au consulat par valise diplomatique. Cela prend souvent 3 à 5 semaines.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si j'ai perdu mon passeport marocain en France, le consulat m'en fait un nouveau ?",
+        "reponse": "Oui, après déclaration à la police française, vous déposez une demande de renouvellement au Consulat (des frais supplémentaires de perte peuvent s'appliquer).",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je rendre mon ancien passeport marocain au consulat ?",
+        "reponse": "Oui, la procédure de renouvellement est la même : l'ancien est annulé (perforé) et vous est rendu avec le nouveau.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un MRE mineur né à l'étranger obtient-il un passeport de 5 ans ?",
+        "reponse": "Oui, la validité reste de 5 ans pour tous les citoyens marocains.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Ma femme étrangère (non marocaine) peut-elle avoir un passeport marocain ?",
+        "reponse": "Non, sauf si elle demande et obtient formellement la nationalité marocaine par le mariage (après 5 ans de résidence régulière et de mariage).",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Je veux rentrer d'urgence au Maroc et mon passeport est expiré, que fait le consulat ?",
+        "reponse": "Le consulat peut vous délivrer un 'Laissez-passer' ou un passeport provisoire (valable pour un seul voyage retour) moyennant justificatifs.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je me faire envoyer le passeport chez moi en Europe par la poste ?",
+        "reponse": "Dans certains consulats, un service d'envoi sécurisé avec frais à la charge du citoyen a été mis en place, mais la règle générale reste la remise en main propre.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les MRE peuvent-ils suivre l'état de leur passeport en ligne ?",
+        "reponse": "Oui, via la plateforme consulaire ou sur passeport.ma, grâce au numéro de suivi délivré lors du dépôt.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le consulat garde-t-il mon passeport non retiré plus longtemps que 2 mois ?",
+        "reponse": "Les délais de conservation dans les consulats sont souvent prolongés jusqu'à 6 mois en raison de l'éloignement, mais il finit par être annulé s'il n'est pas réclamé.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon nom a été 'francisé' à l'étranger. Lequel utiliser pour le passeport marocain ?",
+        "reponse": "Le passeport marocain reprendra strictement l'identité inscrite sur l'état civil marocain et sur votre CNIE, même si votre passeport étranger utilise une autre orthographe.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je faire mon passeport dans un consulat mobile ?",
+        "reponse": "Oui, lors des permanences consulaires (consulats mobiles), il est généralement possible de déposer les demandes de passeport biométrique.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Faut-il refaire les photos au consulat ?",
+        "reponse": "Certains consulats sont équipés de cabines photo agréées, mais vous pouvez apporter les vôtres si elles respectent strictement les normes marocaines.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si j'ai perdu ma CNIE, puis-je quand même renouveler mon passeport au consulat ?",
+        "reponse": "Vous devrez faire une déclaration de perte et introduire en priorité une demande de renouvellement de la CNIE avant le passeport.",
+        "categorie": "Marocains Résidant à l'Étranger (MRE)"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qu'est-ce qu'un passeport provisoire ?",
+        "reponse": "C'est un passeport d'urgence, généralement non biométrique, délivré exceptionnellement pour des raisons humanitaires, médicales ou professionnelles urgentes.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelle est la durée de validité du passeport provisoire ?",
+        "reponse": "Le passeport provisoire a une durée de validité très courte, ne dépassant généralement pas 12 mois, voire parfois juste la durée d'un voyage.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qui a droit à un passeport provisoire ?",
+        "reponse": "Il est accordé sur décision des autorités (Préfecture ou Ministère) en cas d'urgence justifiée (évacuation sanitaire, décès d'un proche à l'étranger, mission urgente).",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport provisoire permet-il de voyager sans visa ?",
+        "reponse": "Il est soumis aux mêmes règles de visa que le passeport ordinaire. Attention, certains pays refusent d'apposer des visas sur des passeports d'urgence non biométriques.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Combien coûte le passeport provisoire ?",
+        "reponse": "Les frais de timbre pour un passeport provisoire sont les mêmes, à savoir 300 DH.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport provisoire contient-il une puce ?",
+        "reponse": "En général, les livrets de passeports provisoires marocains ne contiennent pas de puce électronique biométrique.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qu'est-ce qu'un laissez-passer consulaire ?",
+        "reponse": "C'est un document de voyage d'urgence délivré par un consulat marocain, valable pour un seul voyage (le retour direct vers le Maroc), en cas de perte du passeport à l'étranger.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le laissez-passer est-il gratuit ?",
+        "reponse": "Non, des frais d'établissement légers sont souvent perçus par le Consulat pour émettre ce document.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je aller dans un autre pays avec un laissez-passer ?",
+        "reponse": "Non, le laissez-passer marocain ne vous autorise qu'à prendre un vol en direction du Maroc. Il est retiré à l'arrivée par la PAF (Police aux Frontières).",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qu'est-ce que le Passeport Diplomatique ?",
+        "reponse": "Il est délivré par le Ministère des Affaires Étrangères aux diplomates, hauts fonctionnaires de l'État et membres de la famille royale pour faciliter l'accomplissement de leurs missions.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "De quelle couleur est le passeport diplomatique marocain ?",
+        "reponse": "Contrairement au passeport ordinaire qui est vert, le passeport diplomatique marocain est de couleur rouge.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Qu'est-ce que le Passeport de Service ?",
+        "reponse": "Il est délivré (couleur bleue ou bordeaux selon la période) aux fonctionnaires de l'État marocain chargés de missions à l'étranger mais n'ayant pas le rang diplomatique.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je utiliser un passeport de service pour mes vacances ?",
+        "reponse": "Non, le passeport de service ou diplomatique ne doit être utilisé que dans le cadre des missions officielles pour lesquelles il a été délivré.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Les passeports spéciaux (Service, Diplomatique) nécessitent-ils le timbre de 300 DH ?",
+        "reponse": "Non, ces passeports sont délivrés gratuitement par l'État dans le cadre du service public.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un citoyen ordinaire peut-il demander un passeport rouge ?",
+        "reponse": "Absolument pas, l'octroi des passeports diplomatiques est strictement réglementé par décret.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si je suis étudiant, puis-je avoir un passeport urgent pour ne pas rater mon inscription ?",
+        "reponse": "Vous pouvez soumettre vos justificatifs d'inscription et de vol à la Préfecture pour demander une accélération de la procédure ordinaire, mais l'octroi n'est pas automatique.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Que faire de l'ancien passeport de service si je quitte ma fonction ?",
+        "reponse": "À la fin de votre fonction ou mission, le passeport de service doit obligatoirement être restitué au Ministère des Affaires Étrangères.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Un bébé peut-il voyager avec un laissez-passer ?",
+        "reponse": "Oui, si le bébé est né à l'étranger et doit être rapatrié d'urgence, le consulat peut lui établir un laissez-passer avec photo.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le passeport spécial pour le Hajj (pèlerinage) existe-t-il toujours ?",
+        "reponse": "Autrefois oui, mais aujourd'hui, les pèlerins marocains utilisent le passeport biométrique ordinaire pour accomplir le Hajj.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Si j'ai deux passeports (un ordinaire et un diplomatique), avec lequel dois-je voyager ?",
+        "reponse": "Pour le travail officiel, utilisez le diplomatique. Pour les affaires personnelles ou vacances familiales, vous devez utiliser le passeport ordinaire.",
+        "categorie": "Passeport Provisoire et Spéciaux"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "J'ai trouvé une erreur sur l'orthographe de mon nom, que faire ?",
+        "reponse": "Ne voyagez pas avec. Vous devez retourner immédiatement à l'annexe administrative pour signaler l'erreur de frappe afin qu'ils l'annulent et relancent la fabrication sans frais.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon lieu de naissance sur le passeport ne correspond pas à ma CIN, est-ce grave ?",
+        "reponse": "Oui, toute discordance peut causer un refus de visa ou un blocage à la frontière. Le passeport doit être l'exacte copie des données de la CNIE.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le sexe (M/F) imprimé sur mon passeport est faux. Que faire ?",
+        "reponse": "C'est une erreur critique qui entraînera un refus d'embarquement. Il faut exiger sa réédition immédiate.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je payer un nouveau timbre si l'erreur vient de l'administration ?",
+        "reponse": "Si vous prouvez (avec le formulaire que vous avez rempli) que l'erreur vient du fonctionnaire ou de l'imprimerie, la réédition se fait à la charge de l'État.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je changer la signature sur mon passeport ?",
+        "reponse": "Non, la signature est figée dans la puce et sur le papier pour 5 ans. Elle ne peut être changée qu'au prochain renouvellement.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Est-ce qu'un pays peut refuser mon passeport marocain ?",
+        "reponse": "Votre passeport est valide, mais chaque pays souverain garde le droit de vous refuser l'entrée (visa refusé) sans remettre en cause la validité de votre passeport.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le cachet d'Israël sur mon passeport me pose-t-il problème ?",
+        "reponse": "La présence d'un tampon israélien peut vous interdire l'accès à certains pays (ex: Liban, Iran), bien que le Maroc maintienne des relations avec Israël.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le policier des frontières a mal tamponné la page de mon visa, que faire ?",
+        "reponse": "Tant que le visa reste lisible, ce n'est pas grave. Vous pouvez gentiment demander aux policiers de tamponner sur des pages vierges.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon passeport se termine en 2026, puis-je avoir un visa de 10 ans pour les USA ?",
+        "reponse": "Oui, l'ambassade américaine mettra le visa de 10 ans. Quand le passeport expirera en 2026, vous voyagerez avec le nouveau passeport PLUS l'ancien contenant le visa valide.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Le classement du passeport marocain (Henley Passport Index) c'est quoi ?",
+        "reponse": "C'est un index mondial qui classe les passeports selon le nombre de destinations accessibles sans visa préalable (le Maroc est généralement vers le milieu du classement).",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dans combien de pays puis-je voyager sans visa avec le passeport marocain ?",
+        "reponse": "Cela varie, mais les Marocains peuvent visiter environ 60 à 70 pays sans visa ou avec visa à l'arrivée (ex: Turquie, Brésil, Corée du Sud, Indonésie).",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Dois-je protéger la puce NFC avec un étui spécial ?",
+        "reponse": "Ce n'est pas obligatoire, mais les étuis anti-RFID (Radio Frequency Identification) empêchent la lecture non autorisée de vos données à distance.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "L'adresse sur le passeport est différente de celle de mon certificat d'hébergement. Souci pour le visa ?",
+        "reponse": "Non, les consulats étrangers savent que l'adresse du passeport est celle au moment de son édition. Un justificatif de domicile récent suffira pour votre dossier de visa.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Est-ce normal que la page de données de mon passeport soit dure et en plastique ?",
+        "reponse": "Oui, c'est la page en polycarbonate. Elle est gravée au laser et contient la puce, c'est ce qui garantit le haut niveau de sécurité anti-falsification.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Quelles sont les autorités qui peuvent confisquer mon passeport ?",
+        "reponse": "Seuls un juge, la police (sur ordre), ou l'administration émettrice peuvent légalement retenir ou confisquer votre passeport.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Mon employeur au Golfe (ex: Arabie Saoudite) a-t-il le droit de garder mon passeport ?",
+        "reponse": "Bien que ce soit une pratique courante (Kafala), selon le droit international et marocain, le passeport est la propriété de l'État marocain et de son porteur. La confiscation abusive peut être signalée au consulat.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Puis-je scanner toutes les pages de mon passeport par précaution ?",
+        "reponse": "Oui, il est vivement recommandé d'avoir une copie numérique (scannée ou prise en photo sur le cloud) de la page de données et de vos visas en cas de vol à l'étranger.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Y a-t-il un numéro vert pour appeler en cas de problème avec mon passeport au Maroc ?",
+        "reponse": "Vous pouvez contacter le centre d'appels du Ministère de l'Intérieur ou remplir le formulaire de réclamation sur le site passeport.ma.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Que signifie la ligne de texte avec plein de chevrons (<<<<) en bas de la page ?",
+        "reponse": "C'est la bande MRZ (Machine Readable Zone). Elle permet aux scanners des douanes de lire informatiquement et instantanément votre nom, nationalité, date de naissance et numéro de passeport.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "source": "PASSEPORT_FAQ",
+        "question": "Est-ce qu'on ajoute la profession sur le passeport marocain ?",
+        "reponse": "Non, le passeport biométrique marocain actuel ne mentionne pas la profession du titulaire sur la page des données, contrairement à l'ancienne carte nationale.",
+        "categorie": "Erreurs, Modifications et Divers"
+    },
+    {
+        "question": "Quels sont les différents types de passeports émis par le Royaume du Maroc ?",
+        "reponse": "Le Maroc émet quatre types de passeports : le passeport biométrique ordinaire (vert) pour tous les citoyens, le passeport diplomatique (rouge), le passeport de service (marron) pour les fonctionnaires en mission, et le passeport spécial (bleu).",
+        "categorie": "Typologie"
+    },
+    {
+        "question": "Quelle est la particularité du passeport provisoire ?",
+        "reponse": "Il est délivré en cas d'urgence absolue (médicale, décès, mission d'État). Sa validité est restreinte et il ne peut être accordé que si le demandeur n'en a pas bénéficié au cours des 5 dernières années.",
+        "categorie": "Typologie"
+    },
+    {
+        "question": "Comment s'effectue le paiement du timbre fiscal au Maroc ?",
+        "reponse": "Le paiement est dématérialisé via le 'e-timbre'. Le demandeur obtient un code à 16 chiffres après paiement en ligne sur le portail passeport.ma ou auprès des réseaux de proximité (agences bancaires, points de transfert).",
+        "categorie": "Procédure"
+    },
+    {
+        "question": "La présence physique est-elle obligatoire pour le dépôt du dossier ?",
+        "reponse": "Oui, la présence physique du demandeur est obligatoire, quel que soit son âge, afin de procéder au recueil des données biométriques (empreintes et photo).",
+        "categorie": "Procédure"
+    },
+    {
+        "question": "Quelle réforme majeure a été introduite en mars 2024 concernant les mineurs ?",
+        "reponse": "Les mères marocaines peuvent désormais demander ou renouveler le passeport de leurs enfants mineurs sans l'autorisation préalable obligatoire du père, sauf s'il existe une décision judiciaire contraire.",
+        "categorie": "Cas des mineurs"
+    },
+    {
+        "question": "Quelles sont les pièces spécifiques pour un passeport de mineur de moins de 12 ans ?",
+        "reponse": "Le dossier nécessite un extrait d'acte de naissance comportant le nom complet en caractères arabes et latins, en plus du formulaire et du code e-timbre.",
+        "categorie": "Cas des mineurs"
+    },
+    {
+        "question": "Quelle est la condition préalable pour un Marocain Résidant à l'Étranger (MRE) ?",
+        "reponse": "Tout citoyen résidant hors du territoire national doit obligatoirement procéder à son immatriculation consulaire auprès de la représentation diplomatique de son lieu de domicile avant de solliciter un passeport.",
+        "categorie": "MRE"
+    },
+    {
+        "question": "Quel est le prix du timbre pour un passeport ordinaire déposé au Maroc ?",
+        "reponse": "Le tarif national est fixé à 500 dirhams pour l'ensemble des citoyens (majeurs et mineurs) depuis le 1er janvier 2018.",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Quel est le coût d'un passeport pour un majeur déposé dans un consulat en France ?",
+        "reponse": "Le tarif est d'environ 98 euros (soit environ 1045 dirhams) pour un majeur. Des tarifs réduits s'appliquent pour les mineurs (53€ pour les +15 ans et 27,50€ pour les -15 ans).",
+        "categorie": "Tarification"
+    },
+    {
+        "question": "Combien de destinations sont accessibles sans visa avec le passeport marocain en 2026 ?",
+        "reponse": "En janvier 2026, le passeport marocain permet d'accéder à environ 72 ou 73 destinations sans visa préalable, classant le document au 65ème rang mondial selon le Henley Passport Index.",
+        "categorie": "Mobilité"
+    },
+    {
+        "question": "Citez quelques pays d'Asie accessibles sans visa préalable pour les Marocains.",
+        "reponse": "Parmi les destinations asiatiques figurent Hong Kong, l'Indonésie, la Malaisie, les Philippines, Singapour et la Thaïlande.",
+        "categorie": "Mobilité"
+    },
+    {
+        "question": "Pourquoi faut-il protéger son passeport de l'humidité et de la chaleur ?",
+        "reponse": "L'humidité peut empêcher la lecture optique des pages et la chaleur extrême peut altérer la puce électronique et les antennes invisibles logées dans la couverture.",
+        "categorie": "Conservation"
+    },
+    {
+        "question": "Quel est le délai maximal pour retirer son passeport après son établissement au Maroc ?",
+        "reponse": "Le titulaire dispose de deux mois pour retirer son passeport. Passé ce délai, le document est annulé et détruit physiquement sans possibilité de remboursement des frais payés.",
+        "categorie": "Retrait & Annulation"
+    },
+    {
+        "question": "Que doit vérifier le citoyen au moment du retrait de son passeport ?",
+        "reponse": "Il est impératif de vérifier l'exactitude des informations sur la page de renseignements (nom, orthographe, date de naissance). Toute erreur signalée immédiatement permet une correction gratuite.",
+        "categorie": "Retrait & Annulation"
+    }
+]

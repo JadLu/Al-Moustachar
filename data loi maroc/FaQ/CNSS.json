@@ -1,0 +1,2894 @@
+[
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'immatriculation à la CNSS ?",
+        "reponse": "L'immatriculation est l'opération par laquelle la CNSS attribue un numéro d'identification unique à un salarié, le reconnaissant ainsi comme assuré social.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui a la responsabilité de m'immatriculer à la CNSS ?",
+        "reponse": "C'est votre employeur qui a l'obligation légale de vous immatriculer dans un délai maximum de 30 jours suivant votre recrutement.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire si mon employeur refuse de m'immatriculer ?",
+        "reponse": "Vous avez le droit de vous présenter à l'agence CNSS la plus proche muni de vos bulletins de paie ou de votre contrat de travail pour demander vous-même votre immatriculation.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que je garde le même numéro CNSS si je change d'employeur ?",
+        "reponse": "Oui, le numéro d'immatriculation CNSS est unique et vous est attribué à vie, même si vous changez d'employeur ou de secteur d'activité.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir une nouvelle carte CNSS en cas de perte ?",
+        "reponse": "Vous pouvez demander un duplicata de votre carte d'immatriculation via le portail MACNSS ou en vous présentant à votre agence CNSS muni de votre CIN.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو التسجيل (Immatriculation) فالضمان الاجتماعي؟",
+        "reponse": "هو العملية باش كتعطيك لاكنيسس واحد الرقم خاص بيك كأجير، وهاد الرقم كيبقى معاك ديما باش تستافد من التغطية الصحية والتقاعد.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شكون لي خصو يسجلني فـ CNSS؟",
+        "reponse": "المشغل ديالك (الشركة) هو لي مفروض عليه قانونيا يسجلك فـ CNSS فظرف 30 يوم من نهار بديتي الخدمة.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش الرقم ديال CNSS كيتبدل يلا بدلت الخدمة؟",
+        "reponse": "لا، الرقم ديال الضمان الاجتماعي كيبقى هو هو مدى الحياة واخا تبدل الخدمة أو المدينة.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "توضرات ليا لاكارط ديال CNSS، شنو ندير؟",
+        "reponse": "تقدر تطلب نسخة جديدة (Duplicata) من السيت ديال MACNSS أو تمشي لأقرب وكالة ديال الضمان الاجتماعي وتدي معاك لاكارط ناسيونال.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "يلا الباترون مبغاش يسجلني شنو المعمول؟",
+        "reponse": "تقدر تمشي لراسك لوكالة CNSS وتدي معاك التوصيل دالخلاص (Bulletin de paie) أو العقد (Contrat) وتطلب تسجل راسك.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'affiliation pour une entreprise ?",
+        "reponse": "L'affiliation est l'inscription de l'entreprise ou de l'employeur à la CNSS. Elle permet d'identifier l'entreprise en tant que cotisant au régime.",
+        "categorie": "Affiliation (Employeur)"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour affilier une nouvelle entreprise ?",
+        "reponse": "Toute entreprise assujettie au régime de sécurité sociale doit s'affilier à la CNSS dans un délai de 30 jours suivant l'engagement du premier salarié.",
+        "categorie": "Affiliation (Employeur)"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quels sont les documents requis pour l'affiliation d'une SARL ?",
+        "reponse": "Il faut généralement le statut de la société, le registre de commerce, l'identifiant fiscal, la taxe professionnelle, et les copies des CIN des gérants.",
+        "categorie": "Affiliation (Employeur)"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'une entreprise sans salariés doit s'affilier ?",
+        "reponse": "Non, l'obligation d'affiliation au régime général de la CNSS commence à partir de l'embauche du premier salarié.",
+        "categorie": "Affiliation (Employeur)"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو الانخراط (Affiliation) بالنسبة للشركة؟",
+        "reponse": "هو التسجيل ديال الشركة فصندوق الضمان الاجتماعي، وكيعطيوها رقم الانخراط باش تولي تخلص الاشتراكات على الخدامة ديالها.",
+        "categorie": "Affiliation (Employeur)"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش ضروري الشركة تنخرط فـ CNSS؟",
+        "reponse": "نعم، قانونيا أي شركة خدمات أجير واحد على الأقل خاصها تسجل فـ CNSS فظرف 30 يوم.",
+        "categorie": "Affiliation (Employeur)"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment créer un compte sur le portail MACNSS ?",
+        "reponse": "Rendez-vous sur macnss.ma, cliquez sur 'Créer un compte', saisissez votre numéro d'immatriculation, votre CIN et suivez les instructions pour recevoir votre mot de passe.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "J'ai oublié mon mot de passe MACNSS, comment le récupérer ?",
+        "reponse": "Sur la page de connexion, cliquez sur 'Mot de passe oublié'. Vous devrez entrer votre CIN et numéro CNSS pour recevoir un lien de réinitialisation par email ou SMS.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je télécharger mon attestation de déclaration de salaire en ligne ?",
+        "reponse": "Oui, le portail MACNSS vous permet de télécharger gratuitement votre attestation de déclaration de salaires avec un code de vérification numérique.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment suivre l'état d'avancement de mon dossier médical AMO ?",
+        "reponse": "Connectez-vous à votre espace MACNSS ou utilisez l'application mobile. Allez dans la rubrique 'Mes dossiers AMO' pour voir si votre dossier est reçu, en traitement ou remboursé.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'application mobile MACNSS est-elle gratuite ?",
+        "reponse": "Oui, l'application est totalement gratuite et disponible sur les stores Android (Google Play) et iOS (App Store).",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نحل كونط فـ MACNSS؟",
+        "reponse": "دخل للسيت macnss.ma، كليكي على 'إنشاء حساب'، دخل رقم CNSS ولاكارط ناسيونال ديالك، وتبع الخطوات باش يجيك المودباس.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "نسيت المودباس ديال MACNSS، شنو ندير؟",
+        "reponse": "كليكي على 'نسيت كلمة المرور' فالسيت، دخل رقم لاكارط ورقم CNSS، وغيصيفطو ليك ميساج فالتليفون أو الإيميل باش تبدلو.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش نقدر نخرج شهادة التصريح بالأجور من الانترنيت؟",
+        "reponse": "نعم، تقدر تخرج شهادة التصريح (Attestation de salaire) من السيت ديال MACNSS وفيها كود باش كتكون مقبولة إداريا.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف واش الدوسي ديال الطبيب تخلص؟",
+        "reponse": "دخل للتطبيق ديال MACNSS فالتليفون، ومشي لخانة 'ملفاتي الطبية' (Mes dossiers AMO)، غيبان ليك واش الدوسي تخلص وشحال رجعو ليك.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش يمكن ليا نبدل رقم الحساب البنكي (RIB) فالسيت؟",
+        "reponse": "نعم، تقدر تبدل الـ RIB ديالك من خلال حسابك فـ MACNSS باش يولي يجيك التعويض فالحساب الجديد.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Assurance Maladie Obligatoire (AMO) ?",
+        "reponse": "L'AMO est un régime de couverture médicale qui garantit le remboursement ou la prise en charge des frais médicaux pour l'assuré et ses ayants droit.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le taux de remboursement de l'AMO ?",
+        "reponse": "Le taux de remboursement standard est de 70% de la Tarification Nationale de Référence (TNR). Pour certaines maladies graves ou chroniques (ALD/ALC), il peut atteindre 90% à 100%.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer un dossier de remboursement AMO ?",
+        "reponse": "Vous avez un délai maximum de 60 jours à compter de la date du premier acte médical pour déposer votre dossier à la CNSS.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui sont les ayants droit couverts par mon AMO ?",
+        "reponse": "Vos ayants droit sont votre conjoint(e) (s'il n'est pas lui-même couvert par un autre régime) et vos enfants à charge jusqu'à 21 ans (ou 26 ans s'ils sont étudiants).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment savoir si un médicament est remboursable par l'AMO ?",
+        "reponse": "Le médicament doit figurer sur la liste des médicaments remboursables fixée par le Ministère de la Santé. Il doit avoir un code-barres (PPV) à coller sur la feuille de soins.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que l'AMO rembourse les soins dentaires ?",
+        "reponse": "Oui, l'AMO rembourse les soins dentaires, les prothèses et l'orthodontie (pour les enfants de moins de 16 ans) selon la Tarification Nationale de Référence.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que l'AMO rembourse les lunettes ?",
+        "reponse": "Oui, les dispositifs médicaux comme les lunettes de vue (verres et montures) sont remboursables sur prescription médicale, selon un forfait défini par l'ANAM.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le code INPE ?",
+        "reponse": "L'INPE (Identifiant National du Praticien et de l'Etablissement de Santé) est un code unique que le médecin ou la pharmacie doit obligatoirement inscrire sur votre feuille de soins.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment demander une prise en charge (PEC) AMO ?",
+        "reponse": "La demande de prise en charge est généralement établie par la clinique ou l'hôpital et envoyée directement à la CNSS avant l'admission ou l'opération.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire en cas de rejet de mon dossier AMO ?",
+        "reponse": "Vous devez consulter le motif du rejet sur MACNSS. Si des pièces manquent (ex: code-barres manquant, cachet non lisible), vous pouvez compléter le dossier et le redéposer.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو AMO؟",
+        "reponse": "هو التغطية الصحية الإجبارية (Assurance Maladie Obligatoire)، كتمكنك ترجع مصاريف الطبيب والدوا ليك ولعائلتك.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كيرجعو ديال الفلوس فـ AMO؟",
+        "reponse": "فالغالب كيرجعو 70% من التسعيرة المرجعية الوطنية (ماشي 70% من داكشي لي خلصتي للطبيب يلا كان كيزيد). وبالنسبة للأمراض المزمنة كتوصل حتى لـ 100%.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال عندي دالوقت باش ندفع الدوسي ديال الطبيب؟",
+        "reponse": "عندك شهرين (60 يوم) من نهار دوزتي عند الطبيب كحد أقصى باش تدفع الدوسي للوكالة، يلا فتيها كيترفض الدوسي.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شكون لي كيستافد معايا فالتغطية الصحية ديالي؟",
+        "reponse": "الزوجة ديالك (يلا ماخداماش وماعندهاش تغطية أخرى)، وولادك لي قل من 21 عام، ولا حتى لـ 26 عام يلا كانو كيقراو.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش النضاضر كيترجعو فـ CNSS؟",
+        "reponse": "نعم، النضاضر ديال الشوف كيترجعو ولكن بواحد الثمن محدد (Forfait) كل عامين للناس الكبار وكل عام للدراري الصغار.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش السنان والضراص كيترجعو؟",
+        "reponse": "نعم، العلاج ديال السنان والتركاب كيترجع على حساب التسعيرة المرجعية.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هي Prise en charge (التحمل)؟",
+        "reponse": "هي فاش كتدخل للكلينيك للعملية، الكلينيك كيصيفط طلب لـ CNSS باش تخلص ليهم نسبة كبيرة من المصاريف ديريكت، ونتا كتخلص غير الفارق (Ticket modérateur).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش ضروري الطبيب يدير الطابع ديالو فالورقة دالعلاجات؟",
+        "reponse": "نعم ضروري الطابع والتوقيع وتاريخ العلاج ورقم INPE ديال الطبيب، بلا بيهم كيترفض الدوسي.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف واش الدوا كيترجع أو لا؟",
+        "reponse": "خاص الدوا يكون فيه داك الكود بار لي كيلصقو الفارماسيان فالورقة، ويلا بغيتي تأكد تقدر تقلب فالسيت ديال ANAM.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "رفضو ليا الدوسي حيت فيه خطأ، شنو ندير؟",
+        "reponse": "خاصك تشوف شنو ناقص (طابع، ورقة، كود بار..) وتصلح الخطأ وتعاود تدفع الدوسي من جديد للوكالة.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions pour bénéficier des allocations familiales ?",
+        "reponse": "Il faut justifier d'au moins 108 jours de cotisations continues ou discontinues pendant une période de 6 mois d'immatriculation et avoir un salaire mensuel supérieur ou égal à 60% du SMIG ou SMAG.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant des allocations familiales ?",
+        "reponse": "Le montant est de 300 dirhams par mois pour chacun des 3 premiers enfants, et de 36 dirhams par mois pour les 4ème, 5ème et 6ème enfants.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Jusqu'à quel âge les enfants ouvrent-ils droit aux allocations familiales ?",
+        "reponse": "Jusqu'à 12 ans pour les enfants non scolarisés, 18 ans s'ils sont en apprentissage, et 21 ans s'ils poursuivent leurs études ou en cas de handicap ne leur permettant pas de travailler.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien d'enfants maximum sont pris en compte pour les allocations ?",
+        "reponse": "Les allocations familiales sont servies pour un maximum de 6 enfants à charge.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment prouver la scolarité de mes enfants pour continuer à percevoir les allocations ?",
+        "reponse": "Il faut fournir un certificat de scolarité à chaque rentrée scolaire (souvent via un contrôle automatisé avec le Ministère de l'Éducation Nationale ou un dépôt physique si nécessaire).",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que l'épouse de l'assuré a droit aux allocations familiales en cas de décès de ce dernier ?",
+        "reponse": "Oui, les orphelins continuent à percevoir les allocations familiales sous certaines conditions si le père remplissait les conditions d'ouverture de droit au moment du décès.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si le mari et la femme sont tous deux affiliés à la CNSS ?",
+        "reponse": "Les allocations familiales sont versées à un seul des deux conjoints, généralement le mari, ou selon l'accord des époux en cas de séparation.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هي شروط الاستفادة من التعويضات العائلية (الفلوس دالدراري)؟",
+        "reponse": "خاص يكون عندك على الأقل 108 يوم ديال الخدمة مصرح بيها فـ 6 شهور، ويكون الصالير ديالك كيفوت 60% من السميك.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كيعطيو على كل ولد فـ CNSS؟",
+        "reponse": "كيعطيو 300 درهم في الشهر على كل ولد بالنسبة لـ 3 لولين، و 36 درهم على الولد الرابع، الخامس والسادس.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "حتى لآش من عمر كنبقى نشد الفلوس على ولادي؟",
+        "reponse": "حتى لـ 12 عام يلا كانو ماكيقراوش، 18 عام يلا كانو كيديرو التكوين المهني، و 21 عام يلا كانو كيكملو قرايتهم أو عندهم إعاقة.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال من ولد كنشد عليه التعويض؟",
+        "reponse": "الحد الأقصى هو 6 ديال لولاد.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش خصني ندفع شهادة مدرسية كل عام؟",
+        "reponse": "فالغالب CNSS ولات كدير المراقبة أوتوماتيكيا مع وزارة التربية الوطنية، ولكن يلا تقطعو ليك خصك تدي شهادة مدرسية للوكالة.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "يلا كنت أنا وراجلي خدامين بجوج، شكون كيشد التعويضات؟",
+        "reponse": "واحد فيكم لي كيشدهم، وفالغالب كيتصرفو للأب، إلا يلا تافقتو أو في حالة الطلاق كيتصرفو للي حاضن الدراري.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو ندير باش نستافد من التعويضات العائلية لأول مرة؟",
+        "reponse": "خصك تعمر المطبوع ديال 'طلب التعويضات العائلية' وتدفعو مع عقود الازدياد ديال ولادك وعقد الزواج للوكالة.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions pour bénéficier des indemnités journalières de maladie ?",
+        "reponse": "Il faut justifier de 54 jours continus ou discontinus de cotisations pendant les 6 mois civils précédant l'incapacité de travail.",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer l'avis d'arrêt de travail à la CNSS ?",
+        "reponse": "L'avis d'arrêt de travail doit être déposé à la CNSS dans un délai maximum de 30 jours à compter de la date de l'arrêt.",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment sont calculées les indemnités journalières de maladie ?",
+        "reponse": "L'indemnité est égale à 66,6% du salaire journalier moyen soumis à cotisation. Elle est versée à partir du 4ème jour d'arrêt (3 jours de carence).",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de temps l'indemnité de maladie est-elle versée ?",
+        "reponse": "Elle est servie pendant 52 semaines (environ 1 an) au maximum sur une période de 24 mois continus.",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions pour bénéficier des indemnités journalières de maternité ?",
+        "reponse": "La salariée doit justifier de 54 jours de cotisations pendant les 10 mois civils d'immatriculation précédant la date de l'arrêt de travail pour accouchement.",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la durée du congé de maternité indemnisé par la CNSS ?",
+        "reponse": "L'indemnité de maternité est versée pendant 14 semaines (98 jours).",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de l'indemnité de maternité ?",
+        "reponse": "L'indemnité de maternité correspond à 100% du salaire journalier moyen soumis à cotisation (dans la limite du plafond de 6000 DH/mois).",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai de dépôt pour le dossier de maternité ?",
+        "reponse": "L'avis d'interruption de travail doit être déposé dans les 30 jours, et l'extrait d'acte de naissance du nouveau-né dans un délai de 6 mois après l'accouchement.",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "مريضة وعطاني الطبيب كونجي، شنو خصني ندير باش تعوضني CNSS؟",
+        "reponse": "خصك تعمري المطبوع ديال 'إشعار بالانقطاع عن العمل' يعمرو الطبيب والمشغل، وتدفعيه للوكالة فظرف 30 يوم من بداية الكونجي.",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كتعوضني CNSS يلا جلست من الخدمة بسبب المرض؟",
+        "reponse": "كتعوضك بـ 66.6% من الصالير المتوسط ديالك، ولكن 3 يام لولا (أيام الانتظار) ماكتخلصش فيها.",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش ضروري الباترون يسني ليا ورقة المرض؟",
+        "reponse": "نعم، المشغل ديالك خصو يوقع ويطبع فالورقة ديال الانقطاع عن العمل باش يتبث بلي راك حابس الخدمة.",
+        "categorie": "Indemnités de Maladie"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال ديال الوقت كتعطي CNSS للمرأة لي ولدات؟",
+        "reponse": "كتعطيها 14 سيمانة (98 يوم) ديال عطلة الولادة.",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كيتخلصو العيالات فكونجي د الولادة من CNSS؟",
+        "reponse": "CNSS كتخلصك 100% من الصالير المتوسط ديالك المتبث، على أساس مايفوتش الصالير المصرح بيه 6000 درهم فشهر.",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هوما الوثائق لي كندفع فملف الولادة؟",
+        "reponse": "إشعار بالانقطاع عن العمل، شهادة طبية ديال الولادة، وموراها ملي تزيدي كتجيبي عقد الازدياد ديال الدري.",
+        "categorie": "Maternité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est l'âge légal de départ à la retraite pour les salariés affiliés à la CNSS ?",
+        "reponse": "L'âge légal de la retraite est fixé à 60 ans au Maroc (55 ans pour les mineurs justifiant de 5 années de travail au fond).",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de jours de cotisation faut-il pour avoir une pension de retraite CNSS ?",
+        "reponse": "Il faut justifier d'un minimum de 3240 jours de cotisations pour bénéficier d'une pension de retraite mensuelle complète.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si je n'ai pas atteint les 3240 jours à l'âge de 60 ans ?",
+        "reponse": "Depuis les récentes réformes (loi 41-23), vous pouvez demander le remboursement de vos cotisations salariales ou bénéficier d'une pension proportionnelle sous certaines conditions si vous avez au moins 1320 jours.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment est calculé le montant de la pension de retraite ?",
+        "reponse": "Il correspond à 50% du salaire mensuel moyen pour 3240 jours. Ce taux augmente de 1% pour chaque tranche de 216 jours supplémentaires, plafonné à 70%.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant minimum d'une pension de retraite CNSS ?",
+        "reponse": "Le montant mensuel de la pension de vieillesse ne peut être inférieur à 1000 dirhams.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-il possible de prendre une retraite anticipée ?",
+        "reponse": "Oui, à partir de 55 ans, à condition d'avoir 3240 jours de cotisations et d'obtenir l'accord de votre employeur qui devra payer une prime de rachat à la CNSS.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment demander sa pension de retraite ?",
+        "reponse": "Dès vos 60 ans, vous devez déposer un dossier de demande de pension à la CNSS comprenant le formulaire dédié, une copie de la CIN, et une attestation de cessation d'activité.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال فالعمر باش نشد التقاعد ديالي من CNSS؟",
+        "reponse": "السن القانوني للتقاعد هو 60 عام بالنسبة للأجراء (و55 عام لعمال المناجم).",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال من يوم ديال الخدمة خصني باش نشد التقاعد؟",
+        "reponse": "الشرط باش تشد التقاعد كامل هو تكون عندك 3240 يوم مصرح بيها فـ CNSS.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "يلا وصلت 60 عام وماعنديش 3240 يوم، واش ضاعو ليا فلوسي؟",
+        "reponse": "لا، بالقانون الجديد لي عندو بين 1320 و 3240 كياخد تقاعد نسبي، ولي عندو قل من 1320 يقدرو يرجعو ليه الفلوس لي تقطعات ليه (الاشتراكات الأجرية).",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كيعطيو فالتقاعد؟ كيفاش كيتحسب؟",
+        "reponse": "يلا كملتي 3240 يوم كتاخد 50% من الصالير المتوسط د 8 سنين لخرة، وكل 216 يوم زايدة كتزادك 1% حتى كتوصل للحد الأقصى لي هو 70%.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو أقل صالير ديال التقاعد (الحد الأدنى)؟",
+        "reponse": "أقل تقاعد ممكن تشدو فالشهر هو 1000 درهم، هادا هو الحد الأدنى.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش نقدر نخرج للتقاعد قبل 60 عام؟",
+        "reponse": "نعم، ممكن التقاعد المبكر من 55 عام، ولكن خص تكون عندك 3240 يوم، والمشغل ديالك يوافق ويخلص لـ CNSS واحد الغرامة ديال التعويض (Prime de rachat).",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هي الأوراق لي كندفع لملف التقاعد؟",
+        "reponse": "نسخة من لاكارط، شهادة الانقطاع عن العمل من عند آخر مشغل، والمطبوع ديال طلب التقاعد معمر.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions de la pension de survivants (veuve/veuf) ?",
+        "reponse": "La veuve ou le veuf a droit à la pension si l'assuré décédé bénéficiait d'une pension ou justifiait d'au moins 3240 jours de cotisations à son décès.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de la pension versée à la veuve ?",
+        "reponse": "La pension de veuvage est égale à 50% de la pension à laquelle l'assuré décédé avait droit ou aurait eu droit.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les orphelins ont-ils droit à une pension ?",
+        "reponse": "Oui, les enfants à charge de moins de 16 ans (ou 21 ans si scolarisés) se partagent 50% de la pension du défunt.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'allocation au décès (Capital décès) ?",
+        "reponse": "C'est une indemnité forfaitaire versée aux survivants (conjoint, enfants) lors du décès d'un assuré, pour aider aux frais funéraires.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "راجلي مات وكان كيخلص CNSS، واش عندي الحق فشي حاجة؟",
+        "reponse": "نعم، يلا كان عندو التقاعد أو فايت 3240 يوم، عندك الحق فراتب الزمانة (50% من التقاعد ديالو)، زائد التعويض عن الوفاة.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش ولادي اليتامى كيشدو التقاعد ديال باهم؟",
+        "reponse": "نعم، الدراري لي أقل من 16 عام (أو 21 عام يلا كيقراو) كيتقاسمو 50% من التقاعد لي كان غيشدو الأب ديالهم.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو التعويض عن الوفاة (مصاريف الجنازة)؟",
+        "reponse": "هو واحد المبلغ كتعطيه CNSS للعائلة ديال الميت لي كان مصرح بيه باش يعاونهم فمصاريف الجنازة (كيتراوح بين 10,000 و 12,000 درهم على حساب الحالة).",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Indemnité pour Perte d'Emploi (IPE) ?",
+        "reponse": "L'IPE est un revenu de remplacement versé pendant un maximum de 6 mois au salarié qui a perdu son emploi de manière involontaire (licenciement).",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions pour bénéficier de l'IPE ?",
+        "reponse": "Il faut avoir perdu son emploi involontairement, avoir cumulé 780 jours de cotisations dans les 36 derniers mois, dont 260 jours dans les 12 derniers mois.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de l'IPE ?",
+        "reponse": "L'indemnité est égale à 70% du salaire mensuel moyen des 36 derniers mois, plafonnée au montant du SMIG.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer une demande IPE ?",
+        "reponse": "La demande doit être déposée à la CNSS dans un délai maximum de 60 jours à compter de la date de la perte d'emploi.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que je perds la couverture médicale AMO si je suis au chômage ?",
+        "reponse": "Non, si vous bénéficiez de l'IPE, vous continuez à bénéficier de l'AMO et des allocations familiales pendant la durée de versement de l'indemnité (6 mois).",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "جريو عليا من الخدمة، واش CNSS كتعوضني؟",
+        "reponse": "نعم، تقدر تستافد من التعويض عن فقدان الشغل (IPE) يلا كان الطرد تعسفي وعمرك الشروط ديال أيام الخدمة.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هي شروط التعويض عن البطالة (IPE)؟",
+        "reponse": "خص تكون خدمتي 780 يوم فـ 3 سنين لخرة، ومابينها 260 يوم فهاد العام اللخر، وتكون خرجتي من الخدمة ماشي بخاطرك (Licenciement).",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كيعطيو فالتعويض عن فقدان الشغل؟",
+        "reponse": "كيعطيوك 70% من الصالير المتوسط ديال 3 سنين، ولكن الماكسيموم هو السميك (SMIG)، وكيعطيوها ليك لمدة 6 شهور.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال دالوقت عندي باش ندفع ملف الطرد من العمل لـ CNSS؟",
+        "reponse": "عندك 60 يوم من نهار خرجتي من الخدمة كحد أقصى باش تدفع الدوسي، يلا فتيها كيمشي ليك الحق.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش لي قدم استقالة (Démission) عندو الحق فـ IPE؟",
+        "reponse": "لا، التعويض عن فقدان الشغل كيتعطى غير للناس لي جراو عليهم (طرد)، الاستقالة مافيهاش التعويض.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui sont les Travailleurs Non Salariés (TNS) concernés par la CNSS ?",
+        "reponse": "Les TNS incluent les auto-entrepreneurs, les artisans, les commerçants, les professions libérales (médecins, avocats...), les agriculteurs, et les chauffeurs de taxi.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que l'inscription à la CNSS est obligatoire pour un TNS ?",
+        "reponse": "Oui, dans le cadre de la généralisation de l'Assurance Maladie Obligatoire (AMO), l'inscription à la CNSS est obligatoire pour tous les TNS.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment un auto-entrepreneur paie-t-il ses cotisations CNSS ?",
+        "reponse": "Les cotisations AMO de l'auto-entrepreneur sont généralement calculées sur la base d'un revenu forfaitaire et payées mensuellement via prélèvement automatique ou en ligne.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'AMO Tadamoun (ex-RAMED) ?",
+        "reponse": "L'AMO Tadamoun est le régime d'assurance maladie dédié aux personnes incapables de s'acquitter des cotisations. L'État prend en charge leurs cotisations.",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment bénéficier de l'AMO Tadamoun ?",
+        "reponse": "Il faut s'inscrire au Registre National de la Population (RNP) et au Registre Social Unifié (RSU). L'éligibilité dépend du score calculé par le RSU.",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quels sont les avantages de l'AMO Tadamoun par rapport à l'ancien RAMED ?",
+        "reponse": "Contrairement au RAMED, l'AMO Tadamoun permet de se faire soigner dans le secteur public ET de se faire rembourser les soins dans le secteur privé (cliniques, médecins privés) comme les salariés.",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شكون هوما العمال غير الأجراء (TNS) لي خصهم يتسجلو فـ CNSS؟",
+        "reponse": "هوما الحرفيين، الصناع التقليديين، التجار، الفلاحة، الطواكسي، المقاولين الذاتيين، وأصحاب المهن الحرة (بحال المحامين والأطباء).",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش كيتسجل الحرفي فـ CNSS؟",
+        "reponse": "الحرفي خصو يكون مسجل فالسجل الوطني للصناعة التقليدية، وموراها CNSS كتحل ليه حساب وتصيفط ليه الميساج باش يكمل التسجيل ويخلص المساهمة.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو AMO تضامن (AMO Tadamoun)؟",
+        "reponse": "هو التغطية الصحية لي جات بلاصة الرميد (RAMED)، والدولة هي لي كتخلص الاشتراكات للناس لي معندهمش الاستطاعة المادية.",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نستافد من AMO تضامن؟",
+        "reponse": "خصك تسجل فالسجل الوطني للسكان (RNP) والسجل الاجتماعي الموحد (RSU). يلا كان المؤشر ديالك طايح، الدولة كتسجلك أوتوماتيك فـ AMO تضامن.",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش بـ AMO تضامن نقدر ندوز فكلينيك بريفي؟",
+        "reponse": "نعم، هادا هو الامتياز الجديد. بحالك بحال الأجير، تقدر تمشي للسبيطار د المخزن فابور، وتقدر تمشي للطبيب بريفي وترجع الفلوس (70%).",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que risque un employeur s'il déclare ses salariés en retard ?",
+        "reponse": "Il s'expose à des majorations de retard (généralement 3% pour le premier mois, et 1% pour chaque mois supplémentaire) ainsi qu'à des astreintes de 50 DH par salarié non déclaré.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment vérifier si mon employeur me déclare régulièrement ?",
+        "reponse": "Vous pouvez vérifier l'historique de vos déclarations de salaires et de jours en temps réel via l'application MACNSS ou sur le portail web.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire si je découvre que mon employeur ne me déclare pas ?",
+        "reponse": "Vous pouvez déposer une plainte anonyme ou nominative auprès de l'inspection du travail ou au niveau d'une agence CNSS pour déclencher un contrôle.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'on paie la cotisation CNSS sur la prime de l'Aïd ?",
+        "reponse": "Certaines primes à caractère social peuvent être exonérées de cotisations CNSS sous certaines conditions très strictes définies par le code du travail.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment demander une attestation de régularité CNSS (pour entreprise) ?",
+        "reponse": "L'employeur peut la télécharger instantanément sur le portail DAMANCOM s'il est à jour dans ses paiements et déclarations.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف واش الباترون كيصرح بيا فـ CNSS؟",
+        "reponse": "تقدر تدخل للتطبيق ديال MACNSS فالتليفون، ومشي لـ 'التصريحات بالأجور' (Mes déclarations) وغيبان ليك كل شهر شحال من يوم صرح بيك وشحال الصالير.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "لقيت الشركة ماصرحاتش بيا هاد العامين، شنو المعمول؟",
+        "reponse": "تقدر تمشي دير شكاية فوكالة CNSS (مصلحة المراقبة والتفتيش) وهما غيصيفطو مفتش للشركة باش يلزمو يخلص دوك يامات لي كلا ليك.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو كيطرا للشركة يلا ماخلصاتش CNSS فالوقت؟",
+        "reponse": "كتزاد عليهم ذعائر التأخير (Majorations de retard) و غرامات، ويقدر يوصل الدوسي للحجز البنكي يلا تعطلت بزاف.",
+        "categorie": "Cotisations et Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le portail DAMANCOM ?",
+        "reponse": "Damancom est le portail web dédié aux entreprises affiliées. Il permet la télédéclaration et le télépaiement des cotisations sociales en ligne de manière sécurisée.",
+        "categorie": "Services Entreprises"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que la télédéclaration est obligatoire pour toutes les entreprises ?",
+        "reponse": "Oui, aujourd'hui la télédéclaration et le télépaiement via Damancom sont obligatoires pour toutes les entreprises affiliées à la CNSS.",
+        "categorie": "Services Entreprises"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment payer mes cotisations TNS en ligne ?",
+        "reponse": "Les Travailleurs Non Salariés peuvent payer par carte bancaire sur le portail MACNSS TNS, via leur application bancaire, ou à travers les agences de transfert d'argent (Cash Plus, Wafacash...).",
+        "categorie": "Paiement"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش يخلص المقاول الذاتي (TNS) لـ CNSS؟",
+        "reponse": "يقدر يخلص من لابليكاسيون د البنكة ديالو، ولا يمشي لتسهيلات ولا كاش بلوس، ولا يخلص بالكارط كيشي فالسيت ديال MACNSS.",
+        "categorie": "Paiement"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش ضروري نمشي للوكالة باش ندفع دوسي د المرض؟",
+        "reponse": "تقدر تدفعو فالوكالة، ولكن دابا تقدر تدفعو حتى فمكاتب القرب بحال تسهيلات وكاش بلوس لي قراب لدارك.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien coûte le dépôt d'un dossier AMO dans un bureau de proximité ?",
+        "reponse": "Le dépôt du dossier AMO (maladie) dans une agence de proximité (comme Tashilat ou Cash Plus) est gratuit pour l'assuré.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la durée de validité d'une prise en charge (PEC) de la CNSS ?",
+        "reponse": "En général, l'accord de prise en charge pour une intervention chirurgicale est valable pendant 30 jours à compter de sa date d'émission.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'enfant handicapé est-il couvert à vie par l'AMO ?",
+        "reponse": "Oui, un enfant atteint d'un handicap l'empêchant d'exercer une activité rémunérée bénéficie de l'AMO à vie en tant qu'ayant droit de son parent.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "ولدي عندو إعاقة، واش كيبقى يستافد من التغطية الصحية دايما؟",
+        "reponse": "نعم، الطفل لي عندو إعاقة كتمنعو من الخدمة كيبقى يستافد من AMO مدى الحياة مع الأب ولا الأم ديالو، خص غير تدفع الملف الطبي لي كيتبث الإعاقة.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش عملية التجميل كيخلصوها فـ CNSS؟",
+        "reponse": "لا، عمليات التجميل (Chirurgie esthétique) ماكيرجعوش فيها الفلوس، إلا يلا كانت جراحة تقويمية بسبب حادثة ولا حروق.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les maladies donnant droit à une exonération du ticket modérateur (100% de remboursement) ?",
+        "reponse": "Il s'agit des Affections de Longue Durée (ALD) ou Coûteuses (ALC) comme les cancers, l'insuffisance rénale (dialyse), le diabète insulino-dépendant, etc.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir l'exonération pour une Maladie Chronique (ALD) ?",
+        "reponse": "Il faut remplir un dossier ALD avec votre médecin traitant (rapport médical détaillé) et le déposer à la CNSS pour accord du contrôle médical.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "فيا السكر (مرض مزمن)، كيفاش يولي الدوا يرجع ليا بـ 100%؟",
+        "reponse": "خص الطبيب يعمر ليك ملف الأمراض المزمنة (ALD) وتدفعو لـ CNSS، ملي يوافقو عليه كيوليو يرجعو ليك دوا السكر بـ 100% من الثمن المرجعي.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش التحاليل د الدم والراديو كيترجعو فـ CNSS؟",
+        "reponse": "نعم، التحاليل الطبية (Biologie) والراديو والسكانير كيترجعو بنسبة 70% من التسعيرة المرجعية، وخصك تدفع الوصفة (Ordonnance) والفاكتورة.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le certificat de vie pour le maintien de la pension ?",
+        "reponse": "C'est un contrôle annuel pour s'assurer que le retraité est toujours en vie. Désormais, la CNSS effectue ce contrôle de manière électronique avec les autres administrations.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'on doit continuer à envoyer un certificat de vie papier chaque année ?",
+        "reponse": "Non, la CNSS a dématérialisé cette procédure. Le contrôle s'effectue automatiquement via l'échange de données avec la Direction Générale des Collectivités Territoriales.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش باقي خصني ندي شهادة الحياة لـ CNSS كل عام باش مايتقطعش التقاعد؟",
+        "reponse": "لا، CNSS حيدات شهادة الحياة الورقية، ولات كدير المراقبة أوتوماتيكيا مع الحالة المدنية.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on cumuler une pension de retraite CNSS et un salaire ?",
+        "reponse": "Non, pour toucher votre pension de vieillesse CNSS, vous devez impérativement cesser toute activité salariale assujettie au régime de la CNSS.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش نقدر نكون شاد التقاعد ونخدم فشركة أخرى؟",
+        "reponse": "لا، القانون كيمنع الجمع بين تقاعد CNSS وصالير مصرح بيه. يلا بغيتي تشد التقاعد خصك تحبس الخدمة كأجير.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions de la pension d'invalidité ?",
+        "reponse": "Il faut être âgé de moins de 60 ans, avoir une invalidité présumée permanente (non d'origine professionnelle) et justifier de 1080 jours de cotisations dont 108 jours dans l'année précédant l'invalidité.",
+        "categorie": "Pensions d'invalidité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de la pension d'invalidité ?",
+        "reponse": "Il correspond à 50% du salaire mensuel moyen si l'assuré a entre 1080 et 3240 jours. Il augmente de 1% pour chaque tranche de 216 jours au-delà de 3240 jours.",
+        "categorie": "Pensions d'invalidité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "درت كسيدة برا الخدمة ووليت معاق، واش عندي حق فتقاعد الزمانة (Invalidité)؟",
+        "reponse": "نعم، يلا كان عندك 1080 يوم ديال الخدمة، و الطبيب د CNSS أقر بلي عندك عجز دائم، كيعطيوك تقاعد الزمانة (Pension d'invalidité).",
+        "categorie": "Pensions d'invalidité"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Je suis un travailleur domestique (femme de ménage, jardinier), mon employeur doit-il m'affilier à la CNSS ?",
+        "reponse": "Oui, la loi 19.12 oblige les employeurs à déclarer leurs travailleurs domestiques à la CNSS pour qu'ils bénéficient de la couverture médicale et de la retraite.",
+        "categorie": "Travailleurs Domestiques"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment immatriculer une femme de ménage ?",
+        "reponse": "L'employeur (maître de maison) doit s'affilier à la CNSS en tant qu'employeur de travailleur domestique et procéder à son immatriculation avec copie du contrat de travail et CIN.",
+        "categorie": "Travailleurs Domestiques"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا خدامة فديور (femme de ménage)، واش من حقي نتسجل فـ CNSS؟",
+        "reponse": "نعم، القانون كيلزم مشغلي العمال المنزليين باش يسجلوهم فالضمان الاجتماعي باش يستافدو من AMO والتقاعد.",
+        "categorie": "Travailleurs Domestiques"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش يمكن ليا نجمع الاشتراكات ديالي فـ CNSS وفـ CMR (التقاعد ديال الدولة)؟",
+        "reponse": "نعم، كاين التنسيق بين الصناديق. يلا خدمتي فالدولة (CMR) وفالقطاع الخاص (CNSS)، تقدر تستافد منهم بجوج بفضل نظام التنسيق.",
+        "categorie": "Coordination des régimes"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment puis-je formuler une réclamation à la CNSS ?",
+        "reponse": "Vous pouvez soumettre une réclamation en ligne via le portail MACNSS, appeler le centre d'appel, ou vous diriger vers le bureau d'accueil de n'importe quelle agence CNSS.",
+        "categorie": "Réclamations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "بغيت ندير شكاية حيت تعطل ليا الدوسي، فين نمشي؟",
+        "reponse": "تقدر دير الشكاية ديريكت فالسيت ديال MACNSS، ولا تعيط لمركز النداء (Centre d'appel) ديالهم، ولا تمشي لشي وكالة.",
+        "categorie": "Réclamations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment contacter le centre d'appel de la CNSS ?",
+        "reponse": "Vous pouvez appeler le serveur vocal interactif au 080 203 33 33 ou le 080 200 72 00, de 8h00 à 18h00.",
+        "categorie": "Contact"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو هو النمرة د التليفون ديال CNSS؟",
+        "reponse": "تقدر تعيط ليهم فـ 0802033333 ولا 0802007200 باش تسول على الدوسي ديالك ولا دير شكاية.",
+        "categorie": "Contact"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je changer mon affiliation d'une agence CNSS à une autre ?",
+        "reponse": "Le dossier de l'assuré est centralisé. Vous pouvez déposer vos documents ou demander des attestations dans n'importe quelle agence CNSS au Maroc, sans changer d'affiliation.",
+        "categorie": "Services"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش ضروري نمشي للوكالة فين تسجلت أول مرة؟",
+        "reponse": "لا، بفضل النظام المعلوماتي، تقدر تمشي لأي وكالة ديال CNSS فالمغرب وتدفع فيها وراقك وتقضي غراضك.",
+        "categorie": "Services"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que couvre exactement le remboursement des soins ambulatoires (AMO) ?",
+        "reponse": "Il couvre les consultations médicales, la pharmacie, la biologie, la radiologie et les soins infirmiers liés aux maladies ou accidents non professionnels.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment corriger une erreur sur mon nom dans le système CNSS ?",
+        "reponse": "Vous devez présenter à votre agence CNSS une demande de modification d'informations, accompagnée d'un extrait d'acte de naissance ou une copie de la CIN mise à jour.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "سميتي مكتوبة غالطة فـ CNSS، شنو ندير؟",
+        "reponse": "خصك تدي للوكالة عقد ازدياد ونسخة من لاكارط ناسيونال باش يصححو لك المعلومات فالسيستيم.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les soins liés aux accidents de travail sont-ils couverts par l'AMO ?",
+        "reponse": "Non, les accidents de travail et les maladies professionnelles sont couverts par une assurance privée souscrite obligatoirement par l'employeur, et non par l'AMO-CNSS.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "طحت فالخدمة (Accident de travail)، واش ندفع الدوسي لـ CNSS؟",
+        "reponse": "لا، حوادث الشغل مكيتدفعوش لـ AMO ديال CNSS، الباترون ديالك خصو يدفع الدوسي لشركة التأمين (Assurance) لي داير معاها العقد.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la pénalité en cas de dépôt tardif d'un dossier AMO ?",
+        "reponse": "Si le délai de 60 jours est dépassé, le dossier est frappé de forclusion (rejeté et non remboursable), sauf en cas de force majeure justifiée.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "فاتت 60 يوم على ورقة الطبيب، واش يرجعو ليا الفلوس؟",
+        "reponse": "لا، يلا فاتت شهرين (60 يوم) الدوسي كيترفض (Forclusion) ومايعوضوكش، إلا يلا كانت عندك حجة قوية (بحال يلا كنتي ناعس فالسبيطار مابين الموت والحياة).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je suivre mes remboursements AMO par SMS ?",
+        "reponse": "La CNSS propose un service d'alerte. Vous recevez un SMS ou un email (si activé sur MACNSS) lorsque le virement de votre remboursement est effectué.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش كيصيفطو ميساج ملي كيدوزو الفلوس د الطبيب؟",
+        "reponse": "نعم، يلا كنتي مسجل نمرتك فـ MACNSS، كيصيفطو ليك SMS ملي كيصيفطو الفلوس للبنكة ديالك.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment savoir combien de jours j'ai cumulé à la CNSS ?",
+        "reponse": "Vous pouvez consulter le total de vos jours déclarés en temps réel sur votre compte en ligne MACNSS ou sur l'application mobile.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف شحال من يوم جمعت فـ CNSS على قبل التقاعد؟",
+        "reponse": "دخل للكونط ديالك فـ MACNSS، غيبان لك 'Nombre de jours déclarés' لي جمعتي من نهار بديتي الخدمة.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les frais d'accouchement sont-ils couverts par l'AMO ?",
+        "reponse": "Oui, l'accouchement (voie basse ou césarienne) fait partie des prestations remboursables ou prises en charge à 100% du tarif de référence par l'AMO.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش الولادة كيعوضو عليها فـ AMO؟",
+        "reponse": "نعم، الولادة العادية ولا بالعملية (Césarienne) كيتعوضو أو كتدخل فيهم الـ Prise en charge بـ 100% من التسعيرة د الدولة.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Une femme divorcée peut-elle garder l'AMO de son ex-mari ?",
+        "reponse": "En cas de divorce, la couverture médicale AMO pour l'ex-conjoint prend fin à la date du divorce. Elle devra s'inscrire à l'AMO Tadamoun ou TNS si elle ne travaille pas.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "طلقت من راجلي، واش نبقى نستافد من التغطية الصحية ديالو؟",
+        "reponse": "لا، بمجرد ما كيوقع الطلاق، كتحبسي من الاستفادة من AMO ديالو كزوجة. ولكن ولادك كيبقاو يستافدو مع باهم.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'un retraité continue de payer des cotisations AMO ?",
+        "reponse": "Oui, une cotisation AMO de 4% est prélevée à la source sur la pension de retraite pour continuer à bénéficier de la couverture médicale.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا شديت التقاعد، واش غيقطعو ليا شي حاجة على قبل التغطية الصحية؟",
+        "reponse": "نعم، CNSS كتقطع 4% من الصالير د التقاعد ديالك باش تبقى تستافد نتا والزوجة ديالك من AMO.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les sanctions pour un assuré qui falsifie un dossier médical ?",
+        "reponse": "Toute fraude (fausse ordonnance, surfacturation) entraîne le rejet du dossier, la suspension des droits, et l'assuré s'expose à des poursuites pénales.",
+        "categorie": "Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شنو كيوقع يلا شي حد زور دوسي د الطبيب باش ياخد الفلوس؟",
+        "reponse": "الدوسي كيترفض، CNSS كتقطع ليه الاستفادة، ويقدر يوصل الدوسي للمحكمة والمتابعة الجنائية بتهمة التزوير.",
+        "categorie": "Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Assurance Volontaire ?",
+        "reponse": "L'assurance volontaire permet à un salarié ayant cessé son activité (et ayant au moins 1080 jours de cotisation) de continuer à cotiser lui-même pour maintenir ses droits à la retraite.",
+        "categorie": "Assurance Volontaire"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "حبست الخدمة ومازال ماوصلت للتقاعد، واش نقدر نخلص على راسي؟",
+        "reponse": "نعم، يلا كانو عندك 1080 يوم د الخدمة، تقدر دير 'التأمين الاختياري' (Assurance volontaire) وتولي تخلص على راسك كل شهر باش تجمع يامات التقاعد.",
+        "categorie": "Assurance Volontaire"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les Marocains Résidant à l'Étranger (MRE) peuvent-ils cotiser à la CNSS ?",
+        "reponse": "Oui, s'ils ont déjà été affiliés au Maroc, ils peuvent opter pour l'assurance volontaire. S'ils travaillent dans un pays ayant une convention avec le Maroc, les périodes sont cumulables.",
+        "categorie": "Conventions Internationales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا خدام ففرنسا (MRE)، واش الأيام د الخدمة ديالي تما كتحسب فالتقاعد د المغرب؟",
+        "reponse": "نعم، كاين اتفاقية بين المغرب وفرنسا (ودول أخرى). الأيام لي خدمتي تما كيتجمعو مع لي خدمتي هنا باش يعطيوك الحق فالتقاعد فكلتا الدولتين.",
+        "categorie": "Conventions Internationales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Où trouver le formulaire de demande d'Allocations Familiales ?",
+        "reponse": "Tous les formulaires (Allocations, AMO, Maternité, Retraite) sont téléchargeables gratuitement dans la rubrique 'Formulaires' sur le site www.cnss.ma.",
+        "categorie": "Formulaires"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "منين نجيب المطبوع ديال التعويضات العائلية ولا الطبيب؟",
+        "reponse": "تقدر تيليشارجيه وتطبعو فابور من السيت ديال CNSS (www.cnss.ma)، ولا تشريه من عند المكتبات.",
+        "categorie": "Formulaires"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est l'âge limite pour qu'un enfant soit couvert par l'AMO ?",
+        "reponse": "L'enfant est couvert jusqu'à 21 ans. Cet âge est prolongé à 26 ans s'il poursuit des études supérieures non rémunérées.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "ولدي عندو 22 عام وكيقرا في الجامعة، واش مازال يستافد من التغطية الصحية؟",
+        "reponse": "نعم، كيبقى يستافد من AMO حتى لـ 26 عام، ولكن خصك تدفع شهادة التسجيل فالجامعة أو المدرسة باش تثبت أنه طالب.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Une fille mariée peut-elle rester ayant droit sur l'AMO de son père ?",
+        "reponse": "Non, dès le mariage, l'enfant (fille ou garçon) n'est plus considéré comme ayant droit à la charge du parent assuré.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "بنتي تجوجات، واش مازال تستافد من التعويضات و AMO ديالي؟",
+        "reponse": "لا، بمجرد ما كتجوج، كتحيد من لاكارت ديالك، ومكيبقاش عندها الحق تستافد كبنتك، كتولي تابعة لراجلا ولا الخدمة ديالها.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Doit-on déclarer les stagiaires ANAPEC à la CNSS ?",
+        "reponse": "Les stagiaires sous contrat insertion (ANAPEC) sont exonérés de cotisations CNSS (et impôts) pendant 24 mois, sous certaines conditions strictes de l'entreprise.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا خدام بعقد ANAPEC (Stagiaire)، واش الباترون خصو يخلص عليا CNSS؟",
+        "reponse": "فالغالب عقد لانابيك كيعفي الشركة من خلاص CNSS لمدة عامين، ولكن كيعملو ليك تغطية صحية AMO.",
+        "categorie": "Exonérations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment modifier mon numéro de téléphone lié à MACNSS ?",
+        "reponse": "Vous pouvez le modifier depuis l'application mobile dans la rubrique 'Mon Profil' ou sur le portail web.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نبدل النمرة د التليفون ديالي فـ CNSS؟",
+        "reponse": "دخل للكونط ديالك فـ MACNSS ومشي لـ 'Mon Profil' أو 'حسابي' وتقدر تبدل النمرة باش يوليو يوصلوك الميساجات فيها.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on être remboursé pour des soins effectués à l'étranger ?",
+        "reponse": "Les soins effectués à l'étranger ne sont remboursables que s'il y a eu un accord préalable de la CNSS (soins non réalisables au Maroc) ou en cas d'urgence absolue justifiée.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "مرضت فإسبانيا ودوزت عند الطبيب، واش يرجعو ليا الفلوس فالمغرب؟",
+        "reponse": "فالغالب لا، إلا يلا كانت حالة مستعجلة بزاف (Urgence)، ولا كان عندك ترخيص مسبق من CNSS بلي ديك العملية ماكدارش فالمغرب.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que l'AMO rembourse les consultations psychiatriques ?",
+        "reponse": "Oui, les consultations chez le psychiatre et les médicaments neuroleptiques/antidépresseurs inscrits à la nomenclature sont remboursés.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش الطبيب النفسي (Psychiatre) كيترجع فـ AMO؟",
+        "reponse": "نعم، الفيزيتا د الطبيب النفسي والدوايات ديال الأعصاب لي داخلين فاللائحة ديال وزارة الصحة كيترجعو عادي.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le plafond de cotisation CNSS ?",
+        "reponse": "Le plafond mensuel de salaire soumis à cotisation pour le régime général de la CNSS est fixé à 6 000 dirhams.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا الصالير ديالي 10,000 درهم، واش CNSS كتقطع ليا على 10,000 كاملة؟",
+        "reponse": "لا، الاقتطاعات ديال التقاعد فـ CNSS كتحسب غير على الحد الأقصى لي هو 6000 درهم (Plafond)، أما التغطية الصحية AMO كتقطع على الصالير كامل.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la part patronale et la part salariale des cotisations ?",
+        "reponse": "En général, le salarié paie environ un tiers (déduit de son salaire) et l'employeur paie les deux tiers des cotisations sociales totales.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شحال كيقطعو ليا من الصالير لـ CNSS وشحال كيخلص الباترون؟",
+        "reponse": "الأجير كيقطعو ليه تقريباً 6.74% (التقاعد وAMO)، والمشغل كيخلص عليك تقريباً 21% من الصالير ديالك.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un étudiant peut-il être immatriculé à la CNSS s'il fait un job d'été ?",
+        "reponse": "Oui, tout travail salarié, même saisonnier (job d'été), doit être déclaré à la CNSS par l'employeur.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا غير طالب وخدمت فشهر 7 و 8 (Job d'été)، واش يسجلوني؟",
+        "reponse": "نعم، قانونيا أي خدمة بالصالير، واخا غير د الصيف، المشغل خصو يسجلك ويصرح بيك فدوك الشهرين.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si un chèque de remboursement AMO est perdu ?",
+        "reponse": "Actuellement, la CNSS effectue la majorité des remboursements par virement bancaire. Si vous aviez un mandat ou chèque perdu, il faut faire une demande de réémission après vérification de non-encaissement.",
+        "categorie": "Remboursement"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "مابغيتش يتصيفطو ليا الفلوس فالبوسطة، بغيتهم فالبنكة، شنو ندير؟",
+        "reponse": "خصك تدخل لحسابك فـ MACNSS وتزيد رقم الحساب البنكي ديالك (RIB) مكون من 24 رقم، باش يوليو يصيفطو الفلوس ديريكت للبنكة.",
+        "categorie": "Remboursement"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de temps l'employeur doit conserver les documents de paie ?",
+        "reponse": "L'employeur est tenu de conserver les livres de paie et les documents justifiant le paiement des cotisations CNSS pendant au moins 10 ans.",
+        "categorie": "Entreprise"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment savoir si je suis assujetti à la Contribution Professionnelle Unique (CPU) ou TNS ?",
+        "reponse": "Le statut fiscal définit le régime. Si vous payez la CPU, vos cotisations AMO sont intégrées ou liées à cette taxe annuelle gérée en coordination avec la DGI.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا مول حانوت، واش نخلص لـ CNSS ولا للضريبة (CPU)؟",
+        "reponse": "يلا كنتي خاضع للمساهمة المهنية الموحدة (CPU)، راك كتخلص الضريبة ومعاها الواجب ديال التغطية الصحية (AMO) لي كيمشي لـ CNSS.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le vaccin contre la grippe est-il remboursé par l'AMO ?",
+        "reponse": "Certains vaccins prescrits (notamment pour les enfants, ou selon les campagnes nationales) sont remboursés. Il faut vérifier la liste ANAM pour le vaccin anti-grippal spécifique.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش الجلبة ديال الدراري الصغار (Vaccin) كتخلص فيها CNSS؟",
+        "reponse": "نعم، الجلبة الإجبارية ديال الدراري الصغار لي كدار فالفارماسي ولا الكلينيك كترجع فـ AMO.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un salarié étranger travaillant au Maroc doit-il être affilié à la CNSS ?",
+        "reponse": "Oui, tout étranger travaillant au Maroc pour un employeur local doit être immatriculé à la CNSS dans les mêmes conditions qu'un salarié marocain.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا أجنبي خدام فالمغرب، واش عندي الحق فـ CNSS؟",
+        "reponse": "نعم، القانون المغربي كيفرض على الشركة تسجل أي أجنبي خدام عندها فـ CNSS باش يستافد من التغطية الصحية والتقاعد.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment faire pour changer l'adresse de mon entreprise affiliée ?",
+        "reponse": "Il faut déposer une demande de modification d'adresse (avec l'avenant au registre de commerce) via Damancom ou à l'agence CNSS de rattachement.",
+        "categorie": "Services Entreprises"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "الشركة ديالنا رحلات لمدينة أخرى، شنو خصنا نديرو مع CNSS؟",
+        "reponse": "خصكم تعلمو وكالة CNSS بتغيير العنوان وتدفعو السجل التجاري الجديد، باش يحولو الملف ديالكم للوكالة د المدينة الجديدة.",
+        "categorie": "Services Entreprises"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-il possible de déposer un dossier AMO sans la vignette du médicament ?",
+        "reponse": "Non, le PPV (Prix Public de Vente) ou le code-barres original du médicament doit impérativement être collé sur la feuille de soins ou l'ordonnance.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "لوحت الكارطونة ديال الدوا ومابقاش عندي داك الكود لي كيلصق، واش يقبلو الدوسي؟",
+        "reponse": "لا، داك الكود بار (Vignette PPV) هو لي كيتبث بلي شريتي الدوا، يلا مالصقتيهش فالورقة الدوسي غيترفض.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir l'attestation de perception de pension ?",
+        "reponse": "Vous pouvez la télécharger instantanément sur le portail MACNSS ou la demander dans une agence CNSS. Elle est souvent demandée pour les visas ou les prêts.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "بغيت شهادة بلي كنشدو التقاعد باش ندفعها للفيزا، منين نجيبها؟",
+        "reponse": "تقدر تخرجها ديريكت من السيت د MACNSS بفضل الكود د التحقق (Code de vérification)، ولا تمشي للوكالة يطبعوها ليك فالبلاصة.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que veut dire un dossier AMO 'rejeté pour contrôle médical' ?",
+        "reponse": "Cela signifie que le médecin conseil de la CNSS a besoin de plus de justificatifs (compte rendu opératoire, radios...) pour valider la nécessité des actes facturés.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "دخلت للتطبيق لقيت الدوسي ديالي 'مرفوض - مراقبة طبية'، شنو المعنى؟",
+        "reponse": "المعنى ديالها أن طبيب المراقبة د CNSS باغي يتأكد من شي حاجة، خصك تمشي تجيب ليه تقرير الطبيب (Compte rendu) ولا الراديوات باش يقبل الدوسي.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les frais de transport en ambulance sont-ils remboursés ?",
+        "reponse": "Oui, les transports sanitaires justifiés médicalement (interurbain) sont remboursables selon un tarif kilométrique fixé par la réglementation.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش لومبيلانس (Ambulance) كيرجعو فيها الفلوس؟",
+        "reponse": "نعم، يلا كان التنقل ضروري بقرار من الطبيب، كترجع الفلوس ديال الإسعاف على حساب المسافة (الكيلوميتراج) والتسعيرة د الدولة.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de temps dure le traitement d'un dossier de retraite ?",
+        "reponse": "Généralement, si le dossier est complet, la mise en paiement est effectuée dans un délai de 30 à 60 jours.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "دفعت الدوسي د التقاعد، شحال ونتسنى باش يخرج؟",
+        "reponse": "يلا كان الدوسي كامل، فالغالب كياخد بين شهر حتى لشهرين باش يدوزو ليك أول صالير د التقاعد فالبنكة.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que je peux avoir deux numéros d'immatriculation CNSS ?",
+        "reponse": "Non, un individu ne doit avoir qu'un seul numéro CNSS à vie. En cas de double immatriculation par erreur, il faut demander la fusion des deux comptes.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "لقيت عندي جوج أرقام ديال CNSS (Double immatriculation)، واش مشكل؟",
+        "reponse": "نعم مشكل حيت أيامك غتتفرق. خصك تمشي للوكالة تطلب 'الدمج' (Fusion) باش يجمعو ليك كاع ياماتك فرقم واحد.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le test PCR COVID-19 est-il remboursé ?",
+        "reponse": "Les règles ont évolué. En cas de suspicion justifiée, le test PCR est remboursé selon le tarif de référence fixé par l'ANAM.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un salarié à temps partiel a-t-il droit aux mêmes prestations CNSS ?",
+        "reponse": "Oui, mais le nombre de jours déclarés sera proportionnel à son temps de travail (ex: s'il travaille 13 jours par mois, seuls 13 jours seront déclarés, ce qui impacte ses droits).",
+        "categorie": "Déclarations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا خدام نص نهار (Mi-temps)، واش يعمرو ليا شهر كامل فـ CNSS؟",
+        "reponse": "لا، الشركة كتصرح غير بالأيام لي خدمتي بصح (مثلا 13 أو 15 يوم فالشهر)، وهادشي كيأثر على التقاعد ديالك حيت كيتجمعو الأيام بشوية.",
+        "categorie": "Déclarations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je consulter le montant de mes allocations familiales en ligne ?",
+        "reponse": "Oui, la rubrique 'Mes allocations familiales' sur le portail MACNSS affiche le détail des paiements effectués pour chaque mois.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف واش دازو الفلوس د الدراري هاد الشهر؟",
+        "reponse": "دخل لتطبيق MACNSS، كليكي على 'التعويضات العائلية'، وغيبان ليك الشهر لي تخلصتيه والمبلغ وشحال من دري محسوب.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'employeur a-t-il le droit de retenir la carte CNSS de son employé ?",
+        "reponse": "Non, la carte d'immatriculation est personnelle. L'employeur peut en faire une copie pour le dossier mais doit remettre l'original au salarié.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "الباترون شاد ليا لاكارط د CNSS مابغاش يعطيها ليا، واش من حقو؟",
+        "reponse": "لا، لاكارط د CNSS شخصية بحال لاكارط ناسيونال. المشغل ياخد فوتوكوبي ولكن الأصلي خصو يبقى عندك.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Une entreprise radiée peut-elle encore être contrôlée par la CNSS ?",
+        "reponse": "Oui, la CNSS peut contrôler une entreprise et redresser des cotisations non payées sur une période de prescription (généralement 4 à 10 ans selon les cas).",
+        "categorie": "Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "الشركة سدات، واش يقدر المفتش د CNSS يسولهم على ليامات القدام؟",
+        "reponse": "نعم، واخا تسد، CNSS عندها الحق ترجع للسنوات لي قبل وتطالب الشركة بالاشتراكات لي ماخلصاتش (التقادم كيكون بعد 4 سنين أو كثر).",
+        "categorie": "Contrôle"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment un médecin peut-il obtenir son code INPE ?",
+        "reponse": "Le médecin doit en faire la demande auprès de l'ANAM (Agence Nationale de l'Assurance Maladie) qui est l'organisme attribuant ce code unique.",
+        "categorie": "Partenaires"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "طبيب جديد، منين يجيب رقم INPE باش يقبلو الوصفات ديالو؟",
+        "reponse": "الرقم ديال INPE مكتعطيهش CNSS، الطبيب خصو يطلبو من الوكالة الوطنية للتأمين الصحي (ANAM).",
+        "categorie": "Partenaires"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je racheter des années de cotisations CNSS ?",
+        "reponse": "Contrairement à certains autres régimes, le régime général de la CNSS ne permet pas de 'racheter' des années passées non travaillées. Seules les périodes travaillées et déclarées comptent.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش نقدر نشري يامات فـ CNSS باش نكمل التقاعد؟",
+        "reponse": "لا، النظام د الضمان الاجتماعي فالمغرب مافيهش 'شراء السنين'. خصك ضروري تكون خدمتي وتصرح بيك (أو تكون درتي التأمين الاختياري).",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les lentilles de contact sont-elles remboursées ?",
+        "reponse": "Elles peuvent être remboursées sous des conditions strictes et très spécifiques (myopie forte, etc.) sur prescription et accord préalable.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش العدسات اللاصقة (Lentilles) كيترجعو؟",
+        "reponse": "قليل فاش كيترجعو، خص يكون مشكل كبير فالشوف (Myopie forte)، وتدفع الدوسي يوافقو عليه قبل ما تشريهم.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on mettre à jour la situation de scolarité des enfants en ligne ?",
+        "reponse": "Non, le dépôt du certificat de scolarité original est souvent requis physiquement ou contrôlé automatiquement via le système Massar.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش نقدر نصور شهادة مدرسية ونصيفطها فالسيت؟",
+        "reponse": "لا، الشهادة المدرسية خصها تدفع أصلية للوكالة، ولكن دابا الأغلبية كيتم التأكد منها أوتوماتيكيا مع وزارة التعليم (نظام مسار).",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les prestations familiales ?",
+        "reponse": "Elles comprennent les allocations familiales mensuelles et l'allocation au décès.",
+        "categorie": "Prestations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant des pénalités pour retard de paiement TNS ?",
+        "reponse": "Pour les TNS, le retard de paiement entraîne des majorations légales selon les barèmes en vigueur de recouvrement.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا مقاول ذاتي وتعطلت ماخلصتش CNSS شهرين، واش غيزيدو عليا؟",
+        "reponse": "نعم، بحال أي اشتراك، التأخير فيه غرامات د التأخير (Majorations) غتزاد عليك فاش تبغي تخلص الشهر لي فات.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment savoir si ma prise en charge clinique est acceptée ?",
+        "reponse": "La clinique reçoit un accord formel (bon de prise en charge) de la CNSS. Vous pouvez également vérifier le statut sur votre application MACNSS.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف واش CNSS قبلات تعاوني فمصاريف الكلينيك (Prise en charge)؟",
+        "reponse": "الكلينيك هو لي كيتوصل بالموافقة من CNSS قبل العملية، وتقدر حتى نتا تشوفها فالتطبيق ديالك فـ 'Mes dossiers AMO'.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le congé sans solde est-il déclaré à la CNSS ?",
+        "reponse": "Non, si le salarié est en congé sans solde (absence non rémunérée), l'employeur ne paie pas de cotisations et ne déclare pas de jours pour cette période.",
+        "categorie": "Déclarations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شديت كونجي بلا خلاص (Sans solde) شهر، واش يصرحو بيا؟",
+        "reponse": "لا، حيت ماكاينش صالير، الشركة ماغتخلصش عليك الاشتراكات وماغاديش يتحسب ليك هاداك الشهر فالتقاعد.",
+        "categorie": "Déclarations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir le mot de passe Damancom ?",
+        "reponse": "L'employeur doit imprimer le formulaire d'adhésion depuis le site, le signer, le cacheter, et le déposer à l'agence CNSS pour activer son compte.",
+        "categorie": "Services Entreprises"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نحل كونط فـ Damancom بالنسبة للشركة؟",
+        "reponse": "خصك تعمر المطبوع فالسيت، تطبعو وتطبع عليه (Cachet) وتدفعو للوكالة د CNSS باش يعطيوك الكود وتولي تصرح بالخدامة بالانترنيت.",
+        "categorie": "Services Entreprises"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si je change de mutuelle (ex: CNOPS), dois-je annuler mon AMO CNSS ?",
+        "reponse": "Oui, il est interdit de cumuler l'AMO de la CNSS et de la CNOPS. Si vous devenez fonctionnaire, vous basculez vers la CNOPS et l'AMO CNSS est suspendue.",
+        "categorie": "Coordination des régimes"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "نجحت فمباراة ديال الدولة، واش نبقى نستافد من CNSS؟",
+        "reponse": "لا، ملي غتولي موظف غيولي عندك الحق فـ CNOPS (الكنوبس). غتقطع لك CNSS الاستفادة باش مايكونش ازدواج فالتغطية.",
+        "categorie": "Coordination des régimes"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les frais de rééducation (kinésithérapie) sont-ils pris en charge ?",
+        "reponse": "Oui, les séances de kinésithérapie prescrites par un médecin spécialiste sont remboursables selon la nomenclature.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش حصص الترويض (Kinésithérapeute) كيرجعو فيهم الفلوس؟",
+        "reponse": "نعم، يلا كان الترويض خرجو ليك طبيب مختص (مكتوب فالوصفة)، CNSS كترجع ليك الفلوس على حسب العدد المسموح بيه.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire en cas d'erreur sur le relevé de carrière ?",
+        "reponse": "Si vous remarquez des mois non déclarés alors que vous travailliez, vous devez déposer une réclamation avec vos bulletins de paie comme preuve.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "لقيت شهورا ناقصين لي من ياماتي فـ CNSS، واخا كنت خدام فيهم؟",
+        "reponse": "خصك تجمع التواصيل د الخلاص (Bulletins de paie) د دوك الشهور وتمشي للوكالة دير شكاية باش يتأكدو ويزيدوهم ليك.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Où déposer une demande d'Indemnité de Perte d'Emploi ?",
+        "reponse": "La demande IPE peut être déposée dans n'importe quelle agence CNSS au Maroc, accompagnée du PV de l'inspection du travail ou jugement du tribunal en cas de litige.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "فين ندفع الدوسي ديال التعويض على البطالة (IPE)؟",
+        "reponse": "فأي وكالة د CNSS، وخصك تدي معاك المطبوع معمر، زائد المحضر ديال مفتش الشغل (PV) لي كيثبت أن الطرد ماشي بخاطرك.",
+        "categorie": "IPE"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'une femme au foyer peut s'inscrire à la CNSS ?",
+        "reponse": "Une femme au foyer qui ne travaille pas ne peut s'inscrire seule. Elle bénéficie de l'AMO en tant qu'ayant droit de son mari assuré, ou via AMO Tadamoun.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا ربة بيت ماخداماش، واش نقدر نسجل فـ CNSS؟",
+        "reponse": "لا، CNSS كيسجلو غير لي خدام. ولكن نتي كتستافدي مع راجلك يلا كان هو مسجل، أو من AMO تضامن يلا ماكانش خدام.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions pour qu'un étudiant poursuivant ses études à l'étranger bénéficie de l'AMO des parents ?",
+        "reponse": "Il faut fournir un certificat de scolarité de l'université étrangère. Si le document est en langue étrangère, une traduction assermentée est parfois demandée.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "ولدي كيقرا ففرنسا، واش نقدر نخليه يستافد من AMO ديالي فالمغرب؟",
+        "reponse": "نعم، حتى لـ 26 عام، ولكن خصك تدفع شهادة مدرسية ديال الجامعة ديالو كل عام.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'échographie de grossesse est-elle remboursée ?",
+        "reponse": "Oui, les échographies obstétricales sont remboursées selon la TNR, généralement plafonnées à un certain nombre par grossesse.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش التلفازة د الحمالة (Échographie) كترجع فـ CNSS؟",
+        "reponse": "نعم، التلفازة ديال الحمل كترجع الفلوس ديالها على حساب التسعيرة المرجعية (كاينين 3 ديال التلفازات لي كيتعوضو فكل حمالة).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le sort des cotisations d'un assuré décédé avant la retraite ?",
+        "reponse": "Ses survivants (veuve/veuf, enfants) bénéficient d'une pension de survivants s'il remplissait les conditions de cotisation (3240 jours) avant son décès.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "لي مات قبل ما يوصل 60 عام (سن التقاعد)، واش مشاو ليه ليامات؟",
+        "reponse": "لا، يلا كان جمع كثر من 3240 يوم، الزوجة وولادو عندهم الحق فالتقاعد ديال الأرامل والأيتام.",
+        "categorie": "Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment savoir si mon dossier est incomplet ?",
+        "reponse": "Vous recevrez une notification (SMS/Email) ou vous pouvez le voir sur le portail MACNSS avec le motif exact des pièces manquantes.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "كيفاش نعرف بلي دوسي الطبيب ناقصاني فيه شي ورقة؟",
+        "reponse": "غاتدخل لتطبيق MACNSS غتلقى حالة الدوسي 'Incomplet' أو 'Rejeté'، وغيكتبو ليك بالضبط شنو هي الورقة لي ناقصة.",
+        "categorie": "Portail MACNSS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un stagiaire rémunéré a-t-il droit aux allocations familiales ?",
+        "reponse": "S'il est déclaré à la CNSS et que son salaire dépasse 60% du SMIG avec au moins 108 jours de cotisation, il y a droit.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا ستاجيير وكنتخلص كثر من 60% د السميك، واش عندي حق فتعويض الدراري؟",
+        "reponse": "يلا كنتي مسجل فـ CNSS وصرحو بيك كثر من 108 يوم، راه من حقك تاخد التعويضات العائلية واخا نتا باقي غير ستاجيير.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les appareils auditifs sont-ils pris en charge ?",
+        "reponse": "Oui, les prothèses auditives font l'objet d'un remboursement sous forme de forfait renouvelable sous certaines conditions.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش السماعات ديال الودنين كترجعهم CNSS؟",
+        "reponse": "نعم، السماعات الطبية كيترجع جزء من المصاريف ديالهم على شكل (Forfait) بعد الموافقة الطبية.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un TNS peut-il percevoir les allocations familiales ?",
+        "reponse": "Actuellement, la réforme généralise progressivement les allocations familiales à tous, y compris les TNS inscrits au RSU, selon le ciblage social.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "واش الحرفي (TNS) لي مسجل فـ CNSS ياخد التعويض على لولاد؟",
+        "reponse": "النظام الجديد ديال الدعم الاجتماعي غادي يخلي كلشي ياخد على لولاد (بما فيهم الحرفيين) يلا كانو مسجلين فالسجل الاجتماعي الموحد وعندهم الحق.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour s'inscrire en tant que TNS ?",
+        "reponse": "Les délais sont fixés par des décrets sectoriels. Les concernés doivent s'inscrire dès la réception des avis ou l'entrée en vigueur de leur secteur.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا فلاح، فوقاش خصني نتسجل فـ CNSS؟",
+        "reponse": "الدولة حددات آجال لكل قطاع. الفلاحة والصناع وكل المهن الحرة دابا مفروض عليهم يتسجلو باش يستافدو من التغطية الصحية.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'on est remboursé si le médecin n'est pas conventionné ?",
+        "reponse": "Vous serez remboursé sur la base de la TNR (Tarification Nationale de Référence) même si le médecin (non conventionné) pratique des honoraires plus élevés.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "الطبيب خدا لي 300 درهم في الفيزيتا، شحال غترجع لي CNSS؟",
+        "reponse": "CNSS كترجع 70% من 'التسعيرة المرجعية' (لي هي 150 درهم للطب العام و 250 للاختصاصي)، يعني ماغاترجعش ليك 70% د 300 درهم، غترجع 70% ديال التسعيرة د الدولة.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir le code PPV pour un médicament acheté en vrac ?",
+        "reponse": "L'AMO ne rembourse que les médicaments vendus dans leur conditionnement original avec la vignette PPV. Les achats au détail ne sont pas remboursables.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "شريت الدوا بالتقسيط (بالحبة)، واش يرجعو ليا؟",
+        "reponse": "لا، الدوا باش يترجع خص يكون بالكرتونة ديالو لي فيها ديك اللصقة د الثمن (Code barre/PPV).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le TNS doit-il payer les cotisations même s'il ne tombe pas malade ?",
+        "reponse": "Oui, l'AMO est une assurance obligatoire basée sur le principe de solidarité. Les cotisations sont dues indépendamment de la consommation de soins.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "أنا مقاول ذاتي ومامريضش، واش ضروري نخلص كل شهر لـ CNSS؟",
+        "reponse": "نعم ضروري، التغطية الصحية إجبارية ومبنية على التضامن. خصك تخلص باش نهار تمرض نتا ولا عائلتك تلقاها.",
+        "categorie": "TNS & AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire si je suis affilié AMO Tadamoun et mon score RSU augmente ?",
+        "reponse": "Si votre score dépasse le seuil, vous perdez la gratuité (AMO Tadamoun) et vous devez basculer vers l'AMO TNS ou salarié en payant vos cotisations.",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "المؤشر ديالي فـ RSU طلع، واش يقطعو عليا AMO تضامن (الرميد)؟",
+        "reponse": "نعم، يلا المؤشر طلع فايت العتبة المحددة، كيحبسو لك المجانية وخصك تولي تخلص لراسك فـ AMO الشامل (TNS).",
+        "categorie": "AMO Tadamoun"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'affiliation à la CNSS ?",
+        "reponse": "C'est l'obligation légale pour tout employeur de s'inscrire à la CNSS dès l'embauche de son premier salarié.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai légal pour affilier une entreprise ?",
+        "reponse": "L'employeur dispose d'un délai d'un mois (30 jours) maximum après la date d'embauche de son premier salarié.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Une entreprise sans salariés doit-elle s'affilier à la CNSS ?",
+        "reponse": "Non, l'affiliation n'est exigée qu'à partir du recrutement du premier salarié. Une entreprise sans employé n'est pas concernée.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quels sont les documents de base pour affilier une SARL ?",
+        "reponse": "Les statuts de la société, le registre de commerce, l'identifiant fiscal, l'ICE, la CIN du gérant et le formulaire d'affiliation CNSS.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un employeur étranger au Maroc doit-il s'affilier ?",
+        "reponse": "Oui, tout employeur étranger embauchant des salariés pour travailler sur le territoire marocain doit s'affilier à la CNSS.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que doit faire l'employeur en cas de changement d'adresse de l'entreprise ?",
+        "reponse": "Il doit informer la CNSS de son changement d'adresse dans un délai d'un mois en fournissant les justificatifs (nouveau RC, certificat de patente mis à jour).",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "À quoi ressemble un numéro d'affiliation CNSS ?",
+        "reponse": "C'est un numéro d'identification unique composé de 7 chiffres, attribué par la CNSS à l'entreprise.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Une entreprise avec plusieurs succursales doit-elle avoir plusieurs numéros d'affiliation ?",
+        "reponse": "En général, un seul numéro d'affiliation est accordé par entité juridique, sauf si une gestion comptable séparée stricte l'exige.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les pénalités si l'entreprise ne s'affilie pas à temps ?",
+        "reponse": "L'entreprise s'expose à un redressement, au paiement des arriérés de cotisations depuis l'embauche du premier salarié, ainsi qu'à des majorations et astreintes de retard.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment déclarer la fermeture ou cessation d'activité d'une entreprise ?",
+        "reponse": "L'employeur doit déposer une déclaration de cessation d'activité à la CNSS accompagnée du PV de dissolution ou du certificat de radiation du RC.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les associations doivent-elles s'affilier à la CNSS ?",
+        "reponse": "Oui, dès l'instant où elles emploient du personnel salarié rémunéré, elles sont soumises à la même obligation qu'une entreprise.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les syndicats de copropriétaires (concierges) sont-ils concernés ?",
+        "reponse": "Oui, s'ils emploient directement des concierges, femmes de ménage ou agents de sécurité, ils doivent s'affilier.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-il possible de s'affilier en ligne ?",
+        "reponse": "Il est possible d'initier la démarche via le portail Damancom ou MaCNSS, mais le dépôt physique ou via le Centre Régional d'Investissement (CRI) reste requis pour valider le dossier.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'affiliation volontaire d'un employeur existe-t-elle ?",
+        "reponse": "Non, pour un employeur, l'affiliation n'est pas un choix mais une obligation légale impérative.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment réactiver un numéro d'affiliation suspendu ?",
+        "reponse": "En fournissant une déclaration de reprise d'activité à l'agence CNSS et en déclarant à nouveau des salariés.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Dois-je m'affilier pour déclarer une femme de ménage à domicile ?",
+        "reponse": "Oui, la loi relative aux travailleurs domestiques impose l'immatriculation et la déclaration de ces employés par leur employeur.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un travailleur indépendant (auto-entrepreneur) a-t-il un numéro d'affiliation classique ?",
+        "reponse": "Non, s'il n'a pas de salariés, il relève du régime de l'AMO/Retraite des Travailleurs Non Salariés (TNS) et non du régime général des employeurs.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'affiliation à la CNSS couvre-t-elle les Accidents de Travail (AT) ?",
+        "reponse": "Non, l'assurance Accident de Travail doit être souscrite auprès d'une compagnie d'assurances privée. La CNSS ne gère pas ce risque.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il lors du rachat d'une entreprise ?",
+        "reponse": "Il faut informer la CNSS. Les salariés sont généralement transférés sous le numéro d'affiliation de la nouvelle entité juridique qui rachète.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Où obtenir une attestation d'affiliation ?",
+        "reponse": "Elle peut être téléchargée et éditée directement depuis le portail Damancom de l'entreprise.",
+        "categorie": "Affiliation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'immatriculation à la CNSS ?",
+        "reponse": "C'est l'opération par laquelle la CNSS inscrit un salarié et lui attribue un numéro d'identification unique à vie.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui doit procéder à l'immatriculation du salarié ?",
+        "reponse": "C'est l'employeur qui a la responsabilité légale d'immatriculer son salarié. En cas de refus, le salarié peut en faire la demande lui-même.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour immatriculer un salarié ?",
+        "reponse": "Le salarié doit être immatriculé dans un délai d'un mois maximum après sa date de prise de poste.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les pièces nécessaires pour l'immatriculation d'un salarié ?",
+        "reponse": "Une copie de la CIN, deux photos d'identité récentes et le formulaire de demande d'immatriculation signé par l'employeur et le salarié.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un salarié étranger peut-il être immatriculé à la CNSS ?",
+        "reponse": "Oui, à condition de fournir son contrat de travail d'étranger visé par le Ministère de l'Inclusion Économique et une copie de sa carte de séjour.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si j'ai déjà un numéro CNSS, dois-je m'immatriculer à nouveau chez mon nouvel employeur ?",
+        "reponse": "Non, le numéro CNSS est gardé à vie. Vous devez simplement le communiquer à votre nouvel employeur pour qu'il vous déclare.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un salarié peut-il avoir deux numéros d'immatriculation ?",
+        "reponse": "C'est une anomalie. S'il en a deux, il doit impérativement demander une fusion de comptes à son agence CNSS.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire en cas de perte de la carte d'immatriculation CNSS ?",
+        "reponse": "Vous pouvez télécharger une attestation d'immatriculation sur le portail MaCNSS ou demander un duplicata à l'agence.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les stagiaires sous contrat ANAPEC sont-ils immatriculés ?",
+        "reponse": "Oui, ils sont immatriculés. Selon le type de contrat (Idmaj), l'Etat prend en charge certaines cotisations (comme l'AMO).",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est l'âge minimum pour être immatriculé à la CNSS ?",
+        "reponse": "L'immatriculation suit l'âge légal du travail au Maroc, qui est de 15 ans révolus.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les travailleurs saisonniers (agriculture, tourisme) doivent-ils être immatriculés ?",
+        "reponse": "Oui, la courte durée du travail ne dispense pas l'employeur de l'obligation d'immatriculation et de déclaration.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment un salarié peut-il vérifier qu'il a bien été immatriculé ?",
+        "reponse": "En créant son compte sur le portail en ligne MaCNSS ou l'application mobile, ou en se renseignant au guichet.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le numéro de CNSS change-t-il en cas de changement de ville ?",
+        "reponse": "Non, il reste le même sur l'ensemble du territoire national.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un étudiant salarié à temps partiel doit-il être immatriculé ?",
+        "reponse": "Oui, tout emploi salarié rémunéré nécessite une immatriculation à la CNSS.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment corriger une erreur (faute de frappe) sur son nom ou sa date de naissance à la CNSS ?",
+        "reponse": "Il faut déposer une demande de modification d'informations, accompagnée de la CIN ou d'un extrait d'acte de naissance.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un retraité qui reprend une activité salariée doit-il être ré-immatriculé ?",
+        "reponse": "Non, il garde son numéro d'origine. L'employeur le déclare avec ce numéro, même si cela ne lui ouvre pas de droits supplémentaires à la retraite.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quels sont les risques pour un salarié qui n'est pas immatriculé ?",
+        "reponse": "Il est privé de tous ses droits sociaux : couverture médicale (AMO), allocations familiales, indemnités de maladie et retraite future.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La carte physique CNSS a-t-elle une date d'expiration ?",
+        "reponse": "Non, la carte d'immatriculation physique n'a pas de date de fin de validité.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on immatriculer un membre de sa propre famille (enfant, conjoint) ?",
+        "reponse": "Oui, si et seulement s'il existe un véritable lien de subordination et qu'un salaire réel est versé.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'on peut récupérer son numéro CNSS juste avec sa CIN ?",
+        "reponse": "Oui, sur le portail MaCNSS ou en se rendant à une agence CNSS munis de sa carte nationale d'identité.",
+        "categorie": "Immatriculation"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le portail Damancom ?",
+        "reponse": "C'est la plateforme électronique de la CNSS qui permet aux entreprises de télédéclarer les salaires et de payer leurs cotisations en ligne.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La télédéclaration via Damancom est-elle obligatoire ?",
+        "reponse": "Oui, la télédéclaration et le télépaiement sont devenus obligatoires pour toutes les entreprises affiliées.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment une entreprise s'inscrit-elle sur Damancom ?",
+        "reponse": "En remplissant un formulaire en ligne, qu'il faut ensuite imprimer, signer, cacheter et déposer à l'agence CNSS pour activation.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la date limite pour déclarer les salaires du mois précédent ?",
+        "reponse": "La déclaration (et le paiement) doit s'effectuer avant le 10 du mois suivant le mois de salaire concerné.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que signifie faire une déclaration 'à néant' ?",
+        "reponse": "C'est déclarer zéro dirham et zéro jour si l'entreprise est active mais n'a versé aucun salaire durant ce mois (ex: employés en congé sans solde total).",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on modifier une déclaration de salaires après l'avoir validée ?",
+        "reponse": "Oui, via Damancom, il est possible de faire une déclaration rectificative, à condition de la faire avant la date limite.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire si j'ai oublié de déclarer un salarié sur le mois écoulé ?",
+        "reponse": "Il faut établir une déclaration complémentaire pour ajouter le salarié manquant.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le plafond du salaire soumis à cotisation pour la retraite ?",
+        "reponse": "Le salaire brut est plafonné à 6000 DH par mois pour le calcul des cotisations retraite et des indemnités journalières.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le nombre maximum de jours qu'on peut déclarer par mois ?",
+        "reponse": "Le nombre de jours déclarés à la CNSS ne peut pas dépasser 26 jours par mois civil.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Faut-il déclarer le salaire brut ou le salaire net ?",
+        "reponse": "Toutes les déclarations à la CNSS se font sur la base du salaire Brut (avant retenues).",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les primes sont-elles soumises à la déclaration CNSS ?",
+        "reponse": "La plupart des primes sont soumises, à l'exception des indemnités justifiées représentant des frais professionnels réels (ex: frais de déplacement avec justificatifs).",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la différence entre le mode EDI et EFI sur Damancom ?",
+        "reponse": "L'EFI est la saisie manuelle des données sur le portail, l'EDI permet de télécharger un fichier informatique généré par un logiciel de paie.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faire en cas de perte du mot de passe Damancom ?",
+        "reponse": "Il existe une fonction de récupération de mot de passe en ligne via l'adresse email enregistrée lors de l'inscription.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce qu'un tiers déclarant (Fiduciaire) ?",
+        "reponse": "C'est un cabinet comptable ou fiduciaire mandaté par l'employeur pour effectuer les déclarations sur Damancom à sa place.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment changer de fiduciaire sur Damancom ?",
+        "reponse": "L'employeur doit révoquer l'ancienne délégation de pouvoir et en signer une nouvelle au profit du nouveau cabinet.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment déclarer un employé en congé maladie ou congé non payé ?",
+        "reponse": "Il faut réduire le nombre de jours déclarés au prorata des jours d'absence non rémunérés.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'indemnité de licenciement doit-elle être déclarée à la CNSS ?",
+        "reponse": "Non, l'indemnité légale de licenciement est exonérée des cotisations CNSS.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment justifier qu'une déclaration a bien été effectuée ?",
+        "reponse": "À la fin du processus sur Damancom, l'employeur peut éditer un Accusé de Réception de la déclaration.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce qu'on déclare les stagiaires ANAPEC sur Damancom ?",
+        "reponse": "Oui, ils apparaissent sur le bordereau, mais le calcul de leurs cotisations est adapté automatiquement par le système selon leur type de contrat.",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-ce que l'absence de déclaration supprime les droits du salarié ?",
+        "reponse": "Oui, si le salarié n'est pas déclaré et que la cotisation n'est pas payée, les jours ne lui sont pas comptabilisés pour ses droits (AMO, retraite, AF).",
+        "categorie": "Déclarations et Damancom"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est approximativement le taux de cotisation de la part patronale ?",
+        "reponse": "La part patronale représente environ 21,09% du salaire brut (incluant Prestations sociales, Allocations familiales, AMO et Taxe de formation).",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est approximativement le taux de cotisation de la part salariale ?",
+        "reponse": "La part salariale, retenue sur le salaire de l'employé, représente 6,74% du salaire brut (incluant retraite et AMO).",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La cotisation AMO est-elle plafonnée ?",
+        "reponse": "Non, contrairement à la retraite, la cotisation pour l'AMO se calcule sur la totalité du salaire brut sans plafond.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La cotisation pour les Allocations Familiales est-elle plafonnée ?",
+        "reponse": "Non, la part patronale pour les allocations familiales (6,40%) se calcule sur l'intégralité du salaire brut.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que la Taxe de Formation Professionnelle (TFP) ?",
+        "reponse": "C'est une taxe de 1,6% payée entièrement par l'employeur à la CNSS, qui la reverse à l'OFPPT pour le financement de la formation continue.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la pénalité en cas de retard de paiement des cotisations ?",
+        "reponse": "Une majoration de retard est appliquée : 3% pour le premier mois de retard, puis 1% pour chaque mois supplémentaire.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la pénalité pour un retard de déclaration ?",
+        "reponse": "Le retard de déclaration génère une astreinte de 10% du montant des cotisations pour chaque mois de retard.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le paiement par chèque est-il toujours accepté ?",
+        "reponse": "Non, le télépaiement (prélèvement automatique via Damancom) est devenu la norme obligatoire pour la grande majorité des entreprises.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment valider le télépaiement ?",
+        "reponse": "L'entreprise doit imprimer une autorisation de prélèvement générée par Damancom, la faire valiser par sa banque, puis la déposer à la CNSS.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si un prélèvement Damancom est rejeté par la banque (provision insuffisante) ?",
+        "reponse": "La CNSS appliquera des majorations de retard, et l'employeur devra régulariser la situation au plus vite.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir une Attestation de Régularité (mise à jour) ?",
+        "reponse": "Si l'entreprise est à jour dans ses paiements et déclarations, elle peut télécharger cette attestation directement depuis son portail Damancom.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la durée de validité d'une Attestation de Régularité CNSS ?",
+        "reponse": "Elle est valide jusqu'à la prochaine date d'exigibilité des cotisations (soit le 10 du mois suivant).",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-il possible d'avoir une remise sur les pénalités de retard ?",
+        "reponse": "Oui, sous certaines conditions fixées par la loi ou des remises exceptionnelles annoncées périodiquement par la CNSS via une commission spéciale.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La CNSS peut-elle bloquer un compte bancaire (Saisie-Arrêt) ?",
+        "reponse": "Oui, en cas de non-paiement prolongé et après l'envoi de mises en demeure infructueuses (Avis à Tiers Détenteur).",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'entreprise peut-elle demander un échelonnement de sa dette CNSS ?",
+        "reponse": "Oui, elle peut demander un arrangement de paiement (échéancier) auprès de son agence CNSS pour payer ses arriérés en plusieurs mensualités.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Doit-on payer des cotisations sur le 13ème mois de salaire ?",
+        "reponse": "Oui, le 13ème mois est considéré comme un élément de salaire et est donc soumis aux cotisations CNSS.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles indemnités sont exonérées de cotisations ?",
+        "reponse": "Généralement, les indemnités journalières de déplacement, les indemnités kilométriques justifiées, et l'indemnité de licenciement.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si je paie mes cotisations en retard, mon salarié perd-il ses allocations familiales ?",
+        "reponse": "Oui, si le mois n'est pas payé, les jours ne sont pas validés, ce qui peut bloquer le paiement de l'AMO et des Allocations Familiales au salarié.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment la CNSS contrôle-t-elle l'exactitude des cotisations ?",
+        "reponse": "La CNSS dispose d'inspecteurs et de contrôleurs qui peuvent effectuer des missions de contrôle et d'audit directement au siège de l'entreprise.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le paiement en espèces est-il possible ?",
+        "reponse": "Très rare et uniquement pour des cas exceptionnels (régularisation de très petites sommes, TNS) ; le paiement électronique est privilégié.",
+        "categorie": "Cotisations"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant des Allocations Familiales (AF) ?",
+        "reponse": "300 DH par mois pour chacun des 3 premiers enfants, et 36 DH par mois pour le 4ème, 5ème et 6ème enfant.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de jours de cotisation faut-il pour avoir droit aux AF ?",
+        "reponse": "Il faut justifier de 108 jours continus ou discontinus de cotisations pendant les 6 mois civils précédant le mois de la demande.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Jusqu'à quel âge un enfant donne-t-il droit aux AF ?",
+        "reponse": "Jusqu'à 12 ans par défaut. Jusqu'à 18 ans s'il est en apprentissage. Jusqu'à 21 ans s'il poursuit ses études. Pas de limite d'âge si l'enfant est handicapé.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le nombre maximum d'enfants bénéficiaires des AF ?",
+        "reponse": "Les allocations familiales sont limitées à un maximum de 6 enfants par assuré.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un enfant adopté (Kafala) donne-t-il droit aux AF ?",
+        "reponse": "Oui, la prise en charge légale (Kafala) ouvre les droits aux allocations familiales sur présentation du jugement.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'assuré perçoit-il une allocation pour son épouse ?",
+        "reponse": "Non, les allocations sont exclusivement destinées aux enfants à charge.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer le dossier de naissance aux AF ?",
+        "reponse": "Il est recommandé de le déposer dans les 6 mois suivant la naissance pour bénéficier d'un paiement rétroactif intégral.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si les deux parents travaillent et sont affiliés, qui touche les AF ?",
+        "reponse": "Par défaut, c'est le père qui les perçoit. Si le père ne remplit pas les conditions, la mère peut les percevoir.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "En cas de divorce, qui perçoit les allocations familiales ?",
+        "reponse": "Elles sont versées au parent qui a légalement la garde des enfants, sur présentation de l'acte de divorce et du jugement de garde.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les AF sont-elles maintenues en cas de perte d'emploi ?",
+        "reponse": "Non, l'arrêt des cotisations entraîne la suspension des AF, à moins que le salarié bénéficie de l'Indemnité pour Perte d'Emploi (IPE).",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment prouver qu'un enfant de plus de 12 ans est toujours scolarisé ?",
+        "reponse": "L'assuré doit déposer un certificat de scolarité original à la CNSS au début de chaque année scolaire.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si je ne fournis pas le certificat de scolarité à temps ?",
+        "reponse": "Le paiement des allocations familiales sera automatiquement suspendu pour cet enfant jusqu'à réception du justificatif.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment et quand les AF sont-elles payées ?",
+        "reponse": "Elles sont virées mensuellement, généralement vers la fin du mois, directement sur le compte bancaire de l'assuré.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un enfant résidant à l'étranger donne-t-il droit aux AF de la CNSS marocaine ?",
+        "reponse": "En principe non, sauf s'il existe une convention de sécurité sociale spécifique entre le Maroc et le pays de résidence.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je avoir un effet rétroactif si je déclare mon enfant 2 ans après sa naissance ?",
+        "reponse": "La rétroactivité est limitée à 6 mois. Les mois antérieurs seront perdus.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment changer le compte bancaire sur lequel sont versées les AF ?",
+        "reponse": "Il faut fournir à l'agence CNSS une attestation de RIB récente et une copie de la CIN.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on cumuler les AF de la CNSS avec des aides de l'État (Tayssir, allocations familiales directes) ?",
+        "reponse": "Non, il est interdit de cumuler des allocations familiales servies par plusieurs régimes publics.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "En cas de décès du travailleur, qu'advient-il des AF ?",
+        "reponse": "Elles continuent d'être versées à la personne ayant la tutelle des enfants (généralement la veuve), en plus de la pension de survivants.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un enfant né hors mariage donne-t-il droit aux AF ?",
+        "reponse": "Non, sauf s'il y a une reconnaissance de paternité légale et inscription à l'état civil familial.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on suivre l'état de paiement de ses allocations familiales ?",
+        "reponse": "Oui, tout l'historique des paiements est consultable sur le portail MaCNSS ou l'application mobile.",
+        "categorie": "Allocations Familiales"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le taux de remboursement standard de l'AMO ?",
+        "reponse": "L'AMO rembourse généralement à hauteur de 70% de la Tarification Nationale de Référence (TNR).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le délai de carence pour bénéficier de l'AMO ?",
+        "reponse": "Il faut justifier de 54 jours de cotisations continus ou discontinus pendant les 6 mois suivant la première immatriculation.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui sont les bénéficiaires de la couverture AMO d'un assuré ?",
+        "reponse": "L'assuré lui-même, son conjoint (non affilié à un autre régime) et ses enfants à charge.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si mon conjoint travaille, est-il couvert par mon AMO ?",
+        "reponse": "Non, s'il exerce une activité assujettie, il doit être immatriculé et bénéficier de sa propre couverture médicale.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai maximum pour déposer un dossier de maladie AMO ?",
+        "reponse": "Le dossier doit être déposé dans un délai de 60 jours maximum après la date du premier acte médical (ou après la fin du traitement).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'INPE du médecin est-il obligatoire sur le dossier AMO ?",
+        "reponse": "Oui, l'Identifiant National du Professionnel ou de l'Etablissement de Santé (INPE) est strictement obligatoire pour le remboursement.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que faut-il vérifier lors de l'achat de médicaments pour l'AMO ?",
+        "reponse": "Il faut que la pharmacie colle les codes-barres (PPM) indiquant le prix sur le dossier et mette le cachet de l'officine.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le plafond annuel de remboursement pour les soins dentaires ?",
+        "reponse": "Les soins dentaires, notamment les prothèses, sont remboursés dans la limite d'un plafond annuel fixé (actuellement 3000 DH/an).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les lunettes de vue sont-elles remboursées ?",
+        "reponse": "Oui, selon un montant forfaitaire. Une fois par an pour les enfants, et une fois tous les deux ans pour les adultes.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce qu'une Affection de Longue Durée (ALD) ?",
+        "reponse": "C'est une maladie chronique ou grave (comme le diabète, le cancer) nécessitant un traitement coûteux et prolongé.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est l'avantage de déclarer une ALD à la CNSS ?",
+        "reponse": "Le bénéficiaire ALD peut obtenir une exonération du ticket modérateur, ses soins en lien avec la maladie peuvent être remboursés jusqu'à 90% ou 100%.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment demander la prise en charge d'une opération en clinique ?",
+        "reponse": "La clinique prépare un dossier de demande de prise en charge et l'envoie à la CNSS avant l'admission du patient pour accord préalable.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un salarié licencié garde-t-il son AMO ?",
+        "reponse": "Oui, ses droits AMO sont maintenus pendant une période de 6 mois suivant la date de cessation de travail.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les retraités bénéficient-ils de l'AMO ?",
+        "reponse": "Oui, les retraités CNSS bénéficient de l'AMO moyennant une retenue automatique de 4,52% sur le montant de leur pension.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le ticket modérateur (reste à charge) ?",
+        "reponse": "C'est la différence entre le prix payé ou la tarification de référence et le montant remboursé par l'AMO, qui reste à la charge de l'assuré.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on utiliser une mutuelle privée avec l'AMO ?",
+        "reponse": "Oui, l'AMO intervient en tant que régime de base. L'assuré dépose la copie du bordereau AMO à sa mutuelle privée pour le remboursement complémentaire.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les compléments alimentaires sont-ils remboursés ?",
+        "reponse": "Non, seuls les médicaments disposant d'une Autorisation de Mise sur le Marché (AMM) et figurant sur la liste des produits remboursables sont couverts.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment savoir pourquoi mon dossier AMO a été rejeté ou retourné ?",
+        "reponse": "Le motif détaillé du rejet est consultable sur le portail MaCNSS. Un délai est accordé pour fournir les pièces manquantes.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les soins effectués à l'étranger sont-ils remboursables par l'AMO ?",
+        "reponse": "Non, sauf dans de très rares cas où le traitement n'est pas disponible au Maroc et nécessite un accord préalable strict de la commission médicale.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les frais liés à l'accouchement sont-ils couverts par l'AMO ?",
+        "reponse": "Oui, ils sont pris en charge ou remboursés selon un forfait fixe applicable aux accouchements par voie basse ou par césarienne.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Où peut-on déposer un dossier de remboursement AMO ?",
+        "reponse": "Dans une agence CNSS, ou auprès des réseaux de proximité agréés (Cash Plus, Barid Cash, etc.) pour éviter les files d'attente.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Faut-il joindre l'ordonnance médicale originale au dossier AMO ?",
+        "reponse": "Oui, l'ordonnance originale portant la signature, le cachet et l'INPE du médecin est obligatoire.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai de traitement moyen d'un dossier de remboursement AMO ?",
+        "reponse": "Il varie généralement entre 15 et 21 jours si le dossier est complet.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les examens de radiologie et scanner sont-ils remboursés ?",
+        "reponse": "Oui, ils le sont à condition de joindre au dossier médical le compte rendu du radiologue.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les analyses biologiques (sang, urine) sont-elles remboursées ?",
+        "reponse": "Oui, le remboursement se fait sur la base de la nomenclature des actes de biologie médicale (code B).",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un enfant handicapé perd-il l'AMO après 21 ans ?",
+        "reponse": "Non, s'il justifie médicalement de son incapacité permanente à exercer un travail, il conserve l'AMO à vie en tant qu'ayant droit.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment l'hôpital public est-il facturé via l'AMO ?",
+        "reponse": "La CNSS a un système de tiers payant avec les hôpitaux publics. Le patient AMO ne paie qu'une fraction minime (10%), la CNSS règle le reste.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Le vaccin pour les enfants est-il remboursé ?",
+        "reponse": "Les vaccins obligatoires inscrits sur le calendrier national d'immunisation sont pris en charge.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'orthodontie pour enfants est-elle remboursable ?",
+        "reponse": "Oui, mais un accord préalable (entente préalable) soumis au contrôle médical CNSS est exigé avant le début du traitement.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un assuré dont les cotisations ne sont pas à jour peut-il se faire rembourser l'AMO ?",
+        "reponse": "Non, les droits à l'AMO sont gelés tant que l'employeur n'a pas régularisé les paiements des cotisations de la période concernée.",
+        "categorie": "AMO"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Indemnité Journalière de Maladie (IJM) ?",
+        "reponse": "C'est une prestation versée par la CNSS pour compenser la perte de salaire d'un employé arrêté médicalement pour maladie non professionnelle.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de jours faut-il avoir travaillé pour bénéficier des IJM ?",
+        "reponse": "Il faut totaliser au moins 54 jours de cotisations continus ou discontinus au cours des 6 derniers mois civils précédant la maladie.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de l'Indemnité Journalière de Maladie ?",
+        "reponse": "Il correspond à 66,6% du salaire journalier moyen, qui est lui-même plafonné au plafond légal CNSS (6000 DH mensuels).",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de temps l'assuré n'est-il pas payé par la CNSS au début de sa maladie ?",
+        "reponse": "Les trois premiers jours d'arrêt de travail constituent un délai de carence. L'indemnité commence le 4ème jour.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer le dossier de congé de maladie à la CNSS ?",
+        "reponse": "L'avis d'interruption de travail doit être déposé dans les 30 jours calendaires qui suivent le début de l'arrêt de travail.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la durée maximale de paiement des IJM ?",
+        "reponse": "L'indemnité est servie au maximum pendant 52 semaines (environ 1 an) sur une période de 24 mois continus.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Indemnité Journalière de Maternité ?",
+        "reponse": "C'est un revenu de remplacement versé à la femme salariée pendant son congé de maternité pour accouchement.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions pour avoir l'Indemnité de Maternité ?",
+        "reponse": "Il faut justifier d'au moins 54 jours de cotisations au cours des 10 mois civils précédant la date d'arrêt pour accouchement.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de l'Indemnité de Maternité ?",
+        "reponse": "Il est égal à 100% du salaire journalier moyen perçu, toujours dans la limite du plafond CNSS de 6000 DH/mois.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de temps dure le congé de maternité payé par la CNSS ?",
+        "reponse": "Il dure 14 semaines (soit 98 jours), réparties avant et après la date présumée de l'accouchement.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer un dossier de maternité à la CNSS ?",
+        "reponse": "Le dossier de demande d'indemnité doit être déposé dans un délai de 9 mois à compter de la date d'interruption de travail.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les pères ont-ils droit à un congé à la naissance d'un enfant ?",
+        "reponse": "Oui, la loi prévoit 3 jours de congé de naissance.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui paie les 3 jours de congé de naissance du père ?",
+        "reponse": "L'employeur paie le salaire au père, et demande ensuite le remboursement de ces 3 jours à la CNSS (calculé sur le plafond).",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si j'ai un accident de travail, la CNSS paie-t-elle mes indemnités journalières ?",
+        "reponse": "Non, l'accident de travail ou de trajet est géré par l'assurance AT de l'entreprise, pas par la CNSS.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Faut-il déclarer sa reprise de travail à la CNSS après une maladie ?",
+        "reponse": "Oui, il faut impérativement remplir et déposer l'Avis de Reprise de Travail pour que la CNSS clôture le dossier et reprenne les calculs normaux.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La CNSS peut-elle contrôler un salarié en congé maladie ?",
+        "reponse": "Oui, le médecin-conseil de la CNSS a le droit de convoquer l'assuré pour un contrôle médical. En cas d'absence non justifiée, l'indemnité est suspendue.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'indemnité journalière de maladie est-elle soumise à l'Impôt sur le Revenu (IR) ?",
+        "reponse": "Non, les indemnités journalières CNSS sont exonérées de l'IR.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Peut-on cumuler le salaire et les indemnités journalières ?",
+        "reponse": "Non, un salarié ne peut percevoir en même temps une rémunération de son entreprise et des IJM de la CNSS pour les mêmes journées.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si mon salaire est de 10 000 DH, la CNSS va-t-elle me payer 66,6% de 10 000 DH en maladie ?",
+        "reponse": "Non, le calcul se base sur le plafond. Elle paiera 66,6% du plafond de 6000 DH.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les jours passés en congé maladie comptent-ils pour ma retraite ?",
+        "reponse": "Oui, la période de versement des indemnités journalières est considérée comme une période d'assurance et compte dans le calcul des jours de retraite.",
+        "categorie": "Indemnités Journalières"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est l'âge légal pour demander sa pension de retraite ?",
+        "reponse": "L'âge de départ à la retraite dans le régime général est de 60 ans. Pour les travailleurs mineurs de fond, il est de 55 ans.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de jours de déclaration faut-il pour avoir droit à la retraite CNSS ?",
+        "reponse": "Il faut justifier d'un minimum de 3240 jours d'assurance (jours de cotisations) pour ouvrir droit à une pension.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si j'ai moins de 3240 jours à l'âge de 60 ans ?",
+        "reponse": "Vous ne percevrez pas de pension mensuelle, mais vous avez le droit de demander le remboursement en capital de la part salariale de vos cotisations.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment est calculée la pension de retraite ?",
+        "reponse": "Elle est égale à 50% du salaire mensuel moyen de référence pour les premiers 3240 jours, majoré de 1% pour chaque tranche de 216 jours supplémentaires.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le taux maximum de la pension de retraite ?",
+        "reponse": "Le montant de la pension de vieillesse ne peut en aucun cas dépasser 70% du salaire mensuel moyen de référence.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le 'salaire moyen de référence' pour la retraite ?",
+        "reponse": "C'est la moyenne des salaires plafonnés des 96 derniers mois (8 ans) déclarés précédant l'âge de la retraite.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant minimum d'une pension de retraite CNSS ?",
+        "reponse": "La pension ne peut être inférieure à un montant minimum légalement fixé, qui est actuellement de 1000 DH par mois.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Est-il possible de partir en retraite anticipée ?",
+        "reponse": "Oui, à partir de 55 ans, à condition d'avoir 3240 jours, l'accord de l'employeur, et le paiement par ce dernier d'une prime de rachat à la CNSS.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La CNSS verse-t-elle une majoration de retraite si le conjoint ne travaille pas ?",
+        "reponse": "Non, le régime CNSS ne prévoit pas de majoration de la pension pour conjoint à charge.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer son dossier de retraite pour qu'elle commence à 60 ans ?",
+        "reponse": "Il faut le déposer dans les 6 mois suivant le 60ème anniversaire pour que la pension soit due dès le mois de naissance. Sinon l'effet commence au dépôt.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Assurance Volontaire ?",
+        "reponse": "C'est la possibilité pour un salarié qui arrête de travailler (avec au moins 1080 jours cotisés) de payer lui-même ses cotisations pour atteindre les 3240 jours de la retraite.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un retraité doit-il prouver qu'il est toujours en vie ?",
+        "reponse": "Oui, la CNSS procède au contrôle de vie (certificat de vie) annuel. Beaucoup de ces contrôles sont désormais dématérialisés.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Puis-je travailler et percevoir ma retraite CNSS en même temps ?",
+        "reponse": "Oui, le cumul est autorisé sans impact sur le montant de votre pension de vieillesse.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment suivre le traitement de son dossier de retraite ?",
+        "reponse": "Sur le portail MaCNSS, on peut voir si le dossier est en cours, validé, ou s'il manque des pièces.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quand les pensions sont-elles versées dans le mois ?",
+        "reponse": "Les pensions de retraite sont payées mensuellement à terme échu, généralement entre le 20 et le 25 du mois.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Si je continue à travailler après 60 ans, ma pension augmente-t-elle ?",
+        "reponse": "Si vous avez demandé votre pension à 60 ans, les cotisations versées après ne sont plus prises en compte pour revaloriser votre pension.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment obtenir une attestation de pension ?",
+        "reponse": "Elle est téléchargeable instantanément sur le portail MaCNSS ou retirable en agence ou aux bornes interactives.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment modifier le compte bancaire où est versée ma pension ?",
+        "reponse": "En déposant une demande accompagnée d'une attestation de RIB originale au niveau d'une agence CNSS.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce qu'une pension d'invalidité ?",
+        "reponse": "C'est une pension servie avant 60 ans à l'assuré qui présente une incapacité de travail présumée permanente de plus de 70%, sous condition de jours cotisés.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Combien de jours faut-il pour avoir une pension d'invalidité ?",
+        "reponse": "Il faut au moins 1080 jours d'assurance, dont 108 jours accomplis au cours des 12 mois civils précédant l'arrêt de travail suivi d'invalidité.",
+        "categorie": "Retraite"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que la pension de survivants ?",
+        "reponse": "C'est une prestation servie aux ayants droit (conjoint et enfants) d'un assuré ou d'un pensionné décédé.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles conditions pour que la veuve ait droit à la pension de survivant ?",
+        "reponse": "Le mari décédé devait être titulaire d'une pension, ou au moins totaliser 3240 jours d'assurance.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le taux de la pension accordée à la veuve ?",
+        "reponse": "La veuve a droit à 50% de la pension que percevait ou aurait dû percevoir le conjoint décédé.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Que se passe-t-il si le conjoint décédé avait moins de 3240 jours mais plus de 1080 jours ?",
+        "reponse": "La veuve a droit à une pension calculée au prorata des jours accomplis.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les orphelins ont-ils droit à une part de la pension ?",
+        "reponse": "Oui, ils se partagent 50% de la pension de base. La somme totale des pensions de survivants ne peut dépasser 100% de la pension du défunt.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Jusqu'à quel âge un orphelin touche-t-il la pension de survivant ?",
+        "reponse": "Jusqu'à 16 ans, ou 21 ans s'il est scolarisé. S'il est handicapé, il n'y a pas de limite d'âge.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La veuve perd-elle sa pension de survivant si elle se remarie ?",
+        "reponse": "Oui, le droit à la pension de survivant est supprimé en cas de remariage de la veuve.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "La veuve peut-elle cumuler un emploi salarié et sa pension de survivant ?",
+        "reponse": "Oui, le fait d'avoir son propre salaire ou sa propre retraite ne l'empêche pas de percevoir la pension de son défunt mari.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Allocation au Décès (Capital Décès) ?",
+        "reponse": "C'est une aide financière versée en une seule fois aux ayants droit suite au décès d'un assuré pour couvrir les frais funéraires.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle condition pour obtenir le capital décès d'un salarié actif ?",
+        "reponse": "L'assuré décédé devait justifier de 54 jours de cotisations continus ou discontinus dans les 6 mois précédant son décès.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant du capital décès ?",
+        "reponse": "Il varie selon les revenus de l'assuré (de 10 000 à 12 000 DH environ). Pour un retraité décédé, c'est généralement fixe.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai de demande pour le capital décès ?",
+        "reponse": "Le dossier doit être déposé dans un délai de 9 mois à partir de la date du décès.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qui sont les bénéficiaires prioritaires du capital décès ?",
+        "reponse": "En premier lieu le conjoint (la veuve ou le veuf). En l'absence de conjoint, ce sont les enfants, puis les parents (ascendants).",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'acte d'hérédité est-il nécessaire pour le dossier de décès ?",
+        "reponse": "Oui, l'acte d'hérédité ou acte de succession (Iraha) est obligatoire pour déterminer officiellement les héritiers légaux.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les parents du défunt peuvent-ils toucher une pension de survivant ?",
+        "reponse": "Non, la pension de survivant est exclusivement réservée au conjoint et aux orphelins.",
+        "categorie": "Capital Décès et Survivants"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que l'Indemnité pour Perte d'Emploi (IPE) ?",
+        "reponse": "C'est une aide financière destinée au salarié du secteur privé qui perd son travail de manière involontaire (licenciement).",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelles sont les conditions de jours cotisés pour bénéficier de l'IPE ?",
+        "reponse": "Il faut totaliser 780 jours de cotisations, dont 260 jours au cours des 36 derniers mois précédant la perte d'emploi.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Un licenciement pour faute grave donne-t-il droit à l'IPE ?",
+        "reponse": "Non, sauf si le salarié a saisi l'inspection du travail ou la justice et obtenu un PV ou un jugement en sa faveur.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Une démission ouvre-t-elle droit à l'IPE ?",
+        "reponse": "Non, l'Indemnité pour Perte d'Emploi s'applique uniquement aux ruptures involontaires de contrat.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le montant de l'IPE ?",
+        "reponse": "Elle est égale à 70% du salaire mensuel moyen de référence des 36 derniers mois, sans dépasser le SMIG.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quelle est la durée de versement de l'IPE ?",
+        "reponse": "L'Indemnité pour Perte d'Emploi est versée pendant une durée maximale de 6 mois.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Quel est le délai pour déposer une demande d'IPE ?",
+        "reponse": "La demande doit impérativement être déposée à la CNSS dans les 60 jours suivant la date de perte d'emploi.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Les mois sous IPE sont-ils comptabilisés pour la retraite ?",
+        "reponse": "Oui, les mois indemnisés par l'IPE sont assimilés à des mois de cotisations et sont validés pour le calcul de la retraite.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Pendant l'IPE, l'assuré conserve-t-il ses allocations familiales et l'AMO ?",
+        "reponse": "Oui, la couverture AMO et le versement des allocations familiales sont maintenus tout au long des 6 mois de l'IPE.",
+        "categorie": "Indemnité pour Perte d'Emploi"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le régime des TNS (Travailleurs Non Salariés) ?",
+        "reponse": "C'est le régime d'assurance maladie (AMO) et de retraite dédié aux indépendants, artisans, commerçants et professionnels libéraux.",
+        "categorie": "Divers et TNS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "L'AMO est-elle obligatoire pour les auto-entrepreneurs ?",
+        "reponse": "Oui, depuis la mise en place de la couverture médicale universelle, les auto-entrepreneurs cotisent à l'AMO lors du paiement de leurs impôts.",
+        "categorie": "Divers et TNS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Qu'est-ce que le portail ou l'application MaCNSS ?",
+        "reponse": "C'est l'espace assuré permettant de suivre ses déclarations de salaire, vérifier le remboursement de ses dossiers AMO et éditer ses attestations.",
+        "categorie": "Divers et TNS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment faire une réclamation à la CNSS si mes jours ne sont pas déclarés ?",
+        "reponse": "L'assuré peut déposer une réclamation via son espace MaCNSS ou se diriger vers l'agence pour demander une inspection chez son employeur.",
+        "categorie": "Divers et TNS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Comment la CNSS attribue-t-elle les cotisations du régime CPU (Contribution Professionnelle Unique) ?",
+        "reponse": "Les cotisations sociales payées avec l'impôt CPU sont directement transférées par la DGI à la CNSS pour ouvrir les droits AMO TNS.",
+        "categorie": "Divers et TNS"
+    },
+    {
+        "source": "CNSS_FAQ",
+        "question": "Où trouver son relevé de carrière ?",
+        "reponse": "Le relevé de carrière, récapitulant tout l'historique des jours déclarés et les salaires, est téléchargeable sur le portail MaCNSS.",
+        "categorie": "Divers et TNS"
+    }
+]

@@ -1,0 +1,12 @@
+# Secrets (cahier §10.1)
+.env
+.env.*
+!.env.example
+
+# Rebuildable RAG cache (regenerate with: python scripts/rag_cli.py build)
+.rag_index/
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
