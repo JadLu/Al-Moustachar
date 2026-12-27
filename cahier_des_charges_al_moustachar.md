@@ -3,8 +3,6 @@
 ### AL-MOUSTACHAR — Assistant juridique intelligent
 **Droit marocain • Écosystème multi-agents • LangGraph**
 
-* **Université / Établissement :** ABAtech
-* **Encadrante :** Mme Nihal Bouziane
 * **Équipe :** Fakhour Achraf
 * **Version :** 1.0 (Document de cadrage global)
 * **Date :** 17 novembre 2026
@@ -18,13 +16,11 @@ Ce document consolide le cahier des charges technique AL-MOUSTACHAR et la Grille
 
 ## Fiche de cadrage
 
-| Élément | Description |
 | :--- | :--- |
 | **Nom du projet** | Assistant Juridique Intelligent AL-MOUSTACHAR |
 | **Domaine** | LegalTech - Juridique & Compliance / droit marocain |
 | **Établissement** | ABAtech |
-| **Encadrement** | Mme Nihal Bouziane |
-| **Équipe projet** | Youssef Oumbarek, Younes, Samia, Amal, Ayman |
+| **Équipe projet** | Fakhour Achraf |
 | **Version documentaire** | 1.0 Cahier des charges global |
 | **Statut** | Document de cadrage initial - à valider collectivement |
 
