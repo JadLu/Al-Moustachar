@@ -5,7 +5,7 @@
 
 * **Université / Établissement :** ABAtech
 * **Encadrante :** Mme Nihal Bouziane
-* **Équipe :** Youssef Oumbarek, Younes, Samia, Amal et Ayman
+* **Équipe :** Fakhour Achraf
 * **Version :** 1.0 (Document de cadrage global)
 * **Date :** 17 novembre 2026
 
